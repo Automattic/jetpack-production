@@ -15,7 +15,7 @@
 		"automattic/jetpack-a8c-mc-stats": "^4.1.0",
 		"automattic/jetpack-account-protection": "^0.4.4",
 		"automattic/jetpack-activity-log": "^0.7.8",
-		"automattic/jetpack-admin-ui": "^0.16.1-alpha",
+		"automattic/jetpack-admin-ui": "^0.17.0-alpha",
 		"automattic/jetpack-agents-manager": "^0.12.14-alpha",
 		"automattic/jetpack-assets": "^5.0.22-alpha",
 		"automattic/jetpack-autoloader": "^6.0.4",
