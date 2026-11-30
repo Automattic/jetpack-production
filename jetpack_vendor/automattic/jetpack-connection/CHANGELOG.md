@@ -5,11 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [9.18.4-alpha] - unreleased
+## [9.19.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- Safe Mode: Allow consumers to select the authorization source for a separate connection.
 - Safe Mode: Show the new Safe Mode screen in the admin notice when the connection-idc-screen feature flag is on.
 
 ### Changed
@@ -2288,7 +2289,7 @@ This is an alpha version! The changes listed here are not final.
 
 - Separate the connection library into its own package.
 
-[9.18.4-alpha]: https://github.com/Automattic/jetpack-connection/compare/v9.18.3...v9.18.4-alpha
+[9.19.0-alpha]: https://github.com/Automattic/jetpack-connection/compare/v9.18.3...v9.19.0-alpha
 [9.18.3]: https://github.com/Automattic/jetpack-connection/compare/v9.18.2...v9.18.3
 [9.18.2]: https://github.com/Automattic/jetpack-connection/compare/v9.18.1...v9.18.2
 [9.18.1]: https://github.com/Automattic/jetpack-connection/compare/v9.18.0...v9.18.1

@@ -104,7 +104,7 @@ class Initial_State {
 	 * Get the Safe Mode state the shared Safe Mode screen reads.
 	 *
 	 * @since 9.18.3
-	 * @since 9.18.4-alpha Adds `pluginLogos`.
+	 * @since 9.19.0-alpha Adds `pluginLogos`.
 	 *
 	 * @param Status $status Status instance.
 	 * @return array|null Null outside Safe Mode.
