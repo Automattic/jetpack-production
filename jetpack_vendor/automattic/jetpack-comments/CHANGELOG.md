@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies.
 
+### Fixed
+- Turn the site subscription switch on after a WordPress.com sign-in when the account already subscribes.
+
 ## [0.9.3] - 2026-11-30
 ### Changed
 - Keep readers signed in with WordPress.com until 30 days after their latest comment, instead of 30 days after they signed in. [#55583]
