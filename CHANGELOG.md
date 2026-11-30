@@ -29,6 +29,7 @@ This is an alpha version! The changes listed here are not final.
 - VideoPress: Show a notice in the dashboard while only logged-in users can play your videos.
 
 ### Improved compatibility
+- Notifications: Use the WordPress 7.2 bell icon in the admin bar.
 - Premium Analytics: Hide the WooCommerce tab on WooCommerce versions older than 7.5, which do not store the order dates the tab needs.
 
 ### Bug fixes
