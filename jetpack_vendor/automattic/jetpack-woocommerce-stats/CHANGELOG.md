@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 - Store performance: Add Items sold as a metric.
 
 ### Changed
+- Hide the WooCommerce tab and skip the WooCommerce Analytics sync on WooCommerce versions older than 7.5, which do not store the order dates the tab needs.
 - Stop turning on proxy tracking for store events. A host opts in with the `woocommerce_analytics_experimental_proxy_tracking_enabled` filter.
 - Update package dependencies.
 

@@ -28,6 +28,9 @@ This is an alpha version! The changes listed here are not final.
 - VideoPress: Always show the Upload to VideoPress button on local videos in the Library.
 - VideoPress: Show a notice in the dashboard while only logged-in users can play your videos.
 
+### Improved compatibility
+- Premium Analytics: Hide the WooCommerce tab on WooCommerce versions older than 7.5, which do not store the order dates the tab needs.
+
 ### Bug fixes
 - Connection: Keep a Safe Mode screen left open, for example in another tab, from disconnecting a site that is no longer in Safe Mode.
 - Connection: Show clearer messages when the connect request to your site fails, for example because its REST API is disabled or a PHP error broke the response.

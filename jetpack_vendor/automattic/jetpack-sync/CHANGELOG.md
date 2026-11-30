@@ -5,12 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [5.6.1-alpha] - unreleased
+## [5.7.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Sync the email design option for newsletters.
+- WooCommerce Analytics: Add a check for whether the active WooCommerce is 7.5 or later, the oldest version the module supports.
 
 ## [5.6.0] - 2026-11-16
 ### Added
@@ -1910,7 +1911,7 @@ This is an alpha version! The changes listed here are not final.
 
 - Packages: Move sync to a classmapped package
 
-[5.6.1-alpha]: https://github.com/Automattic/jetpack-sync/compare/v5.6.0...v5.6.1-alpha
+[5.7.0-alpha]: https://github.com/Automattic/jetpack-sync/compare/v5.6.0...v5.7.0-alpha
 [5.6.0]: https://github.com/Automattic/jetpack-sync/compare/v5.5.1...v5.6.0
 [5.5.1]: https://github.com/Automattic/jetpack-sync/compare/v5.5.0...v5.5.1
 [5.5.0]: https://github.com/Automattic/jetpack-sync/compare/v5.4.4...v5.5.0
