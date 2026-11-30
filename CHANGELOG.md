@@ -62,6 +62,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Wrap long titles in the report tables so the other columns stay in view on narrow screens.
 - SEO: Make the dashboard available to existing sites without a separate opt-in.
 - Settings: Send the Ads and Google Analytics upgrades on WordPress.com sites to the WordPress.com plans that include them, and show Google Analytics in a Settings search only when the search names it.
+- Sharing: Keep the Pinterest button aligned with the other official sharing buttons.
 - Sitemaps: Keep News sitemaps within the publication window as cached articles age.
 - Stats, My Jetpack: Format numbers in the site's full locale, so Traditional Chinese sites read 萬 instead of 万.
 - Stats: Limit subscriber data to subscriber counts, so users who can view Stats cannot read the subscriber list.
