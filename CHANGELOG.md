@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - SEO: Show the "Notify search engines when content changes" toggle right away instead of a loading message.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
+- Abilities: write ability and schema descriptions as plain English for agents, and keep only labels translated.
 - Update package dependencies.
 
 ## 16.5-a.7 - 2026-11-30

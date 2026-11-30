@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Abilities: write ability and schema descriptions as plain English for agents, and keep only labels translated.
+
 ## [0.26.0] - 2026-11-30
 ### Added
 - Abilities: Chart one email's opens and clicks over time in `get-email-detail`, and add impressions, hours watched and retention to `get-video-stats`. [#55362]
