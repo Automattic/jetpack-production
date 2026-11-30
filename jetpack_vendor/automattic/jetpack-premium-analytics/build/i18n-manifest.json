@@ -49,6 +49,7 @@
 		"build/widgets/subscribers-chart/widget.js",
 		"build/widgets/subscribers-list/render.js",
 		"build/widgets/tags/render.js",
+		"build/widgets/top-ai-companies/render.js",
 		"build/widgets/top-platforms/render.js",
 		"build/widgets/top-posts/render.js",
 		"build/widgets/traffic-chart/render.js",
