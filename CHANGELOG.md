@@ -49,6 +49,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Load Stats report rows as the table scrolls, so a report with thousands of rows opens without freezing the browser.
 - Premium Analytics: Name a month the date range cuts by its days in the Post views, Video and Author performance chart tooltips.
 - Premium Analytics: Retry loading the site settings after a failed load, so the Homepage link in Posts & Pages and the Settings page can recover without reloading the page.
+- Premium Analytics: Stop a hidden legend item, such as the previous period, from showing through chart tooltips.
 - Premium Analytics: Stop the pinned report header from jumping when a trackpad scroll overshoots the end of a report.
 - Premium Analytics: Stop WooCommerce Analytics store tracking when the Jetpack WooCommerce Analytics module is turned off.
 - Premium Analytics: Wrap long titles in the report tables so the other columns stay in view on narrow screens.
