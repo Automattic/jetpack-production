@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.2.10-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Update package dependencies.
+
 ## [2.2.9] - 2026-11-30
 ### Fixed
 - Episodes: List only posts that have an audio or podcast episode block in the episode dashboard. [#55418]
@@ -352,6 +359,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Dashboard: Replace the wp-build placeholder with page chrome and tab navigation. [#48559]
 - Dashboard: Slim down wp-build wiring to the Backup pattern. [#48600]
 
+[2.2.10-alpha]: https://github.com/Automattic/jetpack-podcast/compare/v2.2.9...v2.2.10-alpha
 [2.2.9]: https://github.com/Automattic/jetpack-podcast/compare/v2.2.8...v2.2.9
 [2.2.8]: https://github.com/Automattic/jetpack-podcast/compare/v2.2.7...v2.2.8
 [2.2.7]: https://github.com/Automattic/jetpack-podcast/compare/v2.2.6...v2.2.7

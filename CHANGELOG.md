@@ -9,6 +9,9 @@ This is an alpha version! The changes listed here are not final.
 ### Bug fixes
 - Forms: List every invalid field in the error summary when a form is submitted completely empty.
 
+### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
+- Update package dependencies.
+
 ## 16.5-a.7 - 2026-11-30
 ### Enhancements
 - Blogroll: Publish the blogroll as an OPML file, so feed readers can subscribe to all its sites. [#54871]

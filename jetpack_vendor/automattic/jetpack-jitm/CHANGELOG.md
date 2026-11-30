@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [5.1.12-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Update package dependencies.
+
 ## [5.1.11] - 2026-11-23
 ### Fixed
 - Show the JITM for the dashboard the admin shell switches to, rather than for the page that was loaded. [#55075]
@@ -1254,6 +1261,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Update Jetpack to use new JITM package
 
+[5.1.12-alpha]: https://github.com/Automattic/jetpack-jitm/compare/v5.1.11...v5.1.12-alpha
 [5.1.11]: https://github.com/Automattic/jetpack-jitm/compare/v5.1.10...v5.1.11
 [5.1.10]: https://github.com/Automattic/jetpack-jitm/compare/v5.1.9...v5.1.10
 [5.1.9]: https://github.com/Automattic/jetpack-jitm/compare/v5.1.8...v5.1.9

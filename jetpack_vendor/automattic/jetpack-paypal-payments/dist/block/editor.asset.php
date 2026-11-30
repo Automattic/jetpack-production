@@ -18,5 +18,5 @@
 		'wp-url',
 		'wp-widgets'
 	),
-	'version' => 'f09a3a51a76cf56f3bc8'
+	'version' => 'a836759fa2d0d6a193e4'
 );

@@ -2,5 +2,5 @@
 	'dependencies' => array(
 		'wp-dom-ready'
 	),
-	'version' => 'a2b92d21a705d9fae950'
+	'version' => '29ffad87cf414fe8b6c9'
 );

@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Features: Restyle the SEO artwork.
+- Update package dependencies.
 
 ## [6.20.0] - 2026-11-30
 ### Added
