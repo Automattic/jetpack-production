@@ -39,6 +39,7 @@ This is an alpha version! The changes listed here are not final.
 - MCP: Mark tools that require individual approval and keep their settings when using "Enable all".
 - My Jetpack: Announce the same connection status on the header's account button as in its panel, and read that status first when the panel opens from the keyboard.
 - My Jetpack: Explain why a Jetpack Pro license can't be activated on a site.
+- My Jetpack: Keep Connect disabled in a feature's details while the feature is being turned on or off.
 - My Jetpack: Keep the "Scan found threats" notice and the Protect card warning when refreshing the Scan status fails.
 - My Jetpack: Match the Protect card's threat counts to the Protect page after the site fixes a threat, before the next scan.
 - My Jetpack: Show Newsletter as included on WordPress.com plans instead of offering Jetpack Pro, and leave out the Jetpack fees there.

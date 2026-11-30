@@ -29,6 +29,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Anti-spam: Count every WordPress.com plan as including Anti-spam, since each gets the full Akismet service.
+- Features: Keep Connect disabled in a feature's details while the feature is being turned on or off.
 - Features: Recognize WordPress.com plans that include Podcast and Forms file uploads.
 - Features: Show Newsletter as included on WordPress.com plans instead of offering Jetpack Pro, and leave out the Jetpack fees there.
 - Features: Stop naming Jetpack plans in feature details on WordPress.com sites.
