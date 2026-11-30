@@ -11,6 +11,6 @@ __( "Human", "jetpack-premium-analytics-pkg" );
 __( "AI bots", "jetpack-premium-analytics-pkg" );
 __( "Other bots", "jetpack-premium-analytics-pkg" );
 __( "Blocked", "jetpack-premium-analytics-pkg" );
+__( "%s of requests", "jetpack-premium-analytics-pkg" );
 __( "We couldn't load your requests. Please try again in a moment.", "jetpack-premium-analytics-pkg" );
 __( "Requests are available for up to a year at a time. Choose a shorter period.", "jetpack-premium-analytics-pkg" );
-__( "%s of requests", "jetpack-premium-analytics-pkg" );
