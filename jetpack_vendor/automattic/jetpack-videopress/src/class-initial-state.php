@@ -97,7 +97,7 @@ class Initial_State {
 	/**
 	 * The initial-state payload and the connection state, as one inline script.
 	 *
-	 * @since 0.64.0-alpha
+	 * @since 0.64.0
 	 *
 	 * @return string
 	 */
