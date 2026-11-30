@@ -5,15 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.19.2-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.19.2] - 2026-11-30
 ### Changed
-- Admin shell: Decide whether the dashboard joins the shell with the same check that registers its page.
+- Admin shell: Decide whether the dashboard joins the shell with the same check that registers its page. [#55310]
 
 ### Fixed
-- Subscribers: Show "Remove subscribers" on the bulk removal button until the count loads, say why a click before then does nothing, and stop retrying a removal status check that cannot succeed.
+- Subscribers: Show "Remove subscribers" on the bulk removal button until the count loads, say why a click before then does nothing, and stop retrying a removal status check that cannot succeed. [#54992]
 
 ## [0.19.1] - 2026-11-23
 ### Changed
@@ -514,7 +511,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies. [#46143]
 
-[0.19.2-alpha]: https://github.com/Automattic/jetpack-newsletter/compare/v0.19.1...v0.19.2-alpha
+[0.19.2]: https://github.com/Automattic/jetpack-newsletter/compare/v0.19.1...v0.19.2
 [0.19.1]: https://github.com/Automattic/jetpack-newsletter/compare/v0.19.0...v0.19.1
 [0.19.0]: https://github.com/Automattic/jetpack-newsletter/compare/v0.18.5...v0.19.0
 [0.18.5]: https://github.com/Automattic/jetpack-newsletter/compare/v0.18.4...v0.18.5
