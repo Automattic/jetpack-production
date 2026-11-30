@@ -20,6 +20,7 @@ This is an alpha version! The changes listed here are not final.
 - Devices: Add a bar chart of views by device over time, with the previous period's total beside each bar. Stacked bar tooltips, such as Requests by source, now end with a Total row. Chart tooltips in narrow cards now shorten their dates and stay inside the card instead of adding a scrollbar.
 - Offer an Upgrade to Parse.ly card at the foot of the Stats Settings page.
 - Offer an Upgrade to Parse.ly item in the Stats options menu.
+- Tags & categories report: Add Tags and Categories tabs, and open the matching tab from the widget's View all.
 - Top tags & categories: Let the widget show only tags or only categories.
 - Widgets toolkit: Add a stacked area chart component.
 

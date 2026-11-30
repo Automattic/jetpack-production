@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Let WordPress.com sites that run a block theme edit their newsletter email design, and keep that access after a switch to a classic theme.
 - Premium Analytics: Add a bar chart of views by device over time to the Devices widget, with the previous period's total beside each bar. Stacked bar tooltips, such as Requests by source, now end with a Total row. Chart tooltips in narrow cards now shorten their dates and stay inside the card instead of adding a scrollbar.
 - Premium Analytics: Add Items sold to the Store performance metrics.
+- Premium Analytics: Add Tags and Categories tabs to the Tags & categories report, and open the matching tab from the widget's View all.
 - Premium Analytics: Drop the "N more" count below the Latest subscribers list.
 - Premium Analytics: Let the Top tags & categories widget show only tags or only categories.
 - Premium Analytics: Open a page's own report, /report/page/<id>, from the Top posts & pages card and the Posts & pages report.
