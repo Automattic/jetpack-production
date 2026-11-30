@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - Add the eligibility check that decides which sites and users see the Upgrade to Parse.ly prompts.
 - Add the promo cards the Upgrade to Parse.ly prompts render in the Stats options menu and Settings.
 - AI tab: Add the Requests by source widget, behind the AI tab feature flag.
+- AI tab: Show the comparison period in Requests by source, behind the AI tab feature flag.
 - Dashboard: Let a section declare that it runs without a Jetpack connection, and open the dashboard on a disconnected site that has one, with a connect prompt in the other tabs.
 - Devices: Add a bar chart of views by device over time, with the previous period's total beside each bar. Stacked bar tooltips, such as Requests by source, now end with a Total row. Chart tooltips in narrow cards now shorten their dates and stay inside the card instead of adding a scrollbar.
 - Offer an Upgrade to Parse.ly card at the foot of the Stats Settings page.
