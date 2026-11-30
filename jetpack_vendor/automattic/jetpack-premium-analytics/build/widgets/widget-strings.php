@@ -31,6 +31,7 @@ _x( 'The external links your visitors clicked most often, sorted by clicks.', 'w
 _x( 'Devices', 'widget title', 'jetpack-premium-analytics-pkg' );
 _x( 'Top device types and screen sizes for your visitors.', 'widget description', 'jetpack-premium-analytics-pkg' );
 _x( 'A breakdown of the device types your visitors used, sorted by views.', 'widget help content', 'jetpack-premium-analytics-pkg' );
+_x( 'Semi-circle chart', 'widget attribute option label', 'jetpack-premium-analytics-pkg' );
 _x( 'Email breakdown', 'widget title', 'jetpack-premium-analytics-pkg' );
 _x( 'Breaks a sent email down by countries, devices, email clients, or clicked links.', 'widget description', 'jetpack-premium-analytics-pkg' );
 _x( 'Breaks a sent email down by countries, devices, email clients, or clicked links.', 'widget help content', 'jetpack-premium-analytics-pkg' );

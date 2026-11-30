@@ -92,6 +92,7 @@ _x( "%1$s (%2$s)", "metric with its comparison period", "jetpack-premium-analyti
 __( "No data", "jetpack-premium-analytics-pkg" );
 _x( "%1$s %2$s", "chart tooltip: value and metric", "jetpack-premium-analytics-pkg" );
 __( "No data for %s", "jetpack-premium-analytics-pkg" );
+__( "Total", "jetpack-premium-analytics-pkg" );
 __( "Could not download report.", "jetpack-premium-analytics-pkg" );
 __( "Download CSV", "jetpack-premium-analytics-pkg" );
 __( "Title", "jetpack-premium-analytics-pkg" );
