@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Admin shell: Switch between Jetpack dashboards without a page load by default. Add `?jetpack_admin_shell=0` to a URL to turn it off for that page load.
 - Update package dependencies.
 
+### Fixed
+- Admin shell: Keep showing a dashboard's loading header and progress bar when you leave it and come back before it opens.
+
 ## [0.16.0] - 2026-11-30
 ### Added
 - Admin shell: Add an optional member `data` key for the page data a guest dashboard needs. [#55309]
