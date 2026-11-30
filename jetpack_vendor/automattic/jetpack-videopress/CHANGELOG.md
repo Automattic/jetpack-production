@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Update package dependencies.
+- Video block: Explain why a video preview failed to load, show the error in the standard error style, and make "Choose another video" return to the upload screen.
 
 ## [0.65.0] - 2026-11-30
 ### Changed

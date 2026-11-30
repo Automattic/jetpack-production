@@ -6,6 +6,9 @@
 
 This is an alpha version! The changes listed here are not final.
 
+### Enhancements
+- VideoPress: Explain why a video preview failed to load in the VideoPress block and make "Choose another video" return to the upload screen.
+
 ### Bug fixes
 - Forms: List every invalid field in the error summary when a form is submitted completely empty.
 
