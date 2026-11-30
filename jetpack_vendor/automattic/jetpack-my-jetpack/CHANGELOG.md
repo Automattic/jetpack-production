@@ -14,6 +14,9 @@ This is an alpha version! The changes listed here are not final.
 - Overview: Leave products that only need a connected account out of the status section.
 - Update package dependencies.
 
+### Fixed
+- Features: Stop naming Jetpack bundles in the Activity Log details on WordPress.com.
+
 ## [6.20.0] - 2026-11-30
 ### Added
 - Features: Add an SEO card that turns the SEO page and its features on or off. [#55276]

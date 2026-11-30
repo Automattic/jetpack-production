@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Bug fixes
 - Forms: List every invalid field in the error summary when a form is submitted completely empty.
+- My Jetpack: Stop naming Jetpack bundles in the Activity Log details on WordPress.com.
 - SEO: Keep a password-protected post's SEO description out of its social sharing tags.
 - SEO: Show the "Notify search engines when content changes" toggle right away instead of a loading message.
 
