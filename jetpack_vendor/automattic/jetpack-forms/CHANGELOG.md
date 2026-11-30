@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Fixed
+- List every invalid field in the error summary when a form is submitted completely empty.
+
 ## [8.4.1] - 2026-11-23
 ### Changed
 - Abilities: Mark abilities as public with the `meta.public` flag. [#55104]
