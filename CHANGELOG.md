@@ -49,6 +49,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Stop naming Jetpack plans in feature details on WordPress.com sites.
 - My Jetpack: Stop offering an Anti-spam upgrade on WordPress.com plans, which already include Akismet.
 - My Jetpack: Stop offering an upgrade for Podcast and Forms file uploads on WordPress.com plans that already include them.
+- Newsletter: Avoid repeated database queries on every request when the Subscribe and Subscriber Login block placements were never configured.
 - Premium Analytics: Keep the Download CSV action in place while a widget refreshes its data, so the Traffic summary chart no longer jumps when returning to the tab.
 - Premium Analytics: Keep the Download CSV button on report pages while the report refreshes, so it no longer blinks or drops keyboard focus.
 - Premium Analytics: Load Stats report rows as the table scrolls, so a report with thousands of rows opens without freezing the browser.
