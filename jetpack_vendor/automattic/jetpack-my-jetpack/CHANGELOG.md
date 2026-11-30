@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Features: Restyle the SEO artwork.
+- Overview: Leave products that only need a connected account out of the status section.
 - Update package dependencies.
 
 ## [6.20.0] - 2026-11-30
