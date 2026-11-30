@@ -5,12 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.2.0-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.2.0] - 2026-11-30
 ### Added
-- Add `trackWhatsNew()`, which records in Tracks what users do with the What's new surface.
+- Add `trackWhatsNew()`, which records in Tracks what users do with the What's new surface. [#55341]
 
 ## 0.1.0 - 2026-11-23
 ### Added
@@ -25,4 +22,4 @@ This is an alpha version! The changes listed here are not final.
 - Accept a slash in the name of a channel, so a host can name a channel for each of its pages. [#55255]
 - Strip styles, classes and ids from the body of an announcement, and keep its URLs to http and https. [#55175]
 
-[0.2.0-alpha]: https://github.com/Automattic/jetpack-announcements/compare/v0.1.0...v0.2.0-alpha
+[0.2.0]: https://github.com/Automattic/jetpack-announcements/compare/v0.1.0...v0.2.0
