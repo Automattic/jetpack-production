@@ -5,9 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.26.1-alpha] - unreleased
+## [0.27.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
+
+### Added
+- Stats abilities: limit free sites created on or after a configurable start date to the last 30 days of Stats, and return one `jetpack_stats_requires_plan` refusal for data a plan lacks.
 
 ### Changed
 - Abilities: write ability and schema descriptions as plain English for agents, and keep only labels translated.
@@ -466,7 +469,7 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - Fixing static method which was called without self reference. [#26640]
 
-[0.26.1-alpha]: https://github.com/Automattic/jetpack-stats/compare/v0.26.0...v0.26.1-alpha
+[0.27.0-alpha]: https://github.com/Automattic/jetpack-stats/compare/v0.26.0...v0.27.0-alpha
 [0.26.0]: https://github.com/Automattic/jetpack-stats/compare/v0.25.0...v0.26.0
 [0.25.0]: https://github.com/Automattic/jetpack-stats/compare/v0.24.2...v0.25.0
 [0.24.2]: https://github.com/Automattic/jetpack-stats/compare/v0.24.1...v0.24.2

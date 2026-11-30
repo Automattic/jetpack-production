@@ -12,7 +12,7 @@ namespace Automattic\Jetpack\Stats;
  */
 class Package_Version {
 
-	const PACKAGE_VERSION = '0.26.1-alpha';
+	const PACKAGE_VERSION = '0.27.0-alpha';
 
 	const PACKAGE_SLUG = 'stats';
 

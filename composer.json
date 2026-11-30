@@ -62,7 +62,7 @@
 		"automattic/jetpack-search": "^8.4.6-alpha",
 		"automattic/jetpack-seo": "^0.14.1-alpha",
 		"automattic/jetpack-sharing-likes": "^0.6.4",
-		"automattic/jetpack-stats": "^0.26.1-alpha",
+		"automattic/jetpack-stats": "^0.27.0-alpha",
 		"automattic/jetpack-stats-admin": "^0.41.2-alpha",
 		"automattic/jetpack-status": "^7.1.2",
 		"automattic/jetpack-sync": "^5.7.2-alpha",

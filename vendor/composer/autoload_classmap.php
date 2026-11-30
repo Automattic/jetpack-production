@@ -617,6 +617,7 @@ return array(
     'Automattic\\Jetpack\\Stats\\Main' => $baseDir . '/jetpack_vendor/automattic/jetpack-stats/src/class-main.php',
     'Automattic\\Jetpack\\Stats\\Options' => $baseDir . '/jetpack_vendor/automattic/jetpack-stats/src/class-options.php',
     'Automattic\\Jetpack\\Stats\\Package_Version' => $baseDir . '/jetpack_vendor/automattic/jetpack-stats/src/class-package-version.php',
+    'Automattic\\Jetpack\\Stats\\Plan_Window' => $baseDir . '/jetpack_vendor/automattic/jetpack-stats/src/class-plan-window.php',
     'Automattic\\Jetpack\\Stats\\REST_Provider' => $baseDir . '/jetpack_vendor/automattic/jetpack-stats/src/class-rest-provider.php',
     'Automattic\\Jetpack\\Stats\\Settings' => $baseDir . '/jetpack_vendor/automattic/jetpack-stats/src/class-settings.php',
     'Automattic\\Jetpack\\Stats\\Tracking_Pixel' => $baseDir . '/jetpack_vendor/automattic/jetpack-stats/src/class-tracking-pixel.php',
