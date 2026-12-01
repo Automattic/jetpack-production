@@ -28,6 +28,7 @@ This is an alpha version! The changes listed here are not final.
 - SEO: Keep a password-protected post's SEO description out of its social sharing tags.
 - SEO: Show the "Notify search engines when content changes" toggle right away instead of a loading message.
 - Sharing Buttons block: Keep button labels readable on dark backgrounds.
+- Sitemaps: Use CSS to keep XML sitemaps readable in browsers removing XSLT support.
 - Social: Share the post when the share-post ability is called with no connections to skip.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
