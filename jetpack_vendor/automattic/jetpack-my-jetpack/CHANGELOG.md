@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies.
 
+### Fixed
+- Features: Stop listing multi-step forms as free on WordPress.com, and name every Forms feature a plan upgrade adds.
+
 ## [6.20.1] - 2026-12-01
 ### Changed
 - Features: Restyle the SEO artwork. [#55469]

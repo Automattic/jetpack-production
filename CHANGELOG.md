@@ -20,6 +20,7 @@ This is an alpha version! The changes listed here are not final.
 - Forms: List every invalid field in the error summary when a form is submitted completely empty.
 - Forms: Show "The form you are trying to submit is empty." when a single-step form is submitted with every field blank.
 - My Jetpack: Fix oversized text and buttons in notices.
+- My Jetpack: Stop listing multi-step forms as free on WordPress.com, and name every Forms feature a plan upgrade adds.
 - My Jetpack: Stop naming Jetpack bundles in the Activity Log details on WordPress.com.
 - Premium Analytics: Give each device in the Devices widget a fixed color, so it matches between the half ring and the bar chart.
 - Premium Analytics: Show the link to the live post for post types that are not in the REST API, also when the post page is opened directly.
