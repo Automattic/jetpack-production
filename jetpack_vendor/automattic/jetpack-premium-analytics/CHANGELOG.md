@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Top pages: Explain the mark beside a post published in the selected period in a tooltip.
+
 ### Fixed
 - Devices: Give each device a fixed color, so it matches between the half ring and the bar chart.
 - Show the loading state while offline instead of the previous period's data, its CSV download, or a false "No data found".
