@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Update package dependencies.
+
 ### Fixed
 - Improve keyboard navigation and accessible labels across the SEO dashboard.
 - Settings: Show the "Notify search engines when content changes" toggle right away instead of a loading message.

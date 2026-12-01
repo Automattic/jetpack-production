@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Update package dependencies.
+
 ## [0.6.0] - 2026-11-30
 ### Added
 - Let the WooCommerce tab work on a disconnected store that reads local data first, and show WooCommerce Analytics' Data status there. [#55289]

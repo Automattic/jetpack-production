@@ -14,7 +14,7 @@
 		"automattic/block-delimiter": "^0.4.3",
 		"automattic/jetpack-a8c-mc-stats": "^4.1.0",
 		"automattic/jetpack-account-protection": "^0.4.4",
-		"automattic/jetpack-activity-log": "^0.7.9",
+		"automattic/jetpack-activity-log": "^0.7.10-alpha",
 		"automattic/jetpack-admin-ui": "^0.17.0",
 		"automattic/jetpack-agents-manager": "^0.12.14-alpha",
 		"automattic/jetpack-assets": "^5.0.22",
@@ -71,7 +71,7 @@
 		"automattic/jetpack-woocommerce-stats": "^0.6.1-alpha",
 		"automattic/jetpack-wp-abilities": "^0.3.2-alpha",
 		"automattic/jetpack-ads": "^0.1.12-alpha",
-		"automattic/jetpack-wp-build-polyfills": "^0.8.1",
+		"automattic/jetpack-wp-build-polyfills": "^0.8.2-alpha",
 		"automattic/woocommerce-analytics": "^0.19",
 		"wp-php-toolkit/reprint-server": "0.11.2"
 	},

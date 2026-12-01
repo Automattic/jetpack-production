@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Update package dependencies.
+
 ## [0.2.0] - 2026-11-30
 ### Added
 - Add `trackWhatsNew()`, which records in Tracks what users do with the What's new surface. [#55341]

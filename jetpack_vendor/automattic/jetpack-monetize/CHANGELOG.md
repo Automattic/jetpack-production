@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Turn ads on from the Ads tab, offer Jetpack Pro in upgrade links, open the Payments tab from Newsletter's paid plan buttons, and polish copy, layout and dialogs based on testing feedback.
+- Update package dependencies.
 
 ## [0.4.0] - 2026-11-30
 ### Added
