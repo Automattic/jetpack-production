@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Explain the mark beside a post published in the selected period in a Top pages tooltip.
 - Protect: Name WordPress.com as the firewall provider on WordPress.com sites.
 - SEO: Add Open Graph and X card tags to your pages when SEO tools are on, so shared links show your SEO title, description and image without needing Social or Sharing.
+- Sitemaps: Add type-specific headings and show when a sitemap has no entries.
 - VideoPress: Explain why a video preview failed to load in the VideoPress block and make "Choose another video" return to the upload screen.
 
 ### Bug fixes
