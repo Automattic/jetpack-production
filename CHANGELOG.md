@@ -8,6 +8,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Enhancements
 - Dashboard: Switch between Jetpack dashboards in wp-admin without a page load.
+- Newsletter: Open the new-tier form when adding plans from the Paid newsletter card.
 - Notifications: Show a "Manage your notifications" tooltip when hovering the admin bar bell.
 - Podcast: Mark podcast episodes with a "Podcast episode" label in the Posts list.
 - Premium Analytics: Explain the mark beside a post published in the selected period in a Top pages tooltip.

@@ -1027,39 +1027,39 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-status/src/class-modules.php'
 	),
 	'Automattic\\Jetpack\\Monetize\\Ads_Wpcom_Settings' => array(
-		'version' => '0.4.1.0-alpha1796071810',
+		'version' => '0.5.0.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-monetize/src/class-ads-wpcom-settings.php'
 	),
 	'Automattic\\Jetpack\\Monetize\\Dashboard' => array(
-		'version' => '0.4.1.0-alpha1796071810',
+		'version' => '0.5.0.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-monetize/src/class-dashboard.php'
 	),
 	'Automattic\\Jetpack\\Monetize\\Dashboard_Section' => array(
-		'version' => '0.4.1.0-alpha1796071810',
+		'version' => '0.5.0.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-monetize/src/interface-dashboard-section.php'
 	),
 	'Automattic\\Jetpack\\Monetize\\Sections\\Ads' => array(
-		'version' => '0.4.1.0-alpha1796071810',
+		'version' => '0.5.0.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-monetize/src/sections/class-ads.php'
 	),
 	'Automattic\\Jetpack\\Monetize\\Sections\\Overview' => array(
-		'version' => '0.4.1.0-alpha1796071810',
+		'version' => '0.5.0.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-monetize/src/sections/class-overview.php'
 	),
 	'Automattic\\Jetpack\\Monetize\\Sections\\Payments' => array(
-		'version' => '0.4.1.0-alpha1796071810',
+		'version' => '0.5.0.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-monetize/src/sections/class-payments.php'
 	),
 	'Automattic\\Jetpack\\Monetize\\Sections\\Subscribers' => array(
-		'version' => '0.4.1.0-alpha1796071810',
+		'version' => '0.5.0.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-monetize/src/sections/class-subscribers.php'
 	),
 	'Automattic\\Jetpack\\Monetize\\Tracks' => array(
-		'version' => '0.4.1.0-alpha1796071810',
+		'version' => '0.5.0.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-monetize/src/class-tracks.php'
 	),
 	'Automattic\\Jetpack\\Monetize\\WPCOM_Proxy' => array(
-		'version' => '0.4.1.0-alpha1796071810',
+		'version' => '0.5.0.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-monetize/src/class-wpcom-proxy.php'
 	),
 	'Automattic\\Jetpack\\Monitor\\Monitor' => array(
@@ -1243,31 +1243,31 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-wpcom-products.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Action_Bar' => array(
-		'version' => '0.19.3.0-alpha1796059938',
+		'version' => '0.19.3.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-action-bar.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Freshly_Pressed' => array(
-		'version' => '0.19.3.0-alpha1796059938',
+		'version' => '0.19.3.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-freshly-pressed.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Reader_Link' => array(
-		'version' => '0.19.3.0-alpha1796059938',
+		'version' => '0.19.3.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-reader-link.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Settings' => array(
-		'version' => '0.19.3.0-alpha1796059938',
+		'version' => '0.19.3.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-settings.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Subscriber_Stats_Controller' => array(
-		'version' => '0.19.3.0-alpha1796059938',
+		'version' => '0.19.3.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-subscriber-stats-controller.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Urls' => array(
-		'version' => '0.19.3.0-alpha1796059938',
+		'version' => '0.19.3.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-urls.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Writing_Prompt_Widget' => array(
-		'version' => '0.19.3.0-alpha1796059938',
+		'version' => '0.19.3.0-alpha1796139800',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-writing-prompt-widget.php'
 	),
 	'Automattic\\Jetpack\\Partner' => array(
