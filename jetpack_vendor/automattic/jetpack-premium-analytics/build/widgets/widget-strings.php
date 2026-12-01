@@ -134,6 +134,9 @@ _x( 'Categories', 'widget attribute option label', 'jetpack-premium-analytics-pk
 _x( 'Top AI companies', 'widget title', 'jetpack-premium-analytics-pkg' );
 _x( 'The AI companies whose bots sent the most requests.', 'widget description', 'jetpack-premium-analytics-pkg' );
 _x( 'The AI companies whose bots sent the most requests, including requests we blocked. Open a company to see its bots.', 'widget help content', 'jetpack-premium-analytics-pkg' );
+_x( 'Top pages by AI bot requests', 'widget title', 'jetpack-premium-analytics-pkg' );
+_x( 'The pages AI bots requested the most.', 'widget description', 'jetpack-premium-analytics-pkg' );
+_x( 'The pages AI bots requested most over the selected period. Visits from people who followed a link in an AI app are not counted here.', 'widget help content', 'jetpack-premium-analytics-pkg' );
 _x( 'Top platforms', 'widget title', 'jetpack-premium-analytics-pkg' );
 _x( 'Top browsers and operating systems your visitors use.', 'widget description', 'jetpack-premium-analytics-pkg' );
 _x( 'A breakdown of the operating systems and browsers your visitors used, sorted by views.', 'widget help content', 'jetpack-premium-analytics-pkg' );
