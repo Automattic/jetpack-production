@@ -9,11 +9,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Post page: Add the Top AI companies widget for the post, behind the AI tab feature flag.
+
 ### Changed
 - Top pages: Explain the mark beside a post published in the selected period in a tooltip.
 
 ### Fixed
 - Devices: Give each device a fixed color, so it matches between the half ring and the bar chart.
+- Post page: Show the link to the live post for post types that are not in the REST API, also when the post page is opened directly.
 - Show the loading state while offline instead of the previous period's data, its CSV download, or a false "No data found".
 
 ## [0.20.0] - 2026-11-30
