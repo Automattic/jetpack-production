@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Show the loading state while offline instead of the previous period's data, its CSV download, or a false "No data found".
 - SEO: Keep a password-protected post's SEO description out of its social sharing tags.
 - SEO: Show the "Notify search engines when content changes" toggle right away instead of a loading message.
+- Sharing Buttons block: Keep button labels readable on dark backgrounds.
 - Social: Share the post when the share-post ability is called with no connections to skip.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
