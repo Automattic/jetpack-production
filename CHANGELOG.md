@@ -8,6 +8,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Enhancements
 - Dashboard: Switch between Jetpack dashboards in wp-admin without a page load.
+- Notifications: Show a "Manage your notifications" tooltip when hovering the admin bar bell.
 - SEO: Add Open Graph and X card tags to your pages when SEO tools are on, so shared links show your SEO title, description and image without needing Social or Sharing.
 - VideoPress: Explain why a video preview failed to load in the VideoPress block and make "Choose another video" return to the upload screen.
 
