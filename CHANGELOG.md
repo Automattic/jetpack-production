@@ -26,6 +26,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Show the loading state while offline instead of the previous period's data, its CSV download, or a false "No data found".
 - SEO: Improve keyboard navigation and accessible labels across the dashboard.
 - SEO: Keep a password-protected post's SEO description out of its social sharing tags.
+- SEO: Keep the "Notify search engines when content changes" toggle in step with the saved setting when you switch tabs during a save.
 - SEO: Show the "Notify search engines when content changes" toggle right away instead of a loading message.
 - Sharing Buttons block: Keep button labels readable on dark backgrounds.
 - Sitemaps: Use CSS to keep XML sitemaps readable in browsers removing XSLT support.

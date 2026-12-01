@@ -551,9 +551,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-seo' => array(
-            'pretty_version' => '0.14.1-alpha.1796142225',
-            'version' => '0.14.1.0-alpha1796142225',
-            'reference' => '12bd562b7a52885163f0b5bcb58c67c5da65e849',
+            'pretty_version' => '0.14.1-alpha.1796148950',
+            'version' => '0.14.1.0-alpha1796148950',
+            'reference' => '21423e735cf8c4094fc43c47378e639c01219779',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-seo',
             'aliases' => array(),
