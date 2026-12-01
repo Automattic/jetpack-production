@@ -515,9 +515,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-publicize' => array(
-            'pretty_version' => '0.90.2-alpha.1796091526',
-            'version' => '0.90.2.0-alpha1796091526',
-            'reference' => 'b6b20bcfb8e9d9e5c75d65acfe53d79ecbc9dd2a',
+            'pretty_version' => '0.90.2-alpha.1796141769',
+            'version' => '0.90.2.0-alpha1796141769',
+            'reference' => '69a8251d45d94e136a343686dc75a859c85817d9',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-publicize',
             'aliases' => array(),
