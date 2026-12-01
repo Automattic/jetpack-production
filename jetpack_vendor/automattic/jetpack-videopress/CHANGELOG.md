@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 - Video block: Explain why a video preview failed to load, show the error in the standard error style, and make "Choose another video" return to the upload screen.
 
+### Fixed
+- Stats: Fix an error when another plugin replaces the response from WordPress.com.
+
 ## [0.65.0] - 2026-11-30
 ### Changed
 - VideoPress block and shortcode: play videos in the page on iPhones by default, instead of opening the system fullscreen player. Turning "Play Inline" off still gets the fullscreen player. [#55068]
