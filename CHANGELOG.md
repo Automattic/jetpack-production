@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 - VideoPress: Explain why a video preview failed to load in the VideoPress block and make "Choose another video" return to the upload screen.
 
 ### Bug fixes
+- Abilities: Fix an "already registered" notice for the Jetpack ability category.
 - Forms: List every invalid field in the error summary when a form is submitted completely empty.
 - My Jetpack: Fix oversized text and buttons in notices.
 - My Jetpack: Stop naming Jetpack bundles in the Activity Log details on WordPress.com.
