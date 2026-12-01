@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Bug fixes
 - Forms: List every invalid field in the error summary when a form is submitted completely empty.
+- My Jetpack: Fix oversized text and buttons in notices.
 - My Jetpack: Stop naming Jetpack bundles in the Activity Log details on WordPress.com.
 - Premium Analytics: Give each device in the Devices widget a fixed color, so it matches between the half ring and the bar chart.
 - Premium Analytics: Show the link to the live post for post types that are not in the REST API, also when the post page is opened directly.

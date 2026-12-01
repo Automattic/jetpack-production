@@ -21,7 +21,6 @@ __( "Select", "jetpack-my-jetpack" );
 __( "Features", "jetpack-my-jetpack" );
 __( "Help", "jetpack-my-jetpack" );
 __( "Jetpack", "jetpack-my-jetpack" );
-__( "An error occurred. Please try again.", "jetpack-my-jetpack" );
 __( "By clicking <strong>%1$s</strong> or <strong>%2$s</strong>, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-my-jetpack" );
 __( "By clicking the buttons above, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-my-jetpack" );
 __( "By clicking <strong>%s</strong>, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-my-jetpack" );
@@ -159,6 +158,7 @@ __( "Your site couldn’t reach WordPress.com. Ask your hosting provider to allo
 __( "WordPress.com is temporarily unavailable. Please try again in a minute.", "jetpack-my-jetpack" );
 __( "Your site got an unexpected response from WordPress.com. If your hosting provider filters outgoing connections, ask them to allow jetpack.wordpress.com.", "jetpack-my-jetpack" );
 __( "WordPress.com returned an unexpected response when registering your site. Please try again in a minute.", "jetpack-my-jetpack" );
+__( "An error occurred. Please try again.", "jetpack-my-jetpack" );
 __( "Over 5 million WordPress sites are faster and more secure", "jetpack-my-jetpack" );
 __( "Set up Jetpack", "jetpack-my-jetpack" );
 __( "Your account (connection owner)", "jetpack-my-jetpack" );

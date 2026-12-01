@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Features: Stop naming Jetpack bundles in the Activity Log details on WordPress.com.
+- Fix oversized text and buttons in notices.
 
 ## [6.20.0] - 2026-11-30
 ### Added
