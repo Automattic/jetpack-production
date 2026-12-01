@@ -21,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Admin shell: Don't show a temporary header or two loading indicators at once while Stats opens.
 - Devices: Give each device a fixed color, so it matches between the half ring and the bar chart.
 - Post page: Show the link to the live post for post types that are not in the REST API, also when the post page is opened directly.
 - Show the loading state while offline instead of the previous period's data, its CSV download, or a false "No data found".
