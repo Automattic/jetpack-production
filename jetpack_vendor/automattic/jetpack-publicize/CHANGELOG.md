@@ -15,7 +15,6 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Abilities: Share the post when the share-post ability is called with no connections to skip.
-- Register the Jetpack Social post meta for post types registered, or given `publicize` support, after `init` priority 20.
 
 ## [0.90.1] - 2026-11-30
 ### Changed
