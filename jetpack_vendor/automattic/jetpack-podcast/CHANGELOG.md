@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Add a show type (episodic or serial) setting to Feed settings and output it as the itunes:type feed tag.
 - Mark podcast episodes with a "Podcast episode" label in the Posts list.
+- Podcast: Add iHeartRadio to the podcast directories you can submit your show to.
 - Tracks: Record an event when an episode is published in the podcast category without audio.
 
 ### Changed
