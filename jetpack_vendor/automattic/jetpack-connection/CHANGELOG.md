@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [9.19.2-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Update package dependencies.
+
 ## [9.19.1] - 2026-12-01
 ### Changed
 - Abilities: write ability and schema descriptions as plain English for agents, and keep only labels translated. [#55611]
@@ -2291,6 +2298,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Separate the connection library into its own package.
 
+[9.19.2-alpha]: https://github.com/Automattic/jetpack-connection/compare/v9.19.1...v9.19.2-alpha
 [9.19.1]: https://github.com/Automattic/jetpack-connection/compare/v9.19.0...v9.19.1
 [9.19.0]: https://github.com/Automattic/jetpack-connection/compare/v9.18.3...v9.19.0
 [9.18.3]: https://github.com/Automattic/jetpack-connection/compare/v9.18.2...v9.18.3
