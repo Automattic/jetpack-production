@@ -51,7 +51,7 @@
 		"automattic/jetpack-newsletter": "^0.19.3-alpha",
 		"automattic/jetpack-paypal-payments": "^0.15.3-alpha",
 		"automattic/jetpack-plugins-installer": "^0.6.2",
-		"automattic/jetpack-podcast": "^2.2.10-alpha",
+		"automattic/jetpack-podcast": "^2.3.0-alpha",
 		"automattic/jetpack-post-list": "^0.10.14-alpha",
 		"automattic/jetpack-post-media": "^0.3.4",
 		"automattic/jetpack-premium-analytics": "^0.20.1-alpha",
