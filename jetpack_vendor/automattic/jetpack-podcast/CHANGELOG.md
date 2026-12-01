@@ -15,6 +15,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies.
 
+### Fixed
+- Stop hiding podcast category posts without an audio block from Query block previews in the editor.
+
 ## [2.2.9] - 2026-11-30
 ### Fixed
 - Episodes: List only posts that have an audio or podcast episode block in the episode dashboard. [#55418]
