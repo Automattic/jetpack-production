@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Abilities: write ability and schema descriptions as plain English for agents, and keep only labels translated.
 - Update package dependencies.
 
+### Fixed
+- Abilities: Share the post when the share-post ability is called with no connections to skip.
+
 ## [0.90.1] - 2026-11-30
 ### Changed
 - Admin shell: Decide whether the dashboard joins the shell with the same check that registers its page. [#55310]
