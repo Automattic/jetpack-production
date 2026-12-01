@@ -5,16 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.17.0-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.17.0] - 2026-12-01
 ### Changed
-- Admin shell: Switch between Jetpack dashboards without a page load by default. Add `?jetpack_admin_shell=0` to a URL to turn it off for that page load.
-- Update package dependencies.
+- Admin shell: Switch between Jetpack dashboards without a page load by default. Add `?jetpack_admin_shell=0` to a URL to turn it off for that page load. [#55406]
+- Update package dependencies. [#55595]
 
 ### Fixed
-- Admin shell: Keep showing a dashboard's loading header and progress bar when you leave it and come back before it opens.
+- Admin shell: Keep showing a dashboard's loading header and progress bar when you leave it and come back before it opens. [#55607]
 
 ## [0.16.0] - 2026-11-30
 ### Added
@@ -516,7 +513,7 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - Fixing menu visibility issues.
 
-[0.17.0-alpha]: https://github.com/Automattic/jetpack-admin-ui/compare/0.16.0...0.17.0-alpha
+[0.17.0]: https://github.com/Automattic/jetpack-admin-ui/compare/0.16.0...0.17.0
 [0.16.0]: https://github.com/Automattic/jetpack-admin-ui/compare/0.15.0...0.16.0
 [0.15.0]: https://github.com/Automattic/jetpack-admin-ui/compare/0.14.16...0.15.0
 [0.14.16]: https://github.com/Automattic/jetpack-admin-ui/compare/0.14.15...0.14.16
