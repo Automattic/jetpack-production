@@ -66,6 +66,7 @@ __( "Enable firewall", "jetpack-protect-pkg" );
 __( "Inspects every request against Jetpack’s firewall rules.", "jetpack-protect-pkg" );
 __( "Firewall", "jetpack-protect-pkg" );
 __( "Active", "jetpack-protect-pkg" );
+__( "WordPress.com provides a firewall for your site, so you’re all set.", "jetpack-protect-pkg" );
 __( "Your host provides a firewall for your site, so you’re all set.", "jetpack-protect-pkg" );
 __( "Your firewall has nothing to block right now. Turn the block list back on, or upgrade to get automatic rules that stop new attacks.", "jetpack-protect-pkg" );
 __( "Your firewall has nothing to block right now. Add IPs to block, or upgrade to get automatic rules that stop new attacks.", "jetpack-protect-pkg" );

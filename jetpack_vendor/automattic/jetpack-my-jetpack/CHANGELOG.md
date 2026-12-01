@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Protect: Name WordPress.com as the firewall provider in the Firewall tooltip on WordPress.com sites.
 - Update package dependencies.
 
 ### Fixed
