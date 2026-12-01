@@ -21,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Give each device in the Devices widget a fixed color, so it matches between the half ring and the bar chart.
 - Premium Analytics: Show the link to the live post for post types that are not in the REST API, also when the post page is opened directly.
 - Premium Analytics: Show the loading state while offline instead of the previous period's data, its CSV download, or a false "No data found".
+- SEO: Improve keyboard navigation and accessible labels across the dashboard.
 - SEO: Keep a password-protected post's SEO description out of its social sharing tags.
 - SEO: Show the "Notify search engines when content changes" toggle right away instead of a loading message.
 - Sharing Buttons block: Keep button labels readable on dark backgrounds.

@@ -20,6 +20,7 @@ __( "Help", "jetpack-components" );
 __( "Jetpack", "jetpack-components" );
 __( "Sections" );
 __( "There was an error testing Jetpack. Error: %s", "jetpack-components" );
+__( "SEO sections", "jetpack-seo" );
 __( "Overview", "jetpack-seo" );
 __( "Content", "jetpack-seo" );
 _x( "GEO", "Generative Engine Optimization; the SEO dashboard tab label", "jetpack-seo" );
