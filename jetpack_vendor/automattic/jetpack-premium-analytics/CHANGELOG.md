@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 - Post page: Add the Top AI companies widget for the post, behind the AI tab feature flag.
 
 ### Changed
+- AI tab: Head the Top AI companies figures as Crawl requests, the rows as Bots once a company is opened, and return to All AI companies.
 - Top pages: Explain the mark beside a post published in the selected period in a tooltip.
 
 ### Fixed

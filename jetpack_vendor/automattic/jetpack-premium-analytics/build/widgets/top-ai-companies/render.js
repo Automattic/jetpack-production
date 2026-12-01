@@ -6,12 +6,13 @@
 // translation files resolve. Never loaded at runtime: the generated PHP
 // loaders are pinned to the .min.js sibling.
 
+__( "Bots", "jetpack-premium-analytics-pkg" );
 __( "Unnamed bots", "jetpack-premium-analytics-pkg" );
 __( "Other companies", "jetpack-premium-analytics-pkg" );
+__( "Companies", "jetpack-premium-analytics-pkg" );
 __( "Unattributed", "jetpack-premium-analytics-pkg" );
 __( "View the other companies", "jetpack-premium-analytics-pkg" );
 __( "View the bots of %s", "jetpack-premium-analytics-pkg" );
-__( "Companies", "jetpack-premium-analytics-pkg" );
-__( "All companies", "jetpack-premium-analytics-pkg" );
+__( "All AI companies", "jetpack-premium-analytics-pkg" );
 __( "We couldn't load the AI companies. Please try again in a moment.", "jetpack-premium-analytics-pkg" );
 __( "Requests are available for up to a year at a time. Choose a shorter period.", "jetpack-premium-analytics-pkg" );
