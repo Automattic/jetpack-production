@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Tracks: Record an event when an episode is published in the podcast category without audio.
+
 ### Changed
 - Update package dependencies.
 
