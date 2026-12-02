@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Hide the WooCommerce tab on self-hosted stores by default while keeping it available on WordPress.com sites.
 - Update package dependencies.
 
+### Fixed
+- WooCommerce Stats: Count unpaid orders by creation date in Payment status, and show Orders fulfillment only with WooCommerce's fulfillments feature.
+
 ## [0.6.0] - 2026-11-30
 ### Added
 - Let the WooCommerce tab work on a disconnected store that reads local data first, and show WooCommerce Analytics' Data status there. [#55289]
