@@ -21,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Bug fixes
 - Abilities: Fix an "already registered" notice for the Jetpack ability category.
+- Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.
 - Forms: List every invalid field in the error summary when a form is submitted completely empty.
 - Forms: Show "The form you are trying to submit is empty." when a single-step form is submitted with every field blank.
 - My Jetpack: Fix oversized text and buttons in notices.
