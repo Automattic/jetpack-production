@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies.
 
+### Fixed
+- Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
+
 ## [9.19.1] - 2026-12-01
 ### Changed
 - Abilities: write ability and schema descriptions as plain English for agents, and keep only labels translated. [#55611]
