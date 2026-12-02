@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - SEO: Add a Connect Bing button to Site verification, so sites can verify with Bing Webmaster Tools without copying a code.
 - SEO: Add Open Graph and X card tags to your pages when SEO tools are on, so shared links show your SEO title, description and image without needing Social or Sharing.
 - Sitemaps: Add type-specific headings and show when a sitemap has no entries.
+- VideoPress: Add a setting to turn off downloads for every video on the site.
 - VideoPress: Explain why a video preview failed to load in the VideoPress block and make "Choose another video" return to the upload screen.
 
 ### Bug fixes

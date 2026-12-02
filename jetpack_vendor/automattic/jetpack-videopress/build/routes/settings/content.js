@@ -139,6 +139,8 @@ __( "This follows your site’s Privacy setting. To change who can view your vid
 __( "Private videos won't play for signed-out visitors.", "jetpack-videopress-pkg" );
 __( "Allow sharing", "jetpack-videopress-pkg" );
 __( "When enabled, each video’s own Share setting decides whether viewers can share the video link. Turn it off to hide the share menu on every video and stop it from being turned on for individual videos.", "jetpack-videopress-pkg" );
+__( "Allow downloads", "jetpack-videopress-pkg" );
+__( "When enabled, each video’s own Allow download setting decides whether viewers can download it. Turn it off to stop downloads on every video and stop it from being turned on for individual videos.", "jetpack-videopress-pkg" );
 __( "Automatically generate subtitles for new videos", "jetpack-videopress-pkg" );
 __( "When enabled, subtitles are generated automatically for videos uploaded to this site. Existing subtitles are not affected.", "jetpack-videopress-pkg" );
 __( "Preload video data when pages load", "jetpack-videopress-pkg" );

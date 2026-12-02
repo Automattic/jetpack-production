@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Sync the VideoPress download setting to WordPress.com.
+
 ### Fixed
 - WooCommerce Analytics: Resend an order's refunds when WooCommerce re-imports the order, and sync fulfillment statuses on WooCommerce 10.7 and later.
 
