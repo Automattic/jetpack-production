@@ -623,9 +623,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-woocommerce-stats' => array(
-            'pretty_version' => '0.6.1-alpha.1796162931',
-            'version' => '0.6.1.0-alpha1796162931',
-            'reference' => 'c8a236423431aaf89c459a29b19fa826eb519e00',
+            'pretty_version' => '0.7.0-alpha.1796219254',
+            'version' => '0.7.0.0-alpha1796219254',
+            'reference' => '2c537c264a7d1b3acafc7d1bfed99e5389d96b7c',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-woocommerce-stats',
             'aliases' => array(),
