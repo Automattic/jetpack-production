@@ -14,6 +14,9 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 - Use a 1120px column on every tab but Settings, turn ads on and off from the Ads tab, and tidy the Stripe, payment plan, ads and Overview layouts based on design feedback.
 
+### Fixed
+- Ads: Show the unsafe-site and lapsed-plan notices on sites not hosted on WordPress.com Simple.
+
 ## [0.4.0] - 2026-11-30
 ### Added
 - Open Monetize from other Jetpack dashboards without a page load while the admin shell is on. [#55468]
