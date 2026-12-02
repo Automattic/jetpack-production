@@ -571,10 +571,11 @@ __( "Backup was manually turned off. Please <a>contact support</a> to reactivate
 __( "Your backups are still running. Activate Backup to browse and restore them from your WordPress dashboard.", "jetpack-my-jetpack" );
 __( "The last backup attempt failed.", "jetpack-my-jetpack" );
 __( "Check out our troubleshooting guide.", "jetpack-my-jetpack" );
-__( "Undo", "jetpack-my-jetpack" );
-__( "Activity Detected", "jetpack-my-jetpack" );
-__( "via %s (MCP)", "jetpack-my-jetpack" );
-__( "MCP client", "jetpack-my-jetpack" );
+_x( "%1$s %2$s", "date and time", "jetpack-my-jetpack" );
+__( "Generating backup…", "jetpack-my-jetpack" );
+__( "Your latest backup didn’t complete. We’ll try again shortly.", "jetpack-my-jetpack" );
+__( "We are having trouble backing up your site.", "jetpack-my-jetpack" );
+__( "Last backup: %s", "jetpack-my-jetpack" );
 __( "Your speed has improved by %d points! Boost is working to enhance your performance with automated tools.", "jetpack-my-jetpack" );
 __( "Your site is fast! Boost is working to enhance your performance with automated tools.", "jetpack-my-jetpack" );
 __( "Visit the Boost dashboard to view your historical speed scores and manage your product settings.", "jetpack-my-jetpack" );

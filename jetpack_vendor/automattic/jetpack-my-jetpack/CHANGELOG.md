@@ -5,14 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [6.20.2-alpha] - unreleased
+## [6.21.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Backup card: Show when the last backup finished, or whether one is running, and link straight to the Backup dashboard.
 - Onboarding: Record the HTTP status of a failed connection request.
 - Protect: Name WordPress.com as the firewall provider in the Firewall tooltip on WordPress.com sites.
 - Update package dependencies.
+
+### Removed
+- Remove the `my-jetpack/v1/site/backup/undo-event` REST route and deprecate the method behind it.
 
 ### Fixed
 - Features: Stop listing multi-step forms as free on WordPress.com, and name every Forms feature a plan upgrade adds.
@@ -3368,7 +3372,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Created package
 
-[6.20.2-alpha]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.20.1...6.20.2-alpha
+[6.21.0-alpha]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.20.1...6.21.0-alpha
 [6.20.1]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.20.0...6.20.1
 [6.20.0]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.19.0...6.20.0
 [6.19.0]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.18.2...6.19.0
