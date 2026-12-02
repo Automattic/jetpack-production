@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [5.7.3-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Fixed
+- WooCommerce Analytics: Resend an order's refunds when WooCommerce re-imports the order, and sync fulfillment statuses on WooCommerce 10.7 and later.
+
 ## [5.7.2] - 2026-12-01
 ### Changed
 - Internal updates.
@@ -1916,6 +1923,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Packages: Move sync to a classmapped package
 
+[5.7.3-alpha]: https://github.com/Automattic/jetpack-sync/compare/v5.7.2...v5.7.3-alpha
 [5.7.2]: https://github.com/Automattic/jetpack-sync/compare/v5.7.1...v5.7.2
 [5.7.1]: https://github.com/Automattic/jetpack-sync/compare/v5.7.0...v5.7.1
 [5.7.0]: https://github.com/Automattic/jetpack-sync/compare/v5.6.0...v5.7.0

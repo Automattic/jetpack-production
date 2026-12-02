@@ -25,6 +25,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Fix oversized text and buttons in notices.
 - My Jetpack: Stop listing multi-step forms as free on WordPress.com, and name every Forms feature a plan upgrade adds.
 - My Jetpack: Stop naming Jetpack bundles in the Activity Log details on WordPress.com.
+- Premium Analytics: Fix refunds in the WooCommerce reports going out of date after their order changes, and fix missing fulfillment statuses on WooCommerce 10.7 and later.
 - Premium Analytics: Give each device in the Devices widget a fixed color, so it matches between the half ring and the bar chart.
 - Premium Analytics: Show the link to the live post for post types that are not in the REST API, also when the post page is opened directly.
 - Premium Analytics: Show the loading state while offline instead of the previous period's data, its CSV download, or a false "No data found".
