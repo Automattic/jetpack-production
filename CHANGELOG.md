@@ -50,6 +50,7 @@ This is an alpha version! The changes listed here are not final.
 - Abilities: write ability and schema descriptions as plain English for agents, and keep only labels translated.
 - Comments: Strip HTML from the comment form greeting when it is saved through the site settings API.
 - Protect: Offer the Protect page on sites that turned it off with the `jetpack-protect-dashboard` feature flag, which is now removed.
+- Site endpoint: Expose the atomic_revival_step site option.
 - Update package dependencies.
 
 ## 16.5-a.7 - 2026-11-30
