@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies.
 
+### Fixed
+- Admin color schemes: Make the sidebar upsell nudge follow the core color scheme, including while picking one on the profile page.
+
 ## [0.30.6] - 2026-11-30
 ### Removed
 - Admin color schemes: Remove the Fresh admin bar overrides, so Fresh uses core's icon colors on WordPress 7.2. [#55373]
