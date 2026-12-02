@@ -263,9 +263,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-external-media' => array(
-            'pretty_version' => '0.9.17-alpha.1796142225',
-            'version' => '0.9.17.0-alpha1796142225',
-            'reference' => '3b6a701a82257ce2fdf80a0c7687364023c80852',
+            'pretty_version' => '0.9.17-alpha.1796227599',
+            'version' => '0.9.17.0-alpha1796227599',
+            'reference' => 'dcda4b2bd6c992a6a78c070a11b089a98c36bdff',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-external-media',
             'aliases' => array(),
