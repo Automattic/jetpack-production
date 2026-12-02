@@ -19,6 +19,7 @@ This is an alpha version! The changes listed here are not final.
 - Improve keyboard navigation and accessible labels across the SEO dashboard.
 - Settings: Keep the "Notify search engines when content changes" toggle in step with the saved setting when you switch tabs during a save.
 - Settings: Show the "Notify search engines when content changes" toggle right away instead of a loading message.
+- Site verification: Ask users to try again in a few minutes when Bing or Google is too busy to return a verification code, instead of suggesting another account.
 
 ## [0.14.0] - 2026-11-30
 ### Added

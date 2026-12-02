@@ -36,6 +36,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Show the loading state while offline instead of the previous period's data, its CSV download, or a false "No data found".
 - Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
 - Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.
+- SEO: Ask users to try again in a few minutes when Bing or Google is too busy to return a verification code, instead of suggesting another account.
 - SEO: Improve keyboard navigation and accessible labels across the dashboard.
 - SEO: Keep a password-protected post's SEO description out of its social sharing tags.
 - SEO: Keep the "Notify search engines when content changes" toggle in step with the saved setting when you switch tabs during a save.
