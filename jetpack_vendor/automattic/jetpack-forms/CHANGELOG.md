@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - List every invalid field in the error summary when a form is submitted completely empty.
+- Notes: Keep notes on responses visible only to people who can manage responses.
 - Show "The form you are trying to submit is empty." when a single-step form is submitted with every field blank.
 
 ## [8.4.2] - 2026-11-30

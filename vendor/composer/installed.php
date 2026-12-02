@@ -281,9 +281,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-forms' => array(
-            'pretty_version' => '8.4.3-alpha.1796142225',
-            'version' => '8.4.3.0-alpha1796142225',
-            'reference' => '6f95513cbb80763ba96331a2ec386b3df9228c00',
+            'pretty_version' => '8.4.3-alpha.1796231801',
+            'version' => '8.4.3.0-alpha1796231801',
+            'reference' => '07d077b981f5e4b919607d157b1183d7c475b520',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-forms',
             'aliases' => array(),
