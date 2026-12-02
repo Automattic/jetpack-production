@@ -209,9 +209,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-connection' => array(
-            'pretty_version' => '9.19.2-alpha.1796218899',
-            'version' => '9.19.2.0-alpha1796218899',
-            'reference' => '5ccf7090c3bf7ae964b08834d05d6cb224205415',
+            'pretty_version' => '9.19.2-alpha.1796222956',
+            'version' => '9.19.2.0-alpha1796222956',
+            'reference' => '9532ba4ef77c7146d8ce6b21c0120d068c76e2bc',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-connection',
             'aliases' => array(),

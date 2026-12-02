@@ -14,6 +14,8 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
+- Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
+- Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.
 
 ## [9.19.1] - 2026-12-01
 ### Changed
