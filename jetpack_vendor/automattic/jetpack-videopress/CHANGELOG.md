@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 - Video block: Explain why a video preview failed to load, show the error in the standard error style, and make "Choose another video" return to the upload screen.
 
 ### Fixed
+- Newsletter: Show a sharp video thumbnail in emails.
 - Stats: Fix an error when another plugin replaces the response from WordPress.com.
 - VideoPress: Keep saving a video on its edit screen instead of redirecting to the VideoPress dashboard, which showed a blank or plan page.
 

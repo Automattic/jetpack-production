@@ -40,6 +40,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: On WordPress.com sites whose plan has no self-serve backups, open the Backup page from the Backup card, not Jetpack Cloud.
 - My Jetpack: Stop listing multi-step forms as free on WordPress.com, and name every Forms feature a plan upgrade adds.
 - My Jetpack: Stop naming Jetpack bundles in the Activity Log details on WordPress.com.
+- Newsletter: Show a sharp VideoPress thumbnail in emails.
 - Newsletter: Stop the "Limit post access to paid subscribers" command from adding a paywall and saying the post is paid-only when paid subscribers isn't set up.
 - Podcast: Serve a sized cover image with srcset and dimensions in the Podcast Episode block and keep the poster square.
 - Podcast: Show the cover art set in an episode's Podcast Episode block in the Episodes list instead of the show cover.
