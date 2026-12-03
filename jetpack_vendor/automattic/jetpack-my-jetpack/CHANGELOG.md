@@ -23,6 +23,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Features: Stop listing multi-step forms as free on WordPress.com, and name every Forms feature a plan upgrade adds.
+- Overview: Show a green tile instead of a broken image when a What's new thumbnail fails to load, behind the Overview v1 feature flag.
 - Upgrade pages: Keep the purchase buttons in line across columns when prices cannot be loaded.
 
 ## [6.20.1] - 2026-12-01
