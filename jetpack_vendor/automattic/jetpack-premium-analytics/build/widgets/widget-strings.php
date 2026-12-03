@@ -136,7 +136,7 @@ _x( 'Tags', 'widget attribute option label', 'jetpack-premium-analytics-pkg' );
 _x( 'Categories', 'widget attribute option label', 'jetpack-premium-analytics-pkg' );
 _x( 'Top AI companies', 'widget title', 'jetpack-premium-analytics-pkg' );
 _x( 'The AI companies whose bots were served the most requests.', 'widget description', 'jetpack-premium-analytics-pkg' );
-_x( 'The AI companies whose bots were served the most requests. Requests we blocked are not counted. Open a company to see its bots.', 'widget help content', 'jetpack-premium-analytics-pkg' );
+_x( 'The AI companies whose bots were served the most requests on your site. Crawl requests count only the requests we served. Requests we blocked are shown separately, in red. Open a company to see its bots.', 'widget help content', 'jetpack-premium-analytics-pkg' );
 _x( 'Top pages by AI bot requests', 'widget title', 'jetpack-premium-analytics-pkg' );
 _x( 'The pages AI bots requested the most.', 'widget description', 'jetpack-premium-analytics-pkg' );
 _x( 'The pages AI bots requested most over the selected period. Visits from people who followed a link in an AI app are not counted here.', 'widget help content', 'jetpack-premium-analytics-pkg' );

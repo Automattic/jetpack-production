@@ -607,7 +607,7 @@ return array(
 		'dir_name'     => 'top-ai-companies',
 		'title'        => 'Top AI companies',
 		'description'  => 'The AI companies whose bots were served the most requests.',
-		'help'         => array( 'content' => 'The AI companies whose bots were served the most requests. Requests we blocked are not counted. Open a company to see its bots.' ),
+		'help'         => array( 'content' => 'The AI companies whose bots were served the most requests on your site. Crawl requests count only the requests we served. Requests we blocked are shown separately, in red. Open a company to see its bots.' ),
 		'icon'         => 'jpa/cloud',
 		'actions'      => null,
 		'attributes'   => null,
