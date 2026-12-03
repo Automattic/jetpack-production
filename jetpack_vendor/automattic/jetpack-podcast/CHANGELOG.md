@@ -19,6 +19,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Episodes: Show the cover art set in an episode's Podcast Episode block instead of the show cover.
 - Podcast Episode block: Serve a sized cover image with srcset and dimensions for local attachments and keep the poster square.
 - Stop hiding podcast category posts without an audio block from Query block previews in the editor.
 

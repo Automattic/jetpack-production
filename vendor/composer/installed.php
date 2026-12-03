@@ -452,9 +452,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-podcast' => array(
-            'pretty_version' => '2.3.0-alpha.1796292663',
-            'version' => '2.3.0.0-alpha1796292663',
-            'reference' => '1990e3e6bdb0d3743645a3f3cbaa2a5b80d5196b',
+            'pretty_version' => '2.3.0-alpha.1796316998',
+            'version' => '2.3.0.0-alpha1796316998',
+            'reference' => '432481af82126e4cdcf2928c0bda205d859fc19a',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-podcast',
             'aliases' => array(),

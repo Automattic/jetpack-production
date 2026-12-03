@@ -391,7 +391,7 @@ __( "Scheduled", "jetpack-podcast" );
 __( "Draft", "jetpack-podcast" );
 __( "Pending review", "jetpack-podcast" );
 __( "Private", "jetpack-podcast" );
-__( "Featured image", "jetpack-podcast" );
+__( "Cover art", "jetpack-podcast" );
 __( "Duration", "jetpack-podcast" );
 __( "Plays", "jetpack-podcast" );
 __( "Status", "jetpack-podcast" );
