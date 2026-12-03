@@ -33,6 +33,7 @@ This is an alpha version! The changes listed here are not final.
 ### Bug fixes
 - Abilities: Fix an "already registered" notice for the Jetpack ability category.
 - Backup: Show the known-threats warning in the backup details and on the restore screen. Before, it only appeared when a restore point was exactly the start of its backup.
+- Carousel: Show images in the right order when swiping quickly through galleries with two or three images.
 - Connection: Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
 - Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.
 - Donations: Explain what to do when the block can't load its settings, and add a Try again button.
