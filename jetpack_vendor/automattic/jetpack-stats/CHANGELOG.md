@@ -15,6 +15,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Abilities: write ability and schema descriptions as plain English for agents, and keep only labels translated.
 
+### Fixed
+- Abilities: Only report on a post or video the user can open on the site, and keep recent comments behind a post's password.
+
 ## [0.26.0] - 2026-11-30
 ### Added
 - Abilities: Chart one email's opens and clicks over time in `get-email-detail`, and add impressions, hours watched and retention to `get-video-stats`. [#55362]
