@@ -15,6 +15,7 @@ __( "Archives", "jetpack-premium-analytics-pkg" );
 __( "All", "jetpack-premium-analytics-pkg" );
 __( "Tags", "jetpack-premium-analytics-pkg" );
 __( "Categories", "jetpack-premium-analytics-pkg" );
+__( "AI companies", "jetpack-premium-analytics-pkg" );
 __( "Annual insights", "jetpack-premium-analytics-pkg" );
 __( "Top authors", "jetpack-premium-analytics-pkg" );
 __( "Comments Subscribers", "jetpack-premium-analytics-pkg" );

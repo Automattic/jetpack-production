@@ -12,7 +12,6 @@ __( "AI assistants & agents", "jetpack-premium-analytics-pkg" );
 __( "Search engines", "jetpack-premium-analytics-pkg" );
 __( "Other known bots", "jetpack-premium-analytics-pkg" );
 __( "Unidentified bots", "jetpack-premium-analytics-pkg" );
-__( "Unnamed bots", "jetpack-premium-analytics-pkg" );
 __( "View the bots in %s", "jetpack-premium-analytics-pkg" );
 __( "Bots", "jetpack-premium-analytics-pkg" );
 __( "All groups", "jetpack-premium-analytics-pkg" );

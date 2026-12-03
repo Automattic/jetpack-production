@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Add a dismissible Upgrade to Parse.ly card at the foot of the Traffic tab.
+- AI tab: Add the AI companies report, opened from View all on Top AI companies, with served and blocked requests for each company and bot.
 - AI tab: Add the Bot activity widget, behind the AI tab feature flag.
 - AI tab: Add the Top pages by AI bot requests widget, behind the AI tab feature flag.
 - AI tab: Let the Requests by source widget switch between hours, days, weeks and months, behind the AI tab feature flag.
@@ -18,6 +19,7 @@ This is an alpha version! The changes listed here are not final.
 - Post page: Add the Top AI companies widget for the post, behind the AI tab feature flag.
 
 ### Changed
+- AI tab: Add View all and Download CSV to the Top AI companies footer.
 - AI tab: Head the Top AI companies figures as Crawl requests, the rows as Bots once a company is opened, and return to All AI companies.
 - AI tab: Read Top AI companies from the grouped companies query, which counts served and blocked requests apart.
 - AI tab: Requests by source brings out a source through the charts themselves.

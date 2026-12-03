@@ -7,10 +7,8 @@
 // loaders are pinned to the .min.js sibling.
 
 __( "Bots", "jetpack-premium-analytics-pkg" );
-__( "Unnamed bots", "jetpack-premium-analytics-pkg" );
 __( "Other companies", "jetpack-premium-analytics-pkg" );
 __( "Companies", "jetpack-premium-analytics-pkg" );
-__( "Unattributed", "jetpack-premium-analytics-pkg" );
 __( "View the other companies", "jetpack-premium-analytics-pkg" );
 __( "View the bots of %s", "jetpack-premium-analytics-pkg" );
 __( "All AI companies", "jetpack-premium-analytics-pkg" );
