@@ -23,7 +23,7 @@ use Jetpack_Tracks_Client;
  */
 class Settings {
 
-	const PACKAGE_VERSION = '0.19.3-alpha';
+	const PACKAGE_VERSION = '0.20.0-alpha';
 
 	const ADMIN_PAGE_SLUG = 'jetpack-newsletter';
 
@@ -416,7 +416,7 @@ class Settings {
 		/**
 		 * Filters where the Paid newsletter card's "Add plans" and "Manage plans" buttons go.
 		 *
-		 * @since 0.19.3-alpha
+		 * @since 0.20.0-alpha
 		 *
 		 * @param string $url The site's Payments page on WordPress.com or Jetpack Cloud.
 		 */

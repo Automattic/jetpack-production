@@ -42,6 +42,10 @@ __( "You have unsaved changes. Are you sure you want to leave this tab?", "jetpa
 __( "Overview", "jetpack-newsletter" );
 __( "Subscribers", "jetpack-newsletter" );
 __( "Settings", "jetpack-newsletter" );
+__( "Visitors can’t subscribe to this site until the site owner confirms their account email address (%s).", "jetpack-newsletter" );
+__( "Visitors can’t subscribe to this site until the site owner confirms their account email address.", "jetpack-newsletter" );
+__( "Ask the site owner to confirm their email address.", "jetpack-newsletter" );
+__( "Confirm your email address", "jetpack-newsletter" );
 __( "Connect to manage your subscribers", "jetpack-newsletter" );
 __( "Subscriber management needs a connection to WordPress.com before you can view and manage everyone subscribed to your site.", "jetpack-newsletter" );
 __( "Connecting…", "jetpack-newsletter" );

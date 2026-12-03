@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 - Monetize: Open the Monetize page from the payment and donation links in the block editor, Settings, and the Newsletter dashboard widget, and hide them from users who can't manage payments.
 - My Jetpack: Show the last backup time on the Backup card.
 - Newsletter: Open the new-tier form when adding plans from the Paid newsletter card.
+- Newsletter: Warn when the site owner's unconfirmed account email is blocking new subscribers.
 - Notifications: Show a "Manage your notifications" tooltip when hovering the admin bar bell.
 - Podcast: Mark podcast episodes with a "Podcast episode" label in the Posts list.
 - Premium Analytics: Add a dismissible Upgrade to Parse.ly card at the foot of the Traffic tab.
