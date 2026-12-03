@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 - Dashboard: Switch between Jetpack dashboards in wp-admin without a page load.
 - Monetize: Add a Monetize page under Jetpack for payments, paid subscribers, and ads, turned on for connected sites.
 - Monetize: Open the Monetize page from the payment and donation links in the block editor, Settings, and the Newsletter dashboard widget, and hide them from users who can't manage payments.
+- My Jetpack: On WordPress.com sites, list Google Analytics in Features with a plan upgrade when the plan doesn't include it.
 - My Jetpack: Show Monetize in the Features tab.
 - My Jetpack: Show the last backup time on the Backup card.
 - Newsletter: Open the new-tier form when adding plans from the Paid newsletter card.

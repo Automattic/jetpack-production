@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Add a filter for a host to change where a feature's documentation link goes.
+- Features: Offer an upgrade for Google Analytics on hosting plans that don't include it.
 
 ### Changed
 - Analytics: Add the site's plan and site type to My Jetpack's Tracks events.
