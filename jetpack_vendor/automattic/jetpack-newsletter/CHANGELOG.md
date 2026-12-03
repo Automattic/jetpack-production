@@ -16,6 +16,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies.
 
+### Fixed
+- Subscribers: Fix bulk remove restart advice, stalled job handling, and the typed count confirmation.
+
 ## [0.19.2] - 2026-11-30
 ### Changed
 - Admin shell: Decide whether the dashboard joins the shell with the same check that registers its page. [#55310]

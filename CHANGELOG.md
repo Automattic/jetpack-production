@@ -69,6 +69,7 @@ This is an alpha version! The changes listed here are not final.
 - Social: Use connection templates when the Classic editor's custom share message is left empty.
 - Stats: Only load one post's or video's stats for a user who can open that post on the site.
 - Stats: Only show a post's details, and comments on a password-protected post, to users who can open them on the site.
+- Subscribers: Require and forward the paid-subscription choice when starting a bulk remove.
 - Tiled Gallery: Make the image filter button and its menu match the rest of the block toolbar.
 - Tracks: Keep a visitor's existing anonymous ID instead of replacing it, so WooCommerce shoppers are no longer counted as new visitors after placing an order.
 - Twitter Cards: Send X a 1200px wide image for link cards, so shared posts no longer show a blurry preview.
