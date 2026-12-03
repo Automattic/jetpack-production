@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies.
 
+### Fixed
+- Content Options: Keep the hidden Blog Display output at a fixed size in the Customizer preview, so content such as a Slideshow block can no longer grow it until the preview freezes.
+
 ## [0.15.14] - 2026-11-23
 ### Fixed
 - Address various PHP deprecation warnings. [#55218]

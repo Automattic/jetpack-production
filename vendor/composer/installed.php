@@ -164,9 +164,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-classic-theme-helper' => array(
-            'pretty_version' => '0.15.15-alpha.1796238468',
-            'version' => '0.15.15.0-alpha1796238468',
-            'reference' => '42a4d3f3a26c6f2e1857d166f666e17450470951',
+            'pretty_version' => '0.15.15-alpha.1796334513',
+            'version' => '0.15.15.0-alpha1796334513',
+            'reference' => '5f179d2b9f9282335d6cd99cd277993a6b4472ac',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-classic-theme-helper',
             'aliases' => array(),
