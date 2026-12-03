@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Abilities: write ability and schema descriptions as plain English for agents, and keep only labels translated.
 - Update package dependencies.
 
+### Fixed
+- Restore: Show the known-threats warning in the backup details and on the restore screen. Before, it only appeared when a restore point was exactly the start of its backup.
+
 ## [5.3.1] - 2026-11-30
 ### Changed
 - Internal updates.
