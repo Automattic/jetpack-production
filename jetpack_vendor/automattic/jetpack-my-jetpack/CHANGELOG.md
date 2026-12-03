@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Backup card: Show when the last backup finished, or whether one is running, and link straight to the Backup dashboard.
+- Features: Name My Jetpack as the source when asking the host for a feature upgrade.
 - Features: Restyle the Monetize artwork.
 - Onboarding: Record the HTTP status of a failed connection request.
 - Overview: Show the protection and status sections side by side on wide screens.
