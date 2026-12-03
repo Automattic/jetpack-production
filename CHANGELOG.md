@@ -34,6 +34,7 @@ This is an alpha version! The changes listed here are not final.
 - Backup: Show the known-threats warning in the backup details and on the restore screen. Before, it only appeared when a restore point was exactly the start of its backup.
 - Connection: Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
 - Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.
+- Donations: Explain what to do when the block can't load its settings, and add a Try again button.
 - Forms: List every invalid field in the error summary when a form is submitted completely empty.
 - Forms: Show "The form you are trying to submit is empty." when a single-step form is submitted with every field blank.
 - Mailchimp block: Show visitors why a sign-up failed when they can fix it, and warn site owners in Settings › Writing when sign-ups are failing.
