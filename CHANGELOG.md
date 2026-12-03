@@ -30,12 +30,14 @@ This is an alpha version! The changes listed here are not final.
 - Forms: List every invalid field in the error summary when a form is submitted completely empty.
 - Forms: Show "The form you are trying to submit is empty." when a single-step form is submitted with every field blank.
 - My Jetpack: Fix oversized text and buttons in notices.
+- My Jetpack: Keep the purchase buttons in line on upgrade pages when prices cannot be loaded.
 - My Jetpack: Stop listing multi-step forms as free on WordPress.com, and name every Forms feature a plan upgrade adds.
 - My Jetpack: Stop naming Jetpack bundles in the Activity Log details on WordPress.com.
 - Premium Analytics: Fix refunds in the WooCommerce reports going out of date after their order changes, and fix missing fulfillment statuses on WooCommerce 10.7 and later.
 - Premium Analytics: Give each device in the Devices widget a fixed color, so it matches between the half ring and the bar chart.
 - Premium Analytics: Show the link to the live post for post types that are not in the REST API, also when the post page is opened directly.
 - Premium Analytics: Show the loading state while offline instead of the previous period's data, its CSV download, or a false "No data found".
+- Pricing tables: Line up the last feature row's name with its values on My Jetpack upgrade pages and the Search pricing page.
 - Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
 - Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.
 - SEO: Ask users to try again in a few minutes when Bing or Google is too busy to return a verification code, instead of suggesting another account.
