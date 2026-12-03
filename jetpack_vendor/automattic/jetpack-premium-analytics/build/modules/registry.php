@@ -33,6 +33,11 @@ return array(
 		'asset' => 'init/index.min.asset.php',
 	),
 	array(
+		'id' => '@jetpack-premium-analytics/parsely-promo-card',
+		'path' => 'parsely-promo-card/index',
+		'asset' => 'parsely-promo-card/index.min.asset.php',
+	),
+	array(
 		'id' => '@jetpack-premium-analytics/sdk',
 		'path' => 'sdk/index',
 		'asset' => 'sdk/index.min.asset.php',

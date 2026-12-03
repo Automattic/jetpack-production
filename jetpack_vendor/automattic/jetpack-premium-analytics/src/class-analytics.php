@@ -24,7 +24,7 @@ use Automattic\Jetpack\WP_Build_Polyfills\WP_Build_Polyfills;
  */
 class Analytics {
 
-	const PACKAGE_VERSION = '0.20.1-alpha';
+	const PACKAGE_VERSION = '0.21.0-alpha';
 
 	/**
 	 * Whether the class has been initialized.
@@ -390,7 +390,7 @@ class Analytics {
 		require_once __DIR__ . '/parsely-prompts.php';
 		configure_parsely_prompts();
 
-		// The promo slot, for the options menu and Settings.
+		// The promo slot, for the options menu, Settings and the foot of a dashboard section.
 		require_once __DIR__ . '/promos.php';
 		configure_promos();
 

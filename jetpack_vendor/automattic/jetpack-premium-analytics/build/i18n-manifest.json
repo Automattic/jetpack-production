@@ -3,6 +3,7 @@
 		"build/modules/data/index.js",
 		"build/modules/externals/index.js",
 		"build/modules/fields/index.js",
+		"build/modules/parsely-promo-card/index.js",
 		"build/modules/site-sync/index.js",
 		"build/modules/ui/index.js",
 		"build/modules/widgets-toolkit/index.js",
