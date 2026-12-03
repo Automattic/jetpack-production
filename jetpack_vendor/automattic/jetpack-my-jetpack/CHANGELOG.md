@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Analytics: Add the site's plan and site type to My Jetpack's Tracks events.
 - Backup card: Show when the last backup finished, or whether one is running, and link straight to the Backup dashboard.
 - Features: Name My Jetpack as the source when asking the host for a feature upgrade.
 - Features: Restyle the Monetize artwork.
