@@ -35,6 +35,7 @@ This is an alpha version! The changes listed here are not final.
 - Load the dashboard's data in batches, and keep a widget's numbers on screen when its comparison fails to load.
 - Post page: Show the link to the live post for post types that are not in the REST API, also when the post page is opened directly.
 - Show the loading state while offline instead of the previous period's data, its CSV download, or a false "No data found".
+- Stats: Only forward a request for one post's or video's stats when the user can open that post on the site.
 
 ## [0.20.0] - 2026-11-30
 ### Security

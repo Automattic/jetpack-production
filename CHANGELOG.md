@@ -54,6 +54,7 @@ This is an alpha version! The changes listed here are not final.
 - Sitemaps: Keep sitemap files valid XML when a title, file name or URL contains a character XML doesn't allow, or malformed UTF-8. Image and video URLs keep pointing at the original file.
 - Sitemaps: Use CSS to keep XML sitemaps readable in browsers removing XSLT support.
 - Social: Share the post when the share-post ability is called with no connections to skip.
+- Stats: Only load one post's or video's stats for a user who can open that post on the site.
 - Stats: Only show a post's details, and comments on a password-protected post, to users who can open them on the site.
 - Tracks: Keep a visitor's existing anonymous ID instead of replacing it, so WooCommerce shoppers are no longer counted as new visitors after placing an order.
 - Twitter Cards: Send X a 1200px wide image for link cards, so shared posts no longer show a blurry preview.
