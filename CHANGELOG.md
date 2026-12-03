@@ -36,6 +36,7 @@ This is an alpha version! The changes listed here are not final.
 - Forms: Show "The form you are trying to submit is empty." when a single-step form is submitted with every field blank.
 - My Jetpack: Fix oversized text and buttons in notices.
 - My Jetpack: Keep the purchase buttons in line on upgrade pages when prices cannot be loaded.
+- My Jetpack: On WordPress.com sites, stop showing Jetpack pricing pages for bundles and for products the plan already includes.
 - My Jetpack: On WordPress.com sites whose plan has no self-serve backups, open the Backup page from the Backup card, not Jetpack Cloud.
 - My Jetpack: Stop listing multi-step forms as free on WordPress.com, and name every Forms feature a plan upgrade adds.
 - My Jetpack: Stop naming Jetpack bundles in the Activity Log details on WordPress.com.
