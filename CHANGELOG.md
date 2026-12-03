@@ -9,6 +9,7 @@ This is an alpha version! The changes listed here are not final.
 ### Enhancements
 - Connection: Tell administrators when the connection owner is no longer an administrator, and let them take over the connection where the site allows it.
 - Dashboard: Switch between Jetpack dashboards in wp-admin without a page load.
+- Monetize: Open the Monetize page from the payment and donation links in the block editor, Settings, and the Newsletter dashboard widget, and hide them from users who can't manage payments.
 - My Jetpack: Show the last backup time on the Backup card.
 - Newsletter: Open the new-tier form when adding plans from the Paid newsletter card.
 - Notifications: Show a "Manage your notifications" tooltip when hovering the admin bar bell.
@@ -35,6 +36,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Keep the purchase buttons in line on upgrade pages when prices cannot be loaded.
 - My Jetpack: Stop listing multi-step forms as free on WordPress.com, and name every Forms feature a plan upgrade adds.
 - My Jetpack: Stop naming Jetpack bundles in the Activity Log details on WordPress.com.
+- Newsletter: Stop the "Limit post access to paid subscribers" command from adding a paywall and saying the post is paid-only when paid subscribers isn't set up.
 - Podcast: Serve a sized cover image with srcset and dimensions in the Podcast Episode block and keep the poster square.
 - Premium Analytics: Fix refunds in the WooCommerce reports going out of date after their order changes, and fix missing fulfillment statuses on WooCommerce 10.7 and later.
 - Premium Analytics: Give each device in the Devices widget a fixed color, so it matches between the half ring and the bar chart.
