@@ -398,9 +398,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-my-jetpack' => array(
-            'pretty_version' => '6.21.0-alpha.1796287980',
-            'version' => '6.21.0.0-alpha1796287980',
-            'reference' => '66e5cd0156a72d442b579362f6909aa976715e05',
+            'pretty_version' => '6.21.0-alpha.1796316551',
+            'version' => '6.21.0.0-alpha1796316551',
+            'reference' => 'b7138bea0f0843fb81dd1bcc62792a52a442060c',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-my-jetpack',
             'aliases' => array(),

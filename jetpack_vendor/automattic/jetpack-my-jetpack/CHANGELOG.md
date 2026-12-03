@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 - Remove the `my-jetpack/v1/site/backup/undo-event` REST route and deprecate the method behind it.
 
 ### Fixed
+- Backup: Link the card and the Features row to the Backup page a host serves in wp-admin, not to Jetpack Cloud.
 - Features: Stop listing multi-step forms as free on WordPress.com, and name every Forms feature a plan upgrade adds.
 - Overview: Show a green tile instead of a broken image when a What's new thumbnail fails to load, behind the Overview v1 feature flag.
 - Upgrade pages: Keep the purchase buttons in line across columns when prices cannot be loaded.
