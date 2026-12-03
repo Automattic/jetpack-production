@@ -46,6 +46,7 @@ This is an alpha version! The changes listed here are not final.
 - Sharing Buttons block: Keep button labels readable on dark backgrounds.
 - Sitemaps: Use CSS to keep XML sitemaps readable in browsers removing XSLT support.
 - Social: Share the post when the share-post ability is called with no connections to skip.
+- Tracks: Keep a visitor's existing anonymous ID instead of replacing it, so WooCommerce shoppers are no longer counted as new visitors after placing an order.
 - Twitter Cards: Send X a 1200px wide image for link cards, so shared posts no longer show a blurry preview.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
