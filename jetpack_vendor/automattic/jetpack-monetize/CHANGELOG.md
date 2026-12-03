@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Turn ads on from the Ads tab, offer Jetpack Pro in upgrade links, open the Payments tab from Newsletter's paid plan buttons, and polish copy, layout and dialogs based on testing feedback.
+- Turn on the Monetize page by default.
 - Update package dependencies.
 - Use a 1120px column on every tab but Settings, turn ads on and off from the Ads tab, and tidy the Stripe, payment plan, ads and Overview layouts based on design feedback.
 

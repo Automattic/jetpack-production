@@ -787,7 +787,7 @@ function jetpack_get_module_info( $key ) {
 	    'description' => 'Manage payments, paid subscribers, and ads from one Monetize page.',
 	    'sort' => '1',
 	    'recommendation_order' => '',
-	    'introduced' => '16.5-a.1',
+	    'introduced' => '16.5',
 	    'changed' => '',
 	    'deactivate' => '',
 	    'free' => '',
