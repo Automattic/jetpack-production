@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Stats: Fix an error when another plugin replaces the response from WordPress.com.
+- VideoPress: Keep saving a video on its edit screen instead of redirecting to the VideoPress dashboard, which showed a blank or plan page.
 
 ## [0.65.0] - 2026-11-30
 ### Changed
