@@ -19,6 +19,7 @@ This is an alpha version! The changes listed here are not final.
 - AI tab: Show the requests we blocked beside each AI company's crawl requests.
 - Post page: Add the Bot activity widget for the post, behind the AI tab feature flag.
 - Post page: Add the Top AI companies widget for the post, behind the AI tab feature flag.
+- Reports: Add `register_reports_page()`, so a plugin registers a reports page composed of widgets.
 
 ### Changed
 - AI tab: Add View all and Download CSV to the Top AI companies footer.
