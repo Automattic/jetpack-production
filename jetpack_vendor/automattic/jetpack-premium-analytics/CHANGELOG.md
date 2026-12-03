@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Add a dismissible Upgrade to Parse.ly card at the foot of the Traffic tab.
+- Add a jetpack_premium_analytics_proxy_batch_size filter, so a host can shrink the dashboard's batched reads or turn batching off.
 - AI tab: Add the AI companies report, opened from View all on Top AI companies, with served and blocked requests for each company and bot.
 - AI tab: Add the Bot activity widget, behind the AI tab feature flag.
 - AI tab: Add the Top pages by AI bot requests widget, behind the AI tab feature flag.
@@ -30,6 +31,7 @@ This is an alpha version! The changes listed here are not final.
 - Admin shell: Don't show a temporary header or two loading indicators at once while Stats opens.
 - AI tab: Hide the Requests by source chart when the widget is too short to draw it legibly.
 - Devices: Give each device a fixed color, so it matches between the half ring and the bar chart.
+- Load the dashboard's data in batches, and keep a widget's numbers on screen when its comparison fails to load.
 - Post page: Show the link to the live post for post types that are not in the REST API, also when the post page is opened directly.
 - Show the loading state while offline instead of the previous period's data, its CSV download, or a false "No data found".
 

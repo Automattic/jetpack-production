@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 - Podcast: Mark podcast episodes with a "Podcast episode" label in the Posts list.
 - Premium Analytics: Add a dismissible Upgrade to Parse.ly card at the foot of the Traffic tab.
 - Premium Analytics: Explain the mark beside a post published in the selected period in a Top pages tooltip.
+- Premium Analytics: Load the Stats dashboard in fewer requests, which makes it much faster on sites served over HTTP/1.1, and keep a widget's numbers on screen when its comparison fails to load.
 - Protect: Name WordPress.com as the firewall provider on WordPress.com sites.
 - SEO: Add a Connect Bing button to Site verification, so sites can verify with Bing Webmaster Tools without copying a code.
 - SEO: Add Open Graph and X card tags to your pages when SEO tools are on, so shared links show your SEO title, description and image without needing Social or Sharing.

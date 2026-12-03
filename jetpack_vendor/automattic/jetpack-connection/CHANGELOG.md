@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- Client: Add a method that sends several WordPress.com REST API reads as the site in parallel.
 - Show administrators a connection notice when the connection owner is no longer an administrator, and let them take over ownership where it can be transferred.
 
 ### Changed
