@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Abilities: Share the post when the share-post ability is called with no connections to skip.
+- Use connection templates when the Classic editor's custom share message is left empty.
 
 ## [0.90.1] - 2026-11-30
 ### Changed
