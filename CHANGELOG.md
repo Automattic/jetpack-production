@@ -7,6 +7,7 @@
 This is an alpha version! The changes listed here are not final.
 
 ### Enhancements
+- Connection: Tell administrators when the connection owner is no longer an administrator, and let them take over the connection where the site allows it.
 - Dashboard: Switch between Jetpack dashboards in wp-admin without a page load.
 - My Jetpack: Show the last backup time on the Backup card.
 - Newsletter: Open the new-tier form when adding plans from the Paid newsletter card.
