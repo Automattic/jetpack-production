@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Hide the WooCommerce tab on self-hosted stores by default while keeping it available on WordPress.com sites.
+- Start WooCommerce store tracking only where the WooCommerce tab is enabled.
 - Update package dependencies.
 
 ### Fixed
