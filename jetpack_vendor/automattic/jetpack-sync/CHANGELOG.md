@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Sync the VideoPress download setting to WordPress.com.
 
 ### Fixed
+- Only let network admins change network-wide Sync settings on multisite.
 - WooCommerce Analytics: Resend an order's refunds when WooCommerce re-imports the order, and sync fulfillment statuses on WooCommerce 10.7 and later.
 
 ## [5.7.2] - 2026-12-01
