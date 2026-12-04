@@ -44,6 +44,7 @@ This is an alpha version! The changes listed here are not final.
 - Forms: List every invalid field in the error summary when a form is submitted completely empty.
 - Forms: Read response export date filters that name a timezone in the site's timezone.
 - Forms: Show "The form you are trying to submit is empty." when a single-step form is submitted with every field blank.
+- JSON API: Prevent fatal errors when listing posts on a site whose sticky posts option is corrupted, or when combining the sticky and exclude filters.
 - Mailchimp block: Show visitors why a sign-up failed when they can fix it, and warn site owners in Settings › Writing when sign-ups are failing.
 - My Jetpack: Fix oversized text and buttons in notices.
 - My Jetpack: Keep the purchase buttons in line on upgrade pages when prices cannot be loaded.
