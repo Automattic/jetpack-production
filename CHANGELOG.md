@@ -58,6 +58,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Stop listing multi-step forms as free on WordPress.com, and name every Forms feature a plan upgrade adds.
 - My Jetpack: Stop naming Jetpack bundles in the Activity Log details on WordPress.com.
 - My Jetpack: Turn VideoPress off from its switch while the Jetpack VideoPress plugin is active.
+- Newsletter: Keep the email design reset message centered on one line.
 - Newsletter: Show a sharp VideoPress thumbnail in emails.
 - Newsletter: Stop the "Limit post access to paid subscribers" command from adding a paywall and saying the post is paid-only when paid subscribers isn't set up.
 - Open Graph: Avoid duplicate metadata when the OG plugin is active.
