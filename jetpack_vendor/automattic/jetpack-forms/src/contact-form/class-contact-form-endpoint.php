@@ -1703,7 +1703,7 @@ class Contact_Form_Endpoint extends \WP_REST_Posts_Controller {
 	 *
 	 * Core's comments controller also calls this to decide who may read a response's notes.
 	 *
-	 * @since 8.4.3-alpha
+	 * @since 8.5.0-alpha
 	 *
 	 * @param \WP_Post $post Post object.
 	 * @return bool

@@ -9,6 +9,7 @@ This is an alpha version! The changes listed here are not final.
 ### Enhancements
 - Connection: Tell administrators when the connection owner is no longer an administrator, and let them take over the connection where the site allows it.
 - Dashboard: Switch between Jetpack dashboards in wp-admin without a page load.
+- Forms: Let AI agents export form responses as a CSV download link.
 - Monetize: Add a Monetize page under Jetpack for payments, paid subscribers, and ads, turned on for connected sites.
 - Monetize: Open the Monetize page from the payment and donation links in the block editor, Settings, and the Newsletter dashboard widget, and hide them from users who can't manage payments.
 - My Jetpack: On WordPress.com sites, list Google Analytics in Features with a plan upgrade when the plan doesn't include it.
@@ -39,6 +40,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Say a firewall or security plugin may be blocking the connect request when it answers with its own page, instead of suggesting to deactivate plugins.
 - Donations: Explain what to do when the block can't load its settings, and add a Try again button.
 - Forms: List every invalid field in the error summary when a form is submitted completely empty.
+- Forms: Read response export date filters that name a timezone in the site's timezone.
 - Forms: Show "The form you are trying to submit is empty." when a single-step form is submitted with every field blank.
 - Mailchimp block: Show visitors why a sign-up failed when they can fix it, and warn site owners in Settings › Writing when sign-ups are failing.
 - My Jetpack: Fix oversized text and buttons in notices.

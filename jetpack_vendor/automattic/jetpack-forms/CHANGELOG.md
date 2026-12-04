@@ -5,9 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [8.4.3-alpha] - unreleased
+## [8.5.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
+
+### Added
+- Abilities: Add jetpack-forms/export-responses, which returns a 15-minute link that downloads responses as CSV.
 
 ### Changed
 - Abilities: write ability and schema descriptions as plain English for agents, and keep only labels translated.
@@ -16,6 +19,7 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - List every invalid field in the error summary when a form is submitted completely empty.
 - Notes: Keep notes on responses visible only to people who can manage responses.
+- Response export: Read date filters that name a timezone in the site's timezone.
 - Show "The form you are trying to submit is empty." when a single-step form is submitted with every field blank.
 
 ## [8.4.2] - 2026-11-30
@@ -2888,7 +2892,7 @@ This is an alpha version! The changes listed here are not final.
 - Added a new jetpack/forms package [#28409]
 - Added a public load_contact_form method for initializing the contact form module. [#28416]
 
-[8.4.3-alpha]: https://github.com/automattic/jetpack-forms/compare/v8.4.2...v8.4.3-alpha
+[8.5.0-alpha]: https://github.com/automattic/jetpack-forms/compare/v8.4.2...v8.5.0-alpha
 [8.4.2]: https://github.com/automattic/jetpack-forms/compare/v8.4.1...v8.4.2
 [8.4.1]: https://github.com/automattic/jetpack-forms/compare/v8.4.0...v8.4.1
 [8.4.0]: https://github.com/automattic/jetpack-forms/compare/v8.3.8...v8.4.0
