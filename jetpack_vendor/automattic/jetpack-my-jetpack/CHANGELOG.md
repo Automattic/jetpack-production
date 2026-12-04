@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- Features: Add a filter that lets a host change feature definitions.
 - Onboarding: Build the setup wizard's feature and finish steps, switching Jetpack's modules on and reporting what happened.
 - Onboarding: Offer SEO in the setup wizard and keep it on when the wizard connects a site, leaving it out where another SEO plugin runs.
 
