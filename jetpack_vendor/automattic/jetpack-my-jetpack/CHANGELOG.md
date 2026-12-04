@@ -32,6 +32,7 @@ This is an alpha version! The changes listed here are not final.
 - Features: Stop listing multi-step forms as free on WordPress.com, and name every Forms feature a plan upgrade adds.
 - Features: Turn VideoPress off from its switch while the Jetpack VideoPress plugin is active.
 - Overview: Show a green tile instead of a broken image when a What's new thumbnail fails to load, behind the Overview v1 feature flag.
+- Purchase pages: Give each page a heading for screen readers, so the dashboard's progress bar disappears as soon as the page shows.
 - Stop showing Jetpack pricing pages on a host that sells its own plans: bundle routes open the host's plans, and a product with nothing left to buy opens the Overview.
 - Upgrade pages: Keep the purchase buttons in line across columns when prices cannot be loaded.
 
