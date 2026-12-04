@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Firewall: Name WordPress.com as the firewall provider on WordPress.com sites.
 - Update package dependencies.
 
+### Fixed
+- Fix the daily vulnerability check switch so it shows the correct state and saves changes.
+
 ## [0.7.2] - 2026-11-30
 ### Changed
 - Admin shell: Pass the dashboard page data through the shell member `data` key. [#55309]
