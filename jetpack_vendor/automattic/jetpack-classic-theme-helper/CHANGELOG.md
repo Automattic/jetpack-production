@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Content Options: Keep the hidden Blog Display output at a fixed size in the Customizer preview, so content such as a Slideshow block can no longer grow it until the preview freezes.
+- Twenty Fourteen: Prevent a fatal error in Featured Content when the sticky posts option is corrupted.
 
 ## [0.15.14] - 2026-11-23
 ### Fixed
