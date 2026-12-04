@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - AI tab: Add the Bot activity widget, behind the AI tab feature flag.
 - AI tab: Add the Top pages by AI bot requests widget, behind the AI tab feature flag.
 - AI tab: Let the Requests by source widget switch between hours, days, weeks and months, behind the AI tab feature flag.
+- AI tab: Show the comparison period in Top AI companies and Top pages by AI bot requests, behind the AI tab feature flag.
 - AI tab: Show the requests we blocked beside each AI company's crawl requests.
 - Post page: Add the Bot activity widget for the post, behind the AI tab feature flag.
 - Post page: Add the Top AI companies widget for the post, behind the AI tab feature flag.
