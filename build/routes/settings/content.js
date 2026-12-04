@@ -498,6 +498,7 @@ __( "<link>Learn more</link> to find your Measurement ID.", "jetpack" );
 __( "Anonymize IP addresses", "jetpack" );
 __( "Enabling this option is mandatory in certain countries due to national privacy laws. <link>Learn more</link>", "jetpack" );
 __( "Open the Google Analytics settings", "jetpack" );
+__( "Upgrade your plan from Features, in My Jetpack, to use Google Analytics.", "jetpack" );
 __( "The Google Analytics settings are now in Features, in My Jetpack.", "jetpack" );
 __( "Add a Related Posts Block to your site’s template in the site editor", "jetpack" );
 __( "Configure related posts in the Customizer", "jetpack" );

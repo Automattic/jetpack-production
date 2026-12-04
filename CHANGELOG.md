@@ -30,6 +30,7 @@ This is an alpha version! The changes listed here are not final.
 - Protect: Say when the site was last checked in the all-clear message, and say "Last checked" rather than "Last scan" in the title badge on sites without Scan.
 - SEO: Add a Connect Bing button to Site verification, so sites can verify with Bing Webmaster Tools without copying a code.
 - SEO: Add Open Graph and X card tags to your pages when SEO tools are on, so shared links show your SEO title, description and image without needing Social or Sharing.
+- Settings: Drop the Google Analytics upsell from the Traffic tab where My Jetpack › Features offers the upgrade.
 - Sitemaps: Add type-specific headings and show when a sitemap has no entries.
 - Social: Add abilities that let AI agents list a post's share history and the site's scheduled shares.
 - Stats: Hide the WooCommerce tab on self-hosted stores while keeping it available on WordPress.com sites.
