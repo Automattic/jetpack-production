@@ -46,6 +46,7 @@ This is an alpha version! The changes listed here are not final.
 - Forms: Read response export date filters that name a timezone in the site's timezone.
 - Forms: Show "The form you are trying to submit is empty." when a single-step form is submitted with every field blank.
 - JSON API: Prevent fatal errors when listing posts on a site whose sticky posts option is corrupted, or when combining the sticky and exclude filters.
+- Keep authored content on WordPress.com Atomic sites when users leave.
 - Mailchimp block: Show visitors why a sign-up failed when they can fix it, and warn site owners in Settings › Writing when sign-ups are failing.
 - My Jetpack: Fix oversized text and buttons in notices.
 - My Jetpack: Give each purchase page a heading for screen readers.
