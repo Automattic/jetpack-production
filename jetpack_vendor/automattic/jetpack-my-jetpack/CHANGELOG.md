@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.22.0-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Added
+- Onboarding: Build the setup wizard's feature and finish steps, switching Jetpack's modules on and reporting what happened.
+- Onboarding: Offer SEO in the setup wizard and keep it on when the wizard connects a site, leaving it out where another SEO plugin runs.
+
+### Changed
+- Onboarding: Download the setup wizard only on sites where it is switched on.
+- Onboarding: Offer Social and AI in the setup wizard, keep login protection and the activity log on, list only what setup switched on, and finish on the Features page.
+
+### Fixed
+- Onboarding: Keep the features step's modules off when the setup wizard connects the site, and switch Jetpack's defaults back on if setup is skipped.
+
 ## [6.21.0] - 2026-12-04
 ### Added
 - Add a filter for a host to change where a feature's documentation link goes. [#55737]
@@ -3385,6 +3400,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Created package
 
+[6.22.0-alpha]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.21.0...6.22.0-alpha
 [6.21.0]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.20.1...6.21.0
 [6.20.1]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.20.0...6.20.1
 [6.20.0]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.19.0...6.20.0
