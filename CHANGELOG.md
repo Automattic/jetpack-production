@@ -59,6 +59,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Turn VideoPress off from its switch while the Jetpack VideoPress plugin is active.
 - Newsletter: Show a sharp VideoPress thumbnail in emails.
 - Newsletter: Stop the "Limit post access to paid subscribers" command from adding a paywall and saying the post is paid-only when paid subscribers isn't set up.
+- Open Graph: Avoid duplicate metadata when the OG plugin is active.
 - PayPal Payment Buttons: Load the block stylesheet only on pages that show the block.
 - Podcast: Serve a sized cover image with srcset and dimensions in the Podcast Episode block and keep the poster square.
 - Podcast: Show the cover art set in an episode's Podcast Episode block in the Episodes list instead of the show cover.
