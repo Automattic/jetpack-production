@@ -63,7 +63,13 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Show a sharp VideoPress thumbnail in emails.
 - Newsletter: Stop the "Limit post access to paid subscribers" command from adding a paywall and saying the post is paid-only when paid subscribers isn't set up.
 - Open Graph: Avoid duplicate metadata when the OG plugin is active.
+- PayPal Payment Buttons: Keep a payment button's maximum quantity between 1 and 100, as PayPal requires.
 - PayPal Payment Buttons: Load the block stylesheet only on pages that show the block.
+- PayPal Payment Buttons: Reset the block after its payment button is deleted, so saving the post keeps the button deleted. Empty blocks and paste-code buttons are skipped quietly on save.
+- PayPal Payment Buttons: Show a character counter and an error for Product ID and customer note labels instead of cutting off or allowing text over PayPal's limits.
+- PayPal Payment Buttons: Show an error for a repeated variant or option name, and save names without surrounding spaces.
+- PayPal Payment Buttons: Show each option's price, the handling fee and the discount on a payment button's admin detail view.
+- PayPal Payment Buttons: Stop showing the payment link and Copy Link button under a published QR code.
 - Podcast: Serve a sized cover image with srcset and dimensions in the Podcast Episode block and keep the poster square.
 - Podcast: Show the cover art set in an episode's Podcast Episode block in the Episodes list instead of the show cover.
 - Premium Analytics: Fix refunds in the WooCommerce reports going out of date after their order changes, and fix missing fulfillment statuses on WooCommerce 10.7 and later.

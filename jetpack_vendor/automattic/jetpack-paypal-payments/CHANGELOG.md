@@ -13,7 +13,15 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Admin: Show each option's price, the handling fee and the discount on a payment button's detail view.
+- Disable Edit on a saved payment button while PayPal is disconnected, as Delete already is.
+- Keep a payment button's maximum quantity between 1 and 100, as PayPal requires.
+- Payment Buttons: Stop accepting TIFF product images, which PayPal refuses.
 - PayPal Payment Buttons: Load the block stylesheet only on pages that show the block.
+- Reset the block after its payment button is deleted, so saving the post keeps the button deleted. Empty blocks and paste-code buttons are skipped quietly on save.
+- Show a character counter and an error for Product ID and customer note labels instead of cutting off or allowing text over PayPal's limits.
+- Show an error for a repeated variant or option name, and save names without surrounding spaces.
+- Stop showing the payment link and Copy Link button under a published QR code.
 
 ## [0.15.2] - 2026-11-30
 ### Fixed
