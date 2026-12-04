@@ -82,6 +82,7 @@ This is an alpha version! The changes listed here are not final.
 - Social: Share the post when the share-post ability is called with no connections to skip.
 - Social: Use connection templates when the Classic editor's custom share message is left empty.
 - Stats: Hide subscriber email addresses from users who can view Stats but are not admins, and commenter email addresses from those who also cannot moderate comments.
+- Stats: Link the Posts report's homepage row for readers who are not administrators.
 - Stats: Only load one post's or video's stats for a user who can open that post on the site.
 - Stats: Only show a post's details, and comments on a password-protected post, to users who can open them on the site.
 - Subscribers: Require and forward the paid-subscription choice when starting a bulk remove.
