@@ -254,7 +254,7 @@ __( "Everything is a widget", "jetpack-premium-analytics-pkg" );
 __( "Each block of data is a widget you can move and resize to suit how you read your site.", "jetpack-premium-analytics-pkg" );
 __( "Rearrange it your way", "jetpack-premium-analytics-pkg" );
 __( "Select Customize in this menu to move and resize widgets. Your layout is saved to your profile.", "jetpack-premium-analytics-pkg" );
-__( "A better date picker", "jetpack-premium-analytics-pkg" );
+__( "Choose your dates", "jetpack-premium-analytics-pkg" );
 __( "Pick any period and compare it with the one before it.", "jetpack-premium-analytics-pkg" );
 __( "See how your site did on any day of the last 7 days.", "jetpack-premium-analytics-pkg" );
 __( "One last thing", "jetpack-premium-analytics-pkg" );

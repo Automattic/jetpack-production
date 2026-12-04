@@ -26,6 +26,7 @@ This is an alpha version! The changes listed here are not final.
 - AI tab: Head the Top AI companies figures as Crawl requests, the rows as Bots once a company is opened, and return to All AI companies.
 - AI tab: Read Top AI companies from the grouped companies query, which counts served and blocked requests apart.
 - AI tab: Requests by source brings out a source through the charts themselves.
+- Onboarding: Word the Stats welcome dialog and tour for sites that never used the old Stats.
 - Top pages: Explain the mark beside a post published in the selected period in a tooltip.
 - Update package dependencies.
 
