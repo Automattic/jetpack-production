@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Reports: Let a report request name its provider and the fields it reads, and stop retrying failures a retry cannot fix.
+
 ### Changed
 - Hide the WooCommerce tab on self-hosted stores by default while keeping it available on WordPress.com sites.
 - Start WooCommerce store tracking only where the WooCommerce tab is enabled.

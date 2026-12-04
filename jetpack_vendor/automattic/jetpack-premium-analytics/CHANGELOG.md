@@ -30,6 +30,7 @@ This is an alpha version! The changes listed here are not final.
 - AI tab: Head the Top AI companies figures as Crawl requests, the rows as Bots once a company is opened, and return to All AI companies.
 - AI tab: Read Top AI companies from the grouped companies query, which counts served and blocked requests apart.
 - AI tab: Requests by source brings out a source through the charts themselves.
+- Dashboard: Do not retry a report failure that its widget marks as final.
 - Onboarding: Word the Stats welcome dialog and tour for sites that never used the old Stats.
 - Single-report pages: Render a page bound to an entity through one adapter that reads the entity's record, so the page needs no code of its own.
 - Top pages: Explain the mark beside a post published in the selected period in a tooltip.
