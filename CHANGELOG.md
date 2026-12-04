@@ -82,6 +82,7 @@ This is an alpha version! The changes listed here are not final.
 - Social: Fix a false "File too big" warning that disabled sharing when media had no recorded file size or a generated image was attached.
 - Social: Keep untouched share messages in sync with message templates, and add a link to reset an edited message to its template.
 - Social: Share the post when the share-post ability is called with no connections to skip.
+- Social: Show the Classic editor custom message placeholder as an example when connection templates apply.
 - Social: Use connection templates when the Classic editor's custom share message is left empty.
 - Stats: Hide subscriber email addresses from users who can view Stats but are not admins, and commenter email addresses from those who also cannot moderate comments.
 - Stats: Link the Posts report's homepage row for readers who are not administrators.

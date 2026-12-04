@@ -20,6 +20,7 @@ This is an alpha version! The changes listed here are not final.
 - Abilities: Share the post when the share-post ability is called with no connections to skip.
 - Fix a false "File too big" warning that disabled sharing when media had no recorded file size or a generated image was attached.
 - Keep untouched share messages in sync with message templates, and add a link to reset an edited message to its template.
+- Show the Classic editor custom message placeholder as an example when connection templates apply.
 - Use connection templates when the Classic editor's custom share message is left empty.
 
 ## [0.90.1] - 2026-11-30
