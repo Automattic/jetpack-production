@@ -11,10 +11,12 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Firewall: Name WordPress.com as the firewall provider on WordPress.com sites.
+- Scan: Say when the site was last checked in the all-clear message, and say "Last checked" rather than "Last scan" in the title badge on sites without Scan.
 - Update package dependencies.
 
 ### Fixed
 - Fix the daily vulnerability check switch so it shows the correct state and saves changes.
+- Scan: Count only the plugins and themes the last free daily check covered in the scan summary.
 
 ## [0.7.2] - 2026-11-30
 ### Changed

@@ -25,6 +25,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Load the Stats dashboard in fewer requests, which makes it much faster on sites served over HTTP/1.1, and keep a widget's numbers on screen when its comparison fails to load.
 - Premium Analytics: Word the Stats welcome dialog and tour for sites that never used the old Stats.
 - Protect: Name WordPress.com as the firewall provider on WordPress.com sites.
+- Protect: Say when the site was last checked in the all-clear message, and say "Last checked" rather than "Last scan" in the title badge on sites without Scan.
 - SEO: Add a Connect Bing button to Site verification, so sites can verify with Bing Webmaster Tools without copying a code.
 - SEO: Add Open Graph and X card tags to your pages when SEO tools are on, so shared links show your SEO title, description and image without needing Social or Sharing.
 - Sitemaps: Add type-specific headings and show when a sitemap has no entries.
@@ -65,6 +66,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Show the link to the live post for post types that are not in the REST API, also when the post page is opened directly.
 - Premium Analytics: Show the loading state while offline instead of the previous period's data, its CSV download, or a false "No data found".
 - Pricing tables: Line up the last feature row's name with its values on My Jetpack upgrade pages and the Search pricing page.
+- Protect: Stop counting plugins and themes installed since the last free daily check as checked.
 - Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
 - Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.
 - SEO: Ask users to try again in a few minutes when Bing or Google is too busy to return a verification code, instead of suggesting another account.

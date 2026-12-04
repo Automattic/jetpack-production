@@ -517,12 +517,15 @@ __( "Emails go to %s, your WordPress.com account’s address.", "jetpack-protect
 __( "Email me when my site goes down and comes back up", "jetpack-protect-pkg" );
 __( "Scan no longer reports this threat. It may have been fixed.", "jetpack-protect-pkg" );
 __( "Last scan %s", "jetpack-protect-pkg" );
+__( "Last checked %s", "jetpack-protect-pkg" );
 __( "No threats found", "jetpack-protect-pkg" );
 __( "No issues were found after scanning %1$s and %2$s.", "jetpack-protect-pkg" );
 __( "Your site is scanned automatically every day.", "jetpack-protect-pkg" );
 __( "No vulnerabilities found", "jetpack-protect-pkg" );
 __( "No issues were found after checking %1$s and %2$s for known vulnerabilities.", "jetpack-protect-pkg" );
 __( "Vulnerabilities are checked automatically every day.", "jetpack-protect-pkg" );
+__( "Last scanned %s.", "jetpack-protect-pkg" );
+__( "Last checked %s.", "jetpack-protect-pkg" );
 __( "Vulnerabilities are checked once a day. Upgrade to Scan to check anytime.", "jetpack-protect-pkg" );
 __( "Get the rest of your site’s protection", "jetpack-protect-pkg" );
 __( "Find malware", "jetpack-protect-pkg" );
