@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Sales by coupon: count an order that used several of the remaining coupons once in Other.
 - WooCommerce Stats: Count unpaid orders by creation date in Payment status, and show Orders fulfillment only with WooCommerce's fulfillments feature.
 
 ## [0.6.0] - 2026-11-30
