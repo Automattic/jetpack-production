@@ -29,6 +29,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Backup: Link the card and the Features row to the Backup page a host serves in wp-admin, not to Jetpack Cloud.
+- Connection and Golden Token screens: Give each screen a page heading, so the dashboard's progress bar disappears as soon as the screen shows.
 - Features: Stop listing multi-step forms as free on WordPress.com, and name every Forms feature a plan upgrade adds.
 - Features: Turn VideoPress off from its switch while the Jetpack VideoPress plugin is active.
 - Overview: Show a green tile instead of a broken image when a What's new thumbnail fails to load, behind the Overview v1 feature flag.

@@ -416,6 +416,7 @@ __( "Create better content with powerful AI tools", "jetpack-my-jetpack" );
 __( "And more!", "jetpack-my-jetpack" );
 __( "See all Jetpack features", "jetpack-my-jetpack" );
 __( "On the next screen, you can connect with an existing account from any of these services or create a new one.", "jetpack-my-jetpack" );
+__( "Connect Jetpack", "jetpack-my-jetpack" );
 __( "Go back to previous screen", "jetpack-my-jetpack" );
 __( "Failed to evaluate site recommendations", "jetpack-my-jetpack" );
 __( "Failed to save evaluation results. Please try again", "jetpack-my-jetpack" );
@@ -1285,6 +1286,7 @@ __( "Learn more about the difference between Protect and Scan", "jetpack-my-jetp
 __( "Want comprehensive protection?", "jetpack-my-jetpack" );
 __( "Secure your site", "jetpack-my-jetpack" );
 __( "Checking gold status…", "jetpack-my-jetpack" );
+__( "Jetpack Golden Token", "jetpack-my-jetpack" );
 __( "Activate this feature", "jetpack-my-jetpack" );
 __( "Manage in Jetpack Settings", "jetpack-my-jetpack" );
 __( "Updated settings.", "jetpack-my-jetpack" );

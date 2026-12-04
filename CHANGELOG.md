@@ -48,6 +48,7 @@ This is an alpha version! The changes listed here are not final.
 - Mailchimp block: Show visitors why a sign-up failed when they can fix it, and warn site owners in Settings › Writing when sign-ups are failing.
 - My Jetpack: Fix oversized text and buttons in notices.
 - My Jetpack: Give each purchase page a heading for screen readers.
+- My Jetpack: Give the connection screen a heading for screen readers.
 - My Jetpack: Keep the purchase buttons in line on upgrade pages when prices cannot be loaded.
 - My Jetpack: On WordPress.com sites, stop showing Jetpack pricing pages for bundles and for products the plan already includes.
 - My Jetpack: On WordPress.com sites whose plan has no self-serve backups, open the Backup page from the Backup card, not Jetpack Cloud.
