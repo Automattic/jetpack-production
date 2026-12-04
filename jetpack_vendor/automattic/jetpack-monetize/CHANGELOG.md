@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - Use a 1120px column on every tab but Settings, turn ads on and off from the Ads tab, and tidy the Stripe, payment plan, ads and Overview layouts based on design feedback.
 
 ### Fixed
+- Ads: Keep the "logged-out visitors only" choice when ads are turned off and back on, on WordPress.com sites.
 - Ads: Show the unsafe-site and lapsed-plan notices on sites not hosted on WordPress.com Simple.
 
 ## [0.4.0] - 2026-11-30
