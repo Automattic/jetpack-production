@@ -79,6 +79,7 @@ This is an alpha version! The changes listed here are not final.
 - Sharing Buttons block: Keep button labels readable on dark backgrounds.
 - Sitemaps: Keep sitemap files valid XML when a title, file name or URL contains a character XML doesn't allow, or malformed UTF-8. Image and video URLs keep pointing at the original file.
 - Sitemaps: Use CSS to keep XML sitemaps readable in browsers removing XSLT support.
+- Social: Fix a false "File too big" warning that disabled sharing when media had no recorded file size or a generated image was attached.
 - Social: Keep untouched share messages in sync with message templates, and add a link to reset an edited message to its template.
 - Social: Share the post when the share-post ability is called with no connections to skip.
 - Social: Use connection templates when the Classic editor's custom share message is left empty.
