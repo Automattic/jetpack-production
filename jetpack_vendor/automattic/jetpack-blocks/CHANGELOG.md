@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Fixed
+- Load the front-end stylesheet of a block registered with jetpack_register_block() only where the block renders, on sites that turn off on-demand block assets.
+
 ## [4.0.1] - 2026-10-26
 ### Changed
 - Internal updates.
