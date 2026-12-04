@@ -7,6 +7,7 @@
 This is an alpha version! The changes listed here are not final.
 
 ### Enhancements
+- Connection: Offer to transfer ownership when deleting the connection owner from the Users screen.
 - Connection: Tell administrators when the connection owner is no longer an administrator, and let them take over the connection where the site allows it.
 - Dashboard: Switch between Jetpack dashboards in wp-admin without a page load.
 - Forms: Let AI agents export form responses as a CSV download link.

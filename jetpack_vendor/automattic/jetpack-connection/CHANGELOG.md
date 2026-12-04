@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Update package dependencies.
+- Users screen: Offer the connection transfer flow when deleting the connection owner, point to support where the owner cannot be changed from there, and skip the notice where the owner cannot be deleted. Add Manager::current_user_may_change_owner() to tell whether a screen may offer the current user an owner change.
 
 ### Fixed
 - Keep the site's https URLs when they are reported to WordPress.com during command-line cron or WP-CLI runs.
