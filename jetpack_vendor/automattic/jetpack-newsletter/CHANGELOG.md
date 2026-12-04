@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Subscribers: Fix bulk remove restart advice, stalled job handling, and the typed count confirmation.
+- Subscribers: Inset the bulk remove notice and give its progress bar a visible height.
 
 ## [0.19.2] - 2026-11-30
 ### Changed
