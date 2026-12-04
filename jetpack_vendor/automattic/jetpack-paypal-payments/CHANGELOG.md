@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies.
 
+### Fixed
+- PayPal Payment Buttons: Load the block stylesheet only on pages that show the block.
+
 ## [0.15.2] - 2026-11-30
 ### Fixed
 - Fix the PayPal logo in the editor on WordPress.com Simple. [#55321]
