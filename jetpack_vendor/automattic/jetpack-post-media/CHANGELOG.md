@@ -5,12 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.3.5-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.3.5] - 2026-12-04
 ### Fixed
-- Twitter Cards: Send X a 1200px wide image instead of 640px, so large summary cards are no longer blurry.
+- Twitter Cards: Send X a 1200px wide image instead of 640px, so large summary cards are no longer blurry. [#55654]
 
 ## [0.3.4] - 2026-11-16
 ### Fixed
@@ -67,7 +64,7 @@ This is an alpha version! The changes listed here are not final.
 - Initial version. [#47164]
 - Twitter Cards: Add `Twitter_Cards` class with methods for generating Twitter Card meta tags. [#47169]
 
-[0.3.5-alpha]: https://github.com/Automattic/jetpack-post-media/compare/v0.3.4...v0.3.5-alpha
+[0.3.5]: https://github.com/Automattic/jetpack-post-media/compare/v0.3.4...v0.3.5
 [0.3.4]: https://github.com/Automattic/jetpack-post-media/compare/v0.3.3...v0.3.4
 [0.3.3]: https://github.com/Automattic/jetpack-post-media/compare/v0.3.2...v0.3.3
 [0.3.2]: https://github.com/Automattic/jetpack-post-media/compare/v0.3.1...v0.3.2

@@ -5,12 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [5.0.23-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [5.0.23] - 2026-12-04
 ### Changed
-- Update dependencies.
+- Update dependencies. [#55748]
 
 ## [5.0.22] - 2026-12-01
 ### Changed
@@ -1021,7 +1018,7 @@ This is an alpha version! The changes listed here are not final.
 
 - Statically access asset tools
 
-[5.0.23-alpha]: https://github.com/Automattic/jetpack-assets/compare/v5.0.22...v5.0.23-alpha
+[5.0.23]: https://github.com/Automattic/jetpack-assets/compare/v5.0.22...v5.0.23
 [5.0.22]: https://github.com/Automattic/jetpack-assets/compare/v5.0.21...v5.0.22
 [5.0.21]: https://github.com/Automattic/jetpack-assets/compare/v5.0.20...v5.0.21
 [5.0.20]: https://github.com/Automattic/jetpack-assets/compare/v5.0.19...v5.0.20

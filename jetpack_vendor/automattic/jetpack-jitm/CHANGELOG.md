@@ -5,12 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [5.1.13-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [5.1.13] - 2026-12-04
 ### Changed
-- Update dependencies.
+- Update dependencies. [#55748]
 
 ## [5.1.12] - 2026-12-01
 ### Changed
@@ -1265,7 +1262,7 @@ This is an alpha version! The changes listed here are not final.
 
 - Update Jetpack to use new JITM package
 
-[5.1.13-alpha]: https://github.com/Automattic/jetpack-jitm/compare/v5.1.12...v5.1.13-alpha
+[5.1.13]: https://github.com/Automattic/jetpack-jitm/compare/v5.1.12...v5.1.13
 [5.1.12]: https://github.com/Automattic/jetpack-jitm/compare/v5.1.11...v5.1.12
 [5.1.11]: https://github.com/Automattic/jetpack-jitm/compare/v5.1.10...v5.1.11
 [5.1.10]: https://github.com/Automattic/jetpack-jitm/compare/v5.1.9...v5.1.10

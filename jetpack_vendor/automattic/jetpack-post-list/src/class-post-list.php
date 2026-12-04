@@ -16,7 +16,7 @@ use WP_Screen;
  */
 class Post_List {
 
-	const PACKAGE_VERSION = '0.10.14-alpha';
+	const PACKAGE_VERSION = '0.10.14';
 	const FEATURE         = 'enhanced_post_list';
 
 	/**
