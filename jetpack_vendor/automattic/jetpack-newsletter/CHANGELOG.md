@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 - Show a notice on the Subscribers and Settings tabs when the site owner's unconfirmed account email is blocking new subscribers.
 
 ### Changed
+- Subscribers: Tell owners that paid subscribers are not refunded in the bulk remove dialog.
 - Update package dependencies.
 
 ### Fixed

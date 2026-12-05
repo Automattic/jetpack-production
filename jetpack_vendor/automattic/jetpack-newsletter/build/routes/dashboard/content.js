@@ -140,6 +140,7 @@ _n( "Remove only the %s matching subscriber instead", "Remove only the %s matchi
 __( "Everyone who matches:", "jetpack-newsletter" );
 __( "For example %1$s, and %2$s more.", "jetpack-newsletter" );
 __( "For example %s.", "jetpack-newsletter" );
+__( "Paid subscribers lose access and are not refunded.", "jetpack-newsletter" );
 _n( "The other %s stays on your list.", "The other %s stay on your list.", 1, "jetpack-newsletter" );
 __( "This can’t be undone, and we can’t bring them back for you.", "jetpack-newsletter" );
 __( "Type %s to confirm", "jetpack-newsletter" );
