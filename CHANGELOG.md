@@ -59,6 +59,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Keep the purchase buttons in line on upgrade pages when prices cannot be loaded.
 - My Jetpack: On WordPress.com sites, stop showing Jetpack pricing pages for bundles and for products the plan already includes.
 - My Jetpack: On WordPress.com sites whose plan has no self-serve backups, open the Backup page from the Backup card, not Jetpack Cloud.
+- My Jetpack: Show the VideoPress card as not included in your plan, rather than Active, on WordPress.com plans without VideoPress.
 - My Jetpack: Stop listing multi-step forms as free on WordPress.com, and name every Forms feature a plan upgrade adds.
 - My Jetpack: Stop naming Jetpack bundles in the Activity Log details on WordPress.com.
 - My Jetpack: Turn VideoPress off from its switch while the Jetpack VideoPress plugin is active.

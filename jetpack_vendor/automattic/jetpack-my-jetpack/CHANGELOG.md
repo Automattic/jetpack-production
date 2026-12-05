@@ -23,6 +23,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Onboarding: Keep the features step's modules off when the setup wizard connects the site, and switch Jetpack's defaults back on if setup is skipped.
+- Overview: Show a product card as not included in the plan, rather than Active, when a host's plan can't run the product's module.
 
 ## [6.21.0] - 2026-12-04
 ### Added
