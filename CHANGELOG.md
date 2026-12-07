@@ -44,6 +44,7 @@ This is an alpha version! The changes listed here are not final.
 ### Bug fixes
 - Abilities: Fix an "already registered" notice for the Jetpack ability category.
 - Backup: Show the known-threats warning in the backup details and on the restore screen. Before, it only appeared when a restore point was exactly the start of its backup.
+- Blocks: Fix a crash in front-end editors that showed a block error instead of the unavailable-block notice.
 - Blocks: Fix Cover, Video and Audio blocks that failed to load in the editor on some WordPress.com sites.
 - Blocks: Load the Form, Podcast Player, and Podcast Episode block styles only on pages that show those blocks, on sites that turn off on-demand block assets.
 - Carousel: Show images in the right order when swiping quickly through galleries with two or three images.
