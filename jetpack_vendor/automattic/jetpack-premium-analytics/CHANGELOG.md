@@ -36,6 +36,7 @@ This is an alpha version! The changes listed here are not final.
 - Dashboard: Do not retry a report failure that its widget marks as final.
 - Onboarding: Word the Stats welcome dialog and tour for sites that never used the old Stats.
 - Single-report pages: Render a page bound to an entity through one adapter that reads the entity's record, so the page needs no code of its own.
+- Stats links: Link a post's stats to its report page directly, without a redirect.
 - Top pages: Explain the mark beside a post published in the selected period in a tooltip.
 - Update package dependencies.
 

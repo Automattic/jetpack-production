@@ -121,6 +121,7 @@ This is an alpha version! The changes listed here are not final.
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
 - Abilities: write ability and schema descriptions as plain English for agents, and keep only labels translated.
 - Comments: Strip HTML from the comment form greeting when it is saved through the site settings API.
+- Premium Analytics: Link a post's analytics to its report page directly, without a redirect.
 - Premium Analytics: Stop session tracking for WooCommerce stores on self-hosted sites while the WooCommerce tab is unavailable.
 - Protect: Offer the Protect page on sites that turned it off with the `jetpack-protect-dashboard` feature flag, which is now removed.
 - Site endpoint: Expose the atomic_revival_step site option.
