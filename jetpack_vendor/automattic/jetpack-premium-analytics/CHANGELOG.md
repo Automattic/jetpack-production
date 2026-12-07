@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 - Add a jetpack_premium_analytics_proxy_batch_size filter, so a host can shrink the dashboard's batched reads or turn batching off.
 - AI tab: Add the AI companies report, opened from View all on Top AI companies, with served and blocked requests for each company and bot.
 - AI tab: Add the Bot activity widget, behind the AI tab feature flag.
+- AI tab: Add the Pages by AI bot requests report, opened from View all on Top pages by AI bot requests, listing every page AI bots requested in the period.
 - AI tab: Add the Top pages by AI bot requests widget, behind the AI tab feature flag.
 - AI tab: Let the Requests by source widget switch between hours, days, weeks and months, behind the AI tab feature flag.
 - AI tab: Show the comparison period in Top AI companies and Top pages by AI bot requests, behind the AI tab feature flag.
@@ -27,9 +28,11 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - AI tab: Add View all and Download CSV to the Top AI companies footer.
+- AI tab: Add View all and Download CSV to the Top pages by AI bot requests footer.
 - AI tab: Head the Top AI companies figures as Crawl requests, the rows as Bots once a company is opened, and return to All AI companies.
 - AI tab: Read Top AI companies from the grouped companies query, which counts served and blocked requests apart.
 - AI tab: Requests by source brings out a source through the charts themselves.
+- AI tab: Show post titles in place of paths in Top pages by AI bot requests and its report.
 - Dashboard: Do not retry a report failure that its widget marks as final.
 - Onboarding: Word the Stats welcome dialog and tour for sites that never used the old Stats.
 - Single-report pages: Render a page bound to an entity through one adapter that reads the entity's record, so the page needs no code of its own.

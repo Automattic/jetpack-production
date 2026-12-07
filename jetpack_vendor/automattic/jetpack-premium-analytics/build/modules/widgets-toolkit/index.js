@@ -244,6 +244,8 @@ __( "Period", "jetpack-premium-analytics-pkg" );
 __( "Earnings", "jetpack-premium-analytics-pkg" );
 __( "Ads Served", "jetpack-premium-analytics-pkg" );
 __( "Status", "jetpack-premium-analytics-pkg" );
+__( "Home page", "jetpack-premium-analytics-pkg" );
+__( "Requests", "jetpack-premium-analytics-pkg" );
 __( "Unattributed", "jetpack-premium-analytics-pkg" );
 __( "Unnamed bots", "jetpack-premium-analytics-pkg" );
 __( "Company", "jetpack-premium-analytics-pkg" );
