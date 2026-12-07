@@ -92,6 +92,7 @@ This is an alpha version! The changes listed here are not final.
 - SEO: Show the "Notify search engines when content changes" toggle right away instead of a loading message.
 - Settings: Remove the Traffic and Monetize tabs where they had nothing to show, on sites that cannot buy a plan.
 - Sharing Buttons block: Keep button labels readable on dark backgrounds.
+- Shortcodes: Keep percentage widths, such as w=100%, in the Google Maps shortcode.
 - Sitemaps: Keep sitemap files valid XML when a title, file name or URL contains a character XML doesn't allow, or malformed UTF-8. Image and video URLs keep pointing at the original file.
 - Sitemaps: Use CSS to keep XML sitemaps readable in browsers removing XSLT support.
 - Social: Check media with no recorded file size against each network's limits, instead of asking to upload it again.
