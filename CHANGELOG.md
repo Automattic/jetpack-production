@@ -54,6 +54,7 @@ This is an alpha version! The changes listed here are not final.
 - Forms: Read response export date filters that name a timezone in the site's timezone.
 - Forms: Show "The form you are trying to submit is empty." when a single-step form is submitted with every field blank.
 - Forms: Show the default country in the phone field's country selector on page load.
+- Infinite Scroll: Avoid a JavaScript error when the script loads on an HTTPS page without Infinite Scroll settings.
 - Infinite Scroll: Keep loading posts until a tall window is filled.
 - JSON API: Prevent fatal errors when listing posts on a site whose sticky posts option is corrupted, or when combining the sticky and exclude filters.
 - Keep authored content on WordPress.com Atomic sites when users leave.
