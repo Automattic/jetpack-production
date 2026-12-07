@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- Add a shared check for whether the current user may see the stats of a single post.
 - Stats abilities: add `jetpack-stats/download-history`, which returns a site's views, visitors, likes and comments for its whole history on every plan, a page of up to 366 rows at a time.
 - Stats abilities: limit free sites created on or after a configurable start date to the last 30 days of Stats, and return one `jetpack_stats_requires_plan` refusal for data a plan lacks.
 
