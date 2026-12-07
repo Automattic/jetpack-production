@@ -86,6 +86,7 @@ This is an alpha version! The changes listed here are not final.
 - Pricing tables: Line up the last feature row's name with its values on My Jetpack upgrade pages and the Search pricing page.
 - Protect: Show update and delete options when a plugin or theme from outside WordPress.org has a known fix. Name the version Auto-fix installs. Show known fixed versions in Scan history.
 - Protect: Stop counting plugins and themes installed since the last free daily check as checked.
+- Protect: Stop recommending an update for a threat when one of its vulnerabilities has no fix.
 - Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
 - Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.
 - SEO: Ask users to try again in a few minutes when Bing or Google is too busy to return a verification code, instead of suggesting another account.
