@@ -23,6 +23,7 @@ This is an alpha version! The changes listed here are not final.
 - Overview: On a host that sells its own plans, show a product the plan can't run with its action disabled and an Upgrade link beside it.
 
 ### Fixed
+- Features: Show "Enabled by your host or site administrator" for a module a host forces on while its standalone plugin is active, instead of a switch that turns the plugin off.
 - Onboarding: Keep the features step's modules off when the setup wizard connects the site, and switch Jetpack's defaults back on if setup is skipped.
 - Overview: Show a product card as not included in the plan, rather than Active, when a host's plan can't run the product's module.
 - Search: Count posts for Search pricing with a much faster query, and cache the count for 12 hours.
