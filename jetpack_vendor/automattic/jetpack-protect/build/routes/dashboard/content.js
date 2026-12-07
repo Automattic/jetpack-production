@@ -431,6 +431,8 @@ __( "Until a fixed version is confirmed, delete this plugin.", "jetpack-protect-
 __( "Until a fixed version is confirmed, switch to another theme and delete this one.", "jetpack-protect-pkg" );
 __( "Your active theme is built on this one. Until a fixed version is confirmed, switch to a theme that isn’t, then delete this one.", "jetpack-protect-pkg" );
 __( "Until a fixed version is confirmed, delete this theme.", "jetpack-protect-pkg" );
+__( "Update to version %s or later, or let Jetpack delete the theme.", "jetpack-protect-pkg" );
+__( "Update to version %s or later, or let Jetpack delete the plugin.", "jetpack-protect-pkg" );
 __( "Jetpack can fix this threat for you: %s.", "jetpack-protect-pkg" );
 __( "Jetpack can fix this threat for you.", "jetpack-protect-pkg" );
 __( "Update to version %s or later.", "jetpack-protect-pkg" );

@@ -84,6 +84,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Show the link to the live post for post types that are not in the REST API, also when the post page is opened directly.
 - Premium Analytics: Show the loading state while offline instead of the previous period's data, its CSV download, or a false "No data found".
 - Pricing tables: Line up the last feature row's name with its values on My Jetpack upgrade pages and the Search pricing page.
+- Protect: Show update and delete options when a plugin or theme from outside WordPress.org has a known fix. Name the version Auto-fix installs. Show known fixed versions in Scan history.
 - Protect: Stop counting plugins and themes installed since the last free daily check as checked.
 - Safe Mode: Check again whether the site still needs Safe Mode when an admin reopens it from the admin bar, and don't treat a later Safe Mode as already confirmed after an earlier one ended.
 - Safe Mode: Don't end Safe Mode during a WP-CLI run that can't tell the site's address, on sites that build their address from the requested host name.

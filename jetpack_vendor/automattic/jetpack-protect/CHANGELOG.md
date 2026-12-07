@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - Fix the daily vulnerability check switch so it shows the correct state and saves changes.
 - Scan: Count only the plugins and themes the last free daily check covered in the scan summary.
+- Show update and delete options when a plugin or theme from outside WordPress.org has a known fix. Name the version Auto-fix installs. Show known fixed versions in Scan history.
 
 ## [0.7.2] - 2026-11-30
 ### Changed
