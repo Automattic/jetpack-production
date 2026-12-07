@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Connection screen: Show an error with a retry when the plan check fails, instead of redirecting to checkout.
 - Restore: Show the known-threats warning in the backup details and on the restore screen. Before, it only appeared when a restore point was exactly the start of its backup.
 
 ## [5.3.1] - 2026-11-30
