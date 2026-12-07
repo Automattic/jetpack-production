@@ -8,6 +8,23 @@
 
 return array(
 	array(
+		'name'         => 'ai-traffic/ai-company-summary',
+		'dir_name'     => 'ai-company-summary',
+		'title'        => 'Summary',
+		'description'  => 'One AI company\'s crawl requests, blocked requests and total attempts over the selected period.',
+		'help'         => array( 'content' => 'The requests from this company\'s bots that your site served, the requests it blocked, and the two together as total attempts. Pick one to chart it over the selected period.' ),
+		'icon'         => 'jpa/chart-bar',
+		'actions'      => null,
+		'attributes'   => array( array( 'id' => 'chartType', 'type' => 'jpa/toggle-group', 'label' => 'Chart type', 'relevance' => 'high', 'elements' => array( array( 'value' => 'line', 'label' => 'Line chart', 'icon' => 'jpa/chart-line' ), array( 'value' => 'bar', 'label' => 'Bar chart', 'icon' => 'jpa/chart-bar' ) ) ) ),
+		'example'      => null,
+		'has_render'   => true,
+		'has_widget'   => false,
+		'presentation' => 'framed',
+		'category'     => 'traffic',
+		'keywords'     => null,
+		'textdomain'   => null,
+	),
+	array(
 		'name'         => 'jpa/all-time-stats',
 		'dir_name'     => 'all-time-stats',
 		'title'        => 'All-time stats',

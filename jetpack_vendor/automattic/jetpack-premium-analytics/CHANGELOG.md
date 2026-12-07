@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Add a dismissible Upgrade to Parse.ly card at the foot of the Traffic tab.
 - Add a jetpack_premium_analytics_proxy_batch_size filter, so a host can shrink the dashboard's batched reads or turn batching off.
+- AI tab: Add a page for each AI company, opened from Top AI companies and the AI companies report, behind the AI tab feature flag.
 - AI tab: Add the AI companies report, opened from View all on Top AI companies, with served and blocked requests for each company and bot.
 - AI tab: Add the Bot activity widget, behind the AI tab feature flag.
 - AI tab: Add the Pages by AI bot requests report, opened from View all on Top pages by AI bot requests, listing every page AI bots requested in the period.

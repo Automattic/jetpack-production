@@ -15,6 +15,7 @@
 		"build/routes/single-report/content.js",
 		"build/routes/upgrade/content.js",
 		"build/scripts/site-sync/index.js",
+		"build/widgets/ai-company-summary/render.js",
 		"build/widgets/all-time-stats/render.js",
 		"build/widgets/annual-highlights/render.js",
 		"build/widgets/annual-highlights/widget.js",
