@@ -21,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 - Notes: Keep notes on responses visible only to people who can manage responses.
 - Response export: Read date filters that name a timezone in the site's timezone.
 - Show "The form you are trying to submit is empty." when a single-step form is submitted with every field blank.
+- Show the default country in the phone field's country selector on page load, and give the selector an accessible name.
 
 ## [8.4.2] - 2026-11-30
 ### Changed
