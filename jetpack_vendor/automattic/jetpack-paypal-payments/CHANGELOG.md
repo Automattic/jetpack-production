@@ -5,24 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.15.3-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.15.3] - 2026-12-07
 ### Changed
-- PayPal Payment Buttons: Register the block stylesheet as the block's `style` again, now that the Blocks package keeps block styles off pages without the block.
-- Update package dependencies.
+- PayPal Payment Buttons: Register the block stylesheet as the block's `style` again, now that the Blocks package keeps block styles off pages without the block. [#55873]
+- Update package dependencies. [#55595] [#55619] [#55621]
 
 ### Fixed
-- Admin: Show each option's price, the handling fee and the discount on a payment button's detail view.
-- Disable Edit on a saved payment button while PayPal is disconnected, as Delete already is.
-- Keep a payment button's maximum quantity between 1 and 100, as PayPal requires.
-- Payment Buttons: Stop accepting TIFF product images, which PayPal refuses.
-- PayPal Payment Buttons: Load the block stylesheet only on pages that show the block.
-- Reset the block after its payment button is deleted, so saving the post keeps the button deleted. Empty blocks and paste-code buttons are skipped quietly on save.
-- Show a character counter and an error for Product ID and customer note labels instead of cutting off or allowing text over PayPal's limits.
-- Show an error for a repeated variant or option name, and save names without surrounding spaces.
-- Stop showing the payment link and Copy Link button under a published QR code.
+- Admin: Show each option's price, the handling fee and the discount on a payment button's detail view. [#55701]
+- Disable Edit on a saved payment button while PayPal is disconnected, as Delete already is. [#55692]
+- Keep a payment button's maximum quantity between 1 and 100, as PayPal requires. [#55702]
+- Payment Buttons: Stop accepting TIFF product images, which PayPal refuses. [#55708]
+- PayPal Payment Buttons: Load the block stylesheet only on pages that show the block. [#54898]
+- Reset the block after its payment button is deleted, so saving the post keeps the button deleted. Empty blocks and paste-code buttons are skipped quietly on save. [#55703]
+- Show a character counter and an error for Product ID and customer note labels instead of cutting off or allowing text over PayPal's limits. [#55758]
+- Show an error for a repeated variant or option name, and save names without surrounding spaces. [#55766]
+- Stop showing the payment link and Copy Link button under a published QR code. [#55697]
 
 ## [0.15.2] - 2026-11-30
 ### Fixed
@@ -498,7 +495,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Simple Payments: Move Simple Payments block to PayPal Payments package. [#43413]
 
-[0.15.3-alpha]: https://github.com/Automattic/jetpack-paypal-payments/compare/v0.15.2...v0.15.3-alpha
+[0.15.3]: https://github.com/Automattic/jetpack-paypal-payments/compare/v0.15.2...v0.15.3
 [0.15.2]: https://github.com/Automattic/jetpack-paypal-payments/compare/v0.15.1...v0.15.2
 [0.15.1]: https://github.com/Automattic/jetpack-paypal-payments/compare/v0.15.0...v0.15.1
 [0.15.0]: https://github.com/Automattic/jetpack-paypal-payments/compare/v0.14.0...v0.15.0

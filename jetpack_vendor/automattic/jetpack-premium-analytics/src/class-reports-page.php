@@ -13,7 +13,7 @@ require_once __DIR__ . '/class-report-page.php';
  * Describes one reports page registered with the dashboard: a report page over many
  * entities, at `/reports/{path}`.
  *
- * @since 0.21.0-alpha
+ * @since 0.21.0
  */
 class Reports_Page extends Report_Page {
 
@@ -37,7 +37,7 @@ class Reports_Page extends Report_Page {
 		/**
 		 * Filters the default layout of a reports page, or of one of its inner sections.
 		 *
-		 * @since 0.21.0-alpha
+		 * @since 0.21.0
 		 *
 		 * @param array        $layout       Widget instances.
 		 * @param string       $page_id      Page identifier.

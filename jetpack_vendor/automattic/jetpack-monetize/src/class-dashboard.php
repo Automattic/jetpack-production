@@ -33,7 +33,7 @@ class Dashboard {
 	 *
 	 * @var string
 	 */
-	const PACKAGE_VERSION = '0.5.0-alpha';
+	const PACKAGE_VERSION = '0.5.0';
 
 	/**
 	 * Feature flag that makes the dashboard available; turning it off hides the page and its module.
@@ -377,7 +377,7 @@ class Dashboard {
 	/**
 	 * Send Newsletter's paid plan buttons to the Payments tab.
 	 *
-	 * @since 0.5.0-alpha
+	 * @since 0.5.0
 	 *
 	 * @return string
 	 */
