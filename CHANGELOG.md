@@ -9,6 +9,7 @@ This is an alpha version! The changes listed here are not final.
 ### Enhancements
 - Connection: Offer to transfer ownership when deleting the connection owner from the Users screen.
 - Connection: Tell administrators when the connection owner is no longer an administrator, and let them take over the connection where the site allows it.
+- Copy Post: Add an ability that lets AI agents copy a post or page into a new draft.
 - Dashboard: Switch between Jetpack dashboards in wp-admin without a page load.
 - Forms: Let AI agents export form responses as a CSV download link.
 - Monetize: Add a Monetize page under Jetpack for payments, paid subscribers, and ads, turned on for connected sites.
