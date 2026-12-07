@@ -7,6 +7,7 @@
 This is an alpha version! The changes listed here are not final.
 
 ### Enhancements
+- AI: Return to the Jetpack AI Hub after connecting or reconnecting a WordPress.com account from it, without stopping at My Jetpack's connection screen.
 - Connection: Offer to transfer ownership when deleting the connection owner from the Users screen.
 - Connection: Tell administrators when the connection owner is no longer an administrator, and let them take over the connection where the site allows it.
 - Copy Post: Add an ability that lets AI agents copy a post or page into a new draft.
