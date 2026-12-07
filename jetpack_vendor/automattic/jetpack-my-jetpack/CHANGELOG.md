@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Features: On a host that sells its own plans, show a feature the plan lacks with its control disabled and an Upgrade link beside it.
+- Features: When deactivating features in bulk, name the plugins that were deactivated with them.
 - Onboarding: Download the setup wizard only on sites where it is switched on.
 - Onboarding: Offer Social and AI in the setup wizard, keep login protection and the activity log on, list only what setup switched on, and finish on the Features page.
 - Overview: On a host that sells its own plans, show a product the plan can't run with its action disabled and an Upgrade link beside it.

@@ -19,6 +19,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: On WordPress.com sites, list Google Analytics in Features with a plan upgrade when the plan doesn't include it.
 - My Jetpack: Show Monetize in the Features tab.
 - My Jetpack: Show the last backup time on the Backup card.
+- My Jetpack: When deactivating features in bulk, name the plugins that were deactivated with them.
 - Newsletter: Open the new-tier form when adding plans from the Paid newsletter card.
 - Newsletter: Show the Email Design screen on WordPress.com sites with plugins, whatever their theme.
 - Newsletter: Warn when the site owner's unconfirmed account email is blocking new subscribers.

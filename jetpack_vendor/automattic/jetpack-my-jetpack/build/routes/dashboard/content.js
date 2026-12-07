@@ -828,6 +828,8 @@ __( "Configure", "jetpack-my-jetpack" );
 __( "Toggle %s module", "jetpack-my-jetpack" );
 _n( "%d feature activated.", "%d features activated.", 1, "jetpack-my-jetpack" );
 _n( "%d feature deactivated.", "%d features deactivated.", 1, "jetpack-my-jetpack" );
+_n( "Also deactivated the %s plugin.", "Also deactivated these plugins: %s.", 1, "jetpack-my-jetpack" );
+_n( "Deactivated the %s plugin.", "Deactivated these plugins: %s.", 1, "jetpack-my-jetpack" );
 __( "Could not change the selected features. Please try again.", "jetpack-my-jetpack" );
 __( "Explore all", "jetpack-my-jetpack" );
 __( "We couldn’t load your features.", "jetpack-my-jetpack" );
