@@ -223,7 +223,7 @@ class Podcast_Episode_Block {
 	/**
 	 * Get the URL of the cover art the episode block sets itself, at the given size when it is a local attachment.
 	 *
-	 * @since 2.3.0-alpha
+	 * @since 2.3.0
 	 *
 	 * @param array  $attributes Block attributes.
 	 * @param string $size       Image size to return when the saved URL belongs to its attachment.

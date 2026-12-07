@@ -5,15 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.30.7-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.30.7] - 2026-12-07
 ### Changed
-- Update package dependencies.
+- Update package dependencies. [#55595] [#55619] [#55623]
 
 ### Fixed
-- Admin color schemes: Make the sidebar upsell nudge follow the core color scheme, including while picking one on the profile page.
+- Admin color schemes: Make the sidebar upsell nudge follow the core color scheme, including while picking one on the profile page. [#55707]
 
 ## [0.30.6] - 2026-11-30
 ### Removed
@@ -725,7 +722,7 @@ This is an alpha version! The changes listed here are not final.
 - Notifications: Change Icon [#37676]
 - Updated package dependencies. [#37669] [#37706]
 
-[0.30.7-alpha]: https://github.com/Automattic/jetpack-masterbar/compare/v0.30.6...v0.30.7-alpha
+[0.30.7]: https://github.com/Automattic/jetpack-masterbar/compare/v0.30.6...v0.30.7
 [0.30.6]: https://github.com/Automattic/jetpack-masterbar/compare/v0.30.5...v0.30.6
 [0.30.5]: https://github.com/Automattic/jetpack-masterbar/compare/v0.30.4...v0.30.5
 [0.30.4]: https://github.com/Automattic/jetpack-masterbar/compare/v0.30.3...v0.30.4
