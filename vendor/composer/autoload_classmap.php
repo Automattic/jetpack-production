@@ -269,6 +269,7 @@ return array(
     'Automattic\\Jetpack\\Monetize\\Tracks' => $baseDir . '/jetpack_vendor/automattic/jetpack-monetize/src/class-tracks.php',
     'Automattic\\Jetpack\\Monetize\\WPCOM_Proxy' => $baseDir . '/jetpack_vendor/automattic/jetpack-monetize/src/class-wpcom-proxy.php',
     'Automattic\\Jetpack\\Monitor\\Monitor' => $baseDir . '/jetpack_vendor/automattic/jetpack-monitor/src/class-monitor.php',
+    'Automattic\\Jetpack\\My_Jetpack\\Abilities\\My_Jetpack_Abilities' => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/abilities/class-my-jetpack-abilities.php',
     'Automattic\\Jetpack\\My_Jetpack\\Feature_Visibility' => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-feature-visibility.php',
     'Automattic\\Jetpack\\My_Jetpack\\Google_Analytics_Settings' => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-google-analytics-settings.php',
     'Automattic\\Jetpack\\My_Jetpack\\Historically_Active_Modules' => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-historically-active-modules.php',

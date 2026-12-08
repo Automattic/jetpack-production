@@ -7,6 +7,7 @@
 This is an alpha version! The changes listed here are not final.
 
 ### Enhancements
+- Abilities: Let AI agents list the site's Jetpack products and their status.
 - AI Assistant: Add Greek (`el`) to supported translate languages.
 
 ### Bug fixes
