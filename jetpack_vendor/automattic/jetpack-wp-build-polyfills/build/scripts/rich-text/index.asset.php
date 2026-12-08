@@ -10,5 +10,5 @@
 		'wp-keycodes',
 		'wp-private-apis'
 	),
-	'version' => 'b8a00392f6f9c1a196b9'
+	'version' => 'dc0564665a29cd941af9'
 );

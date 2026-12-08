@@ -17,6 +17,9 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Keep the dashboard working when the custom range calendar fails to load, and show a message in its place.
 - WordPress.com Reader: Turn on the Reader link for new sites that another plugin, such as WooCommerce, connected to WordPress.com before Jetpack was installed.
 
+### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
+- Update package dependencies.
+
 ## 16.5-beta - 2026-12-07
 ### Enhancements
 - AI: Return to the Jetpack AI Hub after connecting or reconnecting a WordPress.com account from it, without stopping at My Jetpack's connection screen. [#55796]
