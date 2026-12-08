@@ -2,6 +2,13 @@
 
 ### This is a list detailing changes for all Jetpack releases.
 
+## 16.6-a.0 - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Enhancements
+- AI Assistant: Add Greek (`el`) to supported translate languages.
+
 ## 16.5-beta - 2026-12-07
 ### Enhancements
 - AI: Return to the Jetpack AI Hub after connecting or reconnecting a WordPress.com account from it, without stopping at My Jetpack's connection screen. [#55796]
