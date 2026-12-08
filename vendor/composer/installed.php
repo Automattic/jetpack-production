@@ -596,9 +596,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-sync' => array(
-            'pretty_version' => '5.8.0-alpha.1796701164',
-            'version' => '5.8.0.0-alpha1796701164',
-            'reference' => 'a6698be62a9782844f8037aff21f54b107a5700e',
+            'pretty_version' => '5.8.0-alpha.1796727493',
+            'version' => '5.8.0.0-alpha1796727493',
+            'reference' => 'b858a7915648853268dd754cdc0affd73c00e934',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-sync',
             'aliases' => array(),

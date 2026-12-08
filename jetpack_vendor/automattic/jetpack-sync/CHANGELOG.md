@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Fixed
+- WooCommerce Analytics: Sync order dates with the site's UTC offset on that date, not today's, so dates across a daylight saving change keep their local time.
 - WooCommerce Analytics: Sync order stats as WooCommerce stores them, including refund statuses and changes made through the order stats filter.
 
 ## [5.7.3] - 2026-12-04
