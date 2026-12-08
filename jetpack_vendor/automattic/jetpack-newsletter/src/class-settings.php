@@ -23,7 +23,7 @@ use Jetpack_Tracks_Client;
  */
 class Settings {
 
-	const PACKAGE_VERSION = '0.20.0';
+	const PACKAGE_VERSION = '0.20.1-alpha';
 
 	const ADMIN_PAGE_SLUG = 'jetpack-newsletter';
 
