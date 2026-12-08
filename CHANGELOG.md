@@ -20,6 +20,7 @@ This is an alpha version! The changes listed here are not final.
 - WordPress.com Reader: Turn on the Reader link for new sites that another plugin, such as WooCommerce, connected to WordPress.com before Jetpack was installed.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
+- Dashboard: Require the matching permissions to read stats, backup state and plugin updates, and to dismiss notices.
 - Update package dependencies.
 
 ## 16.5-beta - 2026-12-07
