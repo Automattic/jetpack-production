@@ -12,6 +12,12 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Abilities: Add a read-only ability, for host plugins to register, that lists the site's Jetpack products and their status.
 
+### Changed
+- Notifications: Reuse each user's cached alerts when My Jetpack loads instead of recomputing them on every visit, and leave dismissed notices out of the menu badge.
+
+### Deprecated
+- Notifications: Deprecate the bypass_cache argument of Red_Bubble_Notifications::get_red_bubble_alerts().
+
 ## [6.22.0] - 2026-12-07
 ### Added
 - Add Main_Features::offers_google_analytics_upgrade(), so Jetpack › Settings can drop its Google Analytics upsell where Features sells it. [#55852]
