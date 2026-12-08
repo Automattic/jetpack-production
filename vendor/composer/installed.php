@@ -380,9 +380,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-monetize' => array(
-            'pretty_version' => '0.5.0',
-            'version' => '0.5.0.0',
-            'reference' => 'e27c331aaf9d84a063859a86517894f44a24dade',
+            'pretty_version' => '0.5.1-alpha.1796760789',
+            'version' => '0.5.1.0-alpha1796760789',
+            'reference' => 'a4cefdcceeca1109f2e440a835be847e18ce5017',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-monetize',
             'aliases' => array(),

@@ -45,7 +45,7 @@
 		"automattic/jetpack-logo": "^4.0.2",
 		"automattic/jetpack-masterbar": "^0.30.7",
 		"automattic/jetpack-menu-badges": "^0.2.5",
-		"automattic/jetpack-monetize": "^0.5.0",
+		"automattic/jetpack-monetize": "^0.5.1-alpha",
 		"automattic/jetpack-monitor": "^0.1.1",
 		"automattic/jetpack-my-jetpack": "^6.23.0-alpha",
 		"automattic/jetpack-newsletter": "^0.20.1-alpha",
