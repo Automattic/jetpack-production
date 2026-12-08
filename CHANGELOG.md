@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 - AI Assistant: Add Greek (`el`) to supported translate languages.
 
 ### Bug fixes
+- Blog Stats block: Stop showing a post's views to users who cannot open that post.
 - Donations Form: Fix the layout of the border and color settings in the block sidebar.
 - Jetpack AI Assistant: Hide title optimization and featured image options when the current post type does not support those features.
 - My Jetpack: Leave the notices you dismissed out of the Jetpack menu badge, and load notices faster.
