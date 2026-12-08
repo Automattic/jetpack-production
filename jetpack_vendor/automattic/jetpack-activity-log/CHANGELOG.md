@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.7.11-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Fixed
+- Fix a loop that could flood the database with writes when the standalone default switches the module on.
+
 ## [0.7.10] - 2026-12-07
 ### Changed
 - Update package dependencies. [#55619] [#55621]
@@ -258,6 +265,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 Initial release.
 
+[0.7.11-alpha]: https://github.com/Automattic/jetpack-activity-log/compare/v0.7.10...v0.7.11-alpha
 [0.7.10]: https://github.com/Automattic/jetpack-activity-log/compare/v0.7.9...v0.7.10
 [0.7.9]: https://github.com/Automattic/jetpack-activity-log/compare/v0.7.8...v0.7.9
 [0.7.8]: https://github.com/Automattic/jetpack-activity-log/compare/v0.7.7...v0.7.8
