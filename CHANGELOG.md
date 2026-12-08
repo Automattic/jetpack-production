@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 - AI Assistant: Add Greek (`el`) to supported translate languages.
 
 ### Bug fixes
+- Jetpack AI Assistant: Hide title optimization and featured image options when the current post type does not support those features.
 - Premium Analytics: Fix refund statuses in the WooCommerce reports, and include changes other plugins make to order stats, on WooCommerce 11.5 and later.
 
 ## 16.5-beta - 2026-12-07
