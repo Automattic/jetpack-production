@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- AI tab: Explain in the Top AI companies, Requests by source and company Summary help that company totals include search crawlers such as Googlebot.
+
 ### Fixed
 - AI tab: Fold the companies a short Top AI companies tile has no room for into Other companies.
 - Date picker: Keep the dashboard working when the custom range calendar fails to load, and show a message in its place.
