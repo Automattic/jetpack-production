@@ -6,7 +6,8 @@
 		'wp-compose',
 		'wp-dom-ready',
 		'wp-element',
-		'wp-i18n'
+		'wp-i18n',
+		'wp-url'
 	),
-	'version' => '4651848027ce2ce6c0a9'
+	'version' => '045b4324e6d42ec3d845'
 );
