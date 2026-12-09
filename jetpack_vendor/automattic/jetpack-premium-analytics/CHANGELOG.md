@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Post page: Add the Requests by source widget for the post, behind the AI tab feature flag.
+
 ### Changed
 - AI tab: Explain in the Top AI companies, Requests by source and company Summary help that company totals include search crawlers such as Googlebot.
 
