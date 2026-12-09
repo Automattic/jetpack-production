@@ -27,6 +27,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Keep the dashboard working when the custom range calendar fails to load, and show a message in its place.
 - SEO: Fix the default share image picker not opening when you reach SEO from another Jetpack page.
 - Simple Payments: Apply standard per-post edit permissions to payment buttons and orders, so authors and contributors can only edit their own.
+- SSO: Fix the hidden code field on the Two-Factor plugin's login step.
 - Subscriptions: Show a text cursor on the Subscribe block's email field instead of a pointing hand.
 - WordPress.com Reader: Turn on the Reader link for new sites that another plugin, such as WooCommerce, connected to WordPress.com before Jetpack was installed.
 
