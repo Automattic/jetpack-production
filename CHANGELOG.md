@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 - Blog Stats block: Stop showing a post's views to users who cannot open that post.
 - Charts: Fix a line chart crash in Premium Analytics, VideoPress and My Jetpack when the chart data changes while a tooltip is open.
 - Donations Form: Fix the layout of the border and color settings in the block sidebar.
+- Editor: Prevent duplicate revisions when saving an unchanged post or page.
 - Jetpack AI Assistant: Hide title optimization and featured image options when the current post type does not support those features.
 - My Jetpack: Leave the notices you dismissed out of the Jetpack menu badge, and load notices faster.
 - My Jetpack: Show the Search and VideoPress cards as not included in your plan, rather than asking to connect, on WordPress.com plans that can't run them without a connected account.
