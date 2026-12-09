@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Fix the default share image picker not opening when you reach SEO from another Jetpack page.
+- Schema: Include the Organization details on posts and author archives that reference them, so they pass the Schema.org validator.
 
 ## [0.15.0] - 2026-12-07
 ### Added
