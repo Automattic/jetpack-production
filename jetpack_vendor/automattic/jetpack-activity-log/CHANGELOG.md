@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Fixed
+- Explain why search, filters and the date picker are locked on the free plan.
 - Fix a loop that could flood the database with writes when the standalone default switches the module on.
 
 ## [0.7.10] - 2026-12-07

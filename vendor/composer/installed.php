@@ -47,9 +47,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-activity-log' => array(
-            'pretty_version' => '0.7.11-alpha.1796759135',
-            'version' => '0.7.11.0-alpha1796759135',
-            'reference' => '97fe5abb4dc99582c3f4e0d21ab64431895b7878',
+            'pretty_version' => '0.7.11-alpha.1796775741',
+            'version' => '0.7.11.0-alpha1796775741',
+            'reference' => '3aae56446caaffee0257fb9e0f723f62ce5fa354',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-activity-log',
             'aliases' => array(),

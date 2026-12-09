@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 - AI Assistant: Add Greek (`el`) to supported translate languages.
 
 ### Bug fixes
+- Activity Log: On the free plan, explain why search, filters and the date picker are locked.
 - Blog Stats block: Stop showing a post's views to users who cannot open that post.
 - Donations Form: Fix the layout of the border and color settings in the block sidebar.
 - Jetpack AI Assistant: Hide title optimization and featured image options when the current post type does not support those features.
