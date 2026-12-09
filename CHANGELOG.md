@@ -21,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 - Open Graph: Avoid leaving a partial HTML entity at the end of a shortened og:description in languages such as Japanese.
 - Open Graph: Avoid leaving a partial HTML entity at the end of a truncated og:description, which showed up as "&amp;#8217" in share previews.
 - Premium Analytics: Fix refund statuses in the WooCommerce reports, and include changes other plugins make to order stats, on WooCommerce 11.5 and later.
+- Premium Analytics: Fix the custom date range calendar crashing the dashboard in older browsers on sites set to a UTC offset.
 - Premium Analytics: Fix WooCommerce order times that were an hour off for orders placed on the other side of a daylight saving change.
 - Premium Analytics: Keep the dashboard working when the custom range calendar fails to load, and show a message in its place.
 - SEO: Fix the default share image picker not opening when you reach SEO from another Jetpack page.

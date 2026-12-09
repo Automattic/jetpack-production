@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - AI tab: Fold the companies a short Top AI companies tile has no room for into Other companies.
+- Date picker: Fix the custom date range calendar crashing the dashboard in older browsers on sites set to a UTC offset.
 - Date picker: Keep the dashboard working when the custom range calendar fails to load, and show a message in its place.
 
 ## [0.21.0] - 2026-12-07
