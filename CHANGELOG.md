@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - Jetpack AI Assistant: Hide title optimization and featured image options when the current post type does not support those features.
 - My Jetpack: Leave the notices you dismissed out of the Jetpack menu badge, and load notices faster.
 - Newsletter: Show an error instead of a success message when a test email is requested for a post that can't be found.
+- Open Graph: Avoid leaving a partial HTML entity at the end of a shortened og:description in languages such as Japanese.
 - Open Graph: Avoid leaving a partial HTML entity at the end of a truncated og:description, which showed up as "&amp;#8217" in share previews.
 - Premium Analytics: Fix refund statuses in the WooCommerce reports, and include changes other plugins make to order stats, on WooCommerce 11.5 and later.
 - Premium Analytics: Fix WooCommerce order times that were an hour off for orders placed on the other side of a daylight saving change.
