@@ -35,6 +35,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
 - Dashboard: Require the matching permissions to read stats, backup state and plugin updates, and to dismiss notices.
+- Dashboard: Return only the settings that the block editor and Writing screen read to users who can't manage options.
 - Update package dependencies.
 
 ## 16.5-beta - 2026-12-07
