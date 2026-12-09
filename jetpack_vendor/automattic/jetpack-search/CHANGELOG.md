@@ -5,12 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [8.4.7-alpha] - unreleased
+## [8.4.8-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Customizer: Save the Excluded Post Types checkboxes when they change, and open the search overlay in the preview again.
+
+## [8.4.7] - 2026-12-09
+### Security
+- Classic and Inline Search: Only search post types that are searchable when a search is filtered by post type.
+
+### Fixed
+- Suggestions: Only show and follow search suggestions that link to an http(s) URL.
 
 ## [8.4.6] - 2026-12-07
 ### Changed
@@ -2027,7 +2034,8 @@ This is an alpha version! The changes listed here are not final.
 - Updated package dependencies.
 - Update PHPUnit configs to include just what needs coverage rather than include everything then try to exclude stuff that doesn't.
 
-[8.4.7-alpha]: https://github.com/Automattic/jetpack-search/compare/v8.4.6...v8.4.7-alpha
+[8.4.8-alpha]: https://github.com/Automattic/jetpack-search/compare/v8.4.7...v8.4.8-alpha
+[8.4.7]: https://github.com/Automattic/jetpack-search/compare/v8.4.6...v8.4.7
 [8.4.6]: https://github.com/Automattic/jetpack-search/compare/v8.4.5...v8.4.6
 [8.4.5]: https://github.com/Automattic/jetpack-search/compare/v8.4.4...v8.4.5
 [8.4.4]: https://github.com/Automattic/jetpack-search/compare/v8.4.3...v8.4.4

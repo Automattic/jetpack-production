@@ -29,5 +29,5 @@
 		'wp-theme',
 		'wp-url'
 	),
-	'version' => '400489ecbc47fcb2e426'
+	'version' => 'd72c01cf42c1ab0ed687'
 );

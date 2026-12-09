@@ -452,6 +452,7 @@ __( "Example: %s", "jetpack" );
 __( "Save block list", "jetpack" );
 __( "Firewall settings have been moved to the Jetpack Protect plugin.", "jetpack" );
 __( "View Firewall Settings", "jetpack" );
+__( "These settings couldn’t be loaded. On multisite, only a network administrator can see them. They can change them on the main network’s main site.", "jetpack" );
 __( "Security settings", "jetpack" );
 __( "Deactivating legacy Like buttons…", "jetpack" );
 __( "Like buttons have been deactivated.", "jetpack" );

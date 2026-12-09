@@ -13,6 +13,13 @@ This is an alpha version! The changes listed here are not final.
 - WooCommerce Analytics: Sync order dates with the site's UTC offset on that date, not today's, so dates across a daylight saving change keep their local time.
 - WooCommerce Analytics: Sync order stats as WooCommerce stores them, including refund statuses and changes made through the order stats filter.
 
+## [5.7.4] - 2026-12-09
+### Changed
+- Stop syncing VideoPress caption track posts.
+
+### Fixed
+- Flag immediate full sync sends and single object requests as Sync reads.
+
 ## [5.7.3] - 2026-12-04
 ### Changed
 - Sync the VideoPress download setting to WordPress.com. [#55716]
@@ -1932,7 +1939,8 @@ This is an alpha version! The changes listed here are not final.
 
 - Packages: Move sync to a classmapped package
 
-[5.8.0-alpha]: https://github.com/Automattic/jetpack-sync/compare/v5.7.3...v5.8.0-alpha
+[5.8.0-alpha]: https://github.com/Automattic/jetpack-sync/compare/v5.7.4...v5.8.0-alpha
+[5.7.4]: https://github.com/Automattic/jetpack-sync/compare/v5.7.3...v5.7.4
 [5.7.3]: https://github.com/Automattic/jetpack-sync/compare/v5.7.2...v5.7.3
 [5.7.2]: https://github.com/Automattic/jetpack-sync/compare/v5.7.1...v5.7.2
 [5.7.1]: https://github.com/Automattic/jetpack-sync/compare/v5.7.0...v5.7.1
