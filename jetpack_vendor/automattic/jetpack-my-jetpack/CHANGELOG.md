@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Abilities: Add a read-only ability, for host plugins to register, that lists the site's Jetpack products and their status.
+- Analytics: Flag Tracks events from Automatticians and test sites.
 
 ### Changed
 - Features: Take WordPress.com's feature copy from the host instead of building it in.
