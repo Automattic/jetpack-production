@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 - Notifications: Deprecate the bypass_cache argument of Red_Bubble_Notifications::get_red_bubble_alerts().
 
 ### Fixed
+- Analytics: Report connected plugins by slug in Tracks events.
 - Product cards: Show Search and VideoPress as not included in the plan, rather than asking to connect, when a host's plan can't run them on a site with no connected account.
 
 ## [6.22.0] - 2026-12-07
