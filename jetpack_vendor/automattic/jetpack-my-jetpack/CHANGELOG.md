@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Abilities: Add a read-only ability, for host plugins to register, that lists the site's Jetpack products and their status.
 
 ### Changed
+- Features: Take WordPress.com's feature copy from the host instead of building it in.
 - Notifications: Reuse each user's cached alerts when My Jetpack loads instead of recomputing them on every visit, and leave dismissed notices out of the menu badge.
 - Overview: Show Search and VideoPress as on or off, not Connect, on a site with no connected account.
 
