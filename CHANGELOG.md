@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Post by Email: Add abilities that let AI agents check whether a user has a Post by Email address, and create, replace or delete it.
 - SEO: Add a Person image setting to Schema, used in place of the Site Logo or Site Icon.
 
+### Improved compatibility
+- General: Update minimum WordPress version to 7.1, tested up to 7.2.
+
 ### Bug fixes
 - Activity Log: On the free plan, explain why search, filters and the date picker are locked.
 - Blog Stats block: Stop showing a post's views to users who cannot open that post.
