@@ -20,6 +20,7 @@ This is an alpha version! The changes listed here are not final.
 - AI tab: Show hourly requests at the right hours for sites outside UTC, and keep today's requests on sites ahead of UTC.
 - Date picker: Fix the custom date range calendar crashing the dashboard in older browsers on sites set to a UTC offset.
 - Date picker: Keep the dashboard working when the custom range calendar fails to load, and show a message in its place.
+- Error reporting: Stop logging failed requests that a browser extension reports a second time, and tag reports that have a browser extension in the stack.
 
 ## [0.21.0] - 2026-12-07
 ### Security
