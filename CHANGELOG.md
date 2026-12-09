@@ -9,6 +9,7 @@ This is an alpha version! The changes listed here are not final.
 ### Enhancements
 - Abilities: Let AI agents list the site's Jetpack products and their status.
 - AI Assistant: Add Greek (`el`) to supported translate languages.
+- SEO: Add a Person image setting to Schema, used in place of the Site Logo or Site Icon.
 
 ### Bug fixes
 - Activity Log: On the free plan, explain why search, filters and the date picker are locked.
@@ -22,6 +23,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Fix refund statuses in the WooCommerce reports, and include changes other plugins make to order stats, on WooCommerce 11.5 and later.
 - Premium Analytics: Fix WooCommerce order times that were an hour off for orders placed on the other side of a daylight saving change.
 - Premium Analytics: Keep the dashboard working when the custom range calendar fails to load, and show a message in its place.
+- SEO: Fix the default share image picker not opening when you reach SEO from another Jetpack page.
 - Simple Payments: Apply standard per-post edit permissions to payment buttons and orders, so authors and contributors can only edit their own.
 - Subscriptions: Show a text cursor on the Subscribe block's email field instead of a pointing hand.
 - WordPress.com Reader: Turn on the Reader link for new sites that another plugin, such as WooCommerce, connected to WordPress.com before Jetpack was installed.
