@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - AI tab: Fold the companies a short Top AI companies tile has no room for into Other companies.
+- AI tab: Show hourly requests at the right hours for sites outside UTC, and keep today's requests on sites ahead of UTC.
 - Date picker: Fix the custom date range calendar crashing the dashboard in older browsers on sites set to a UTC offset.
 - Date picker: Keep the dashboard working when the custom range calendar fails to load, and show a message in its place.
 
