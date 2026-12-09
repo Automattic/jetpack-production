@@ -9,6 +9,7 @@ This is an alpha version! The changes listed here are not final.
 ### Enhancements
 - Abilities: Let AI agents list the site's Jetpack products and their status.
 - AI Assistant: Add Greek (`el`) to supported translate languages.
+- Newsletter: Add an Imported filter to the Subscribers screen, so you can find and remove only imported subscribers.
 - SEO: Add a Person image setting to Schema, used in place of the Site Logo or Site Icon.
 
 ### Bug fixes

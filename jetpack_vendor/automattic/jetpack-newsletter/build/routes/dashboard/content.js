@@ -65,6 +65,8 @@ __( "Subscribed", "jetpack-newsletter" );
 __( "Not subscribed", "jetpack-newsletter" );
 __( "Not confirmed", "jetpack-newsletter" );
 __( "Not sending (any reason)", "jetpack-newsletter" );
+__( "Source", "jetpack-newsletter" );
+__( "Imported", "jetpack-newsletter" );
 __( "%1$s is %2$s", "jetpack-newsletter" );
 __( "Name or email contains “%s”", "jetpack-newsletter" );
 _n( "This removes everyone on your list, not only the %s that matches your search and filter.", "This removes everyone on your list, not only the %s that match your search and filter.", 1, "jetpack-newsletter" );
