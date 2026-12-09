@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Fixed
+- Customizer: Save the Excluded Post Types checkboxes when they change, and open the search overlay in the preview again.
+
 ## [8.4.6] - 2026-12-07
 ### Changed
 - Update package dependencies. [#55595] [#55619] [#55621]

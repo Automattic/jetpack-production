@@ -30,6 +30,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Fix the custom date range calendar crashing the dashboard in older browsers on sites set to a UTC offset.
 - Premium Analytics: Fix WooCommerce order times that were an hour off for orders placed on the other side of a daylight saving change.
 - Premium Analytics: Keep the dashboard working when the custom range calendar fails to load, and show a message in its place.
+- Search: Save the Excluded Post Types checkboxes in the Customizer when they change, and open the search overlay in the preview again.
 - SEO: Fix the default share image picker not opening when you reach SEO from another Jetpack page.
 - SEO: Include the Organization schema on posts and author archives that reference it, so they pass the Schema.org validator.
 - Simple Payments: Apply standard per-post edit permissions to payment buttons and orders, so authors and contributors can only edit their own.

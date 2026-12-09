@@ -542,9 +542,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-search' => array(
-            'pretty_version' => '8.4.7-alpha.1796838597',
-            'version' => '8.4.7.0-alpha1796838597',
-            'reference' => '8edb6843e7b9c89ce8c895c1742ed9c2133bcad2',
+            'pretty_version' => '8.4.7-alpha.1796841813',
+            'version' => '8.4.7.0-alpha1796841813',
+            'reference' => '2b06985478f23d7f99aeb40b6b1ee87b35c40380',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-search',
             'aliases' => array(),
