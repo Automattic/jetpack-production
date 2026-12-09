@@ -128,9 +128,6 @@ _n( "Remove all %s subscriber?", "Remove all %s subscribers?", 1, "jetpack-newsl
 _n( "Remove %s matching subscriber?", "Remove %s matching subscribers?", 1, "jetpack-newsletter" );
 _n( "They’ll be unsubscribed from your site, and %s paid subscriber will have their subscription cancelled.", "They’ll be unsubscribed from your site, and %s paid subscribers will have their subscriptions cancelled.", 1, "jetpack-newsletter" );
 __( "They’ll be unsubscribed from your site.", "jetpack-newsletter" );
-__( "Before you continue, <button>download all your subscribers as a CSV</button> so you have a copy.", "jetpack-newsletter" );
-__( "CSV downloaded. Keep it if you might want this list later. <button>Download it again</button>", "jetpack-newsletter" );
-_n( "Before you continue, <button>download this %s subscriber as a CSV</button> so you have a copy.", "Before you continue, <button>download these %s subscribers as a CSV</button> so you have a copy.", 1, "jetpack-newsletter" );
 _n( "Remove %s subscriber", "Remove %s subscribers", 1, "jetpack-newsletter" );
 __( "Remove subscribers", "jetpack-newsletter" );
 __( "Remove subscribers?", "jetpack-newsletter" );
@@ -143,6 +140,7 @@ __( "For example %s.", "jetpack-newsletter" );
 __( "Paid subscribers lose access and are not refunded.", "jetpack-newsletter" );
 _n( "The other %s stays on your list.", "The other %s stay on your list.", 1, "jetpack-newsletter" );
 __( "This can’t be undone, and we can’t bring them back for you.", "jetpack-newsletter" );
+__( "Before you continue, consider <link>downloading these subscribers as a CSV</link>.", "jetpack-newsletter" );
 __( "Type %s to confirm", "jetpack-newsletter" );
 __( "Sort ascending", "jetpack-newsletter" );
 __( "Sort descending", "jetpack-newsletter" );
