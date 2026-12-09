@@ -14,9 +14,13 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Notifications: Reuse each user's cached alerts when My Jetpack loads instead of recomputing them on every visit, and leave dismissed notices out of the menu badge.
+- Overview: Show Search and VideoPress as on or off, not Connect, on a site with no connected account.
 
 ### Deprecated
 - Notifications: Deprecate the bypass_cache argument of Red_Bubble_Notifications::get_red_bubble_alerts().
+
+### Fixed
+- Product cards: Show Search and VideoPress as not included in the plan, rather than asking to connect, when a host's plan can't run them on a site with no connected account.
 
 ## [6.22.0] - 2026-12-07
 ### Added
