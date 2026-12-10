@@ -50,7 +50,7 @@ class Initializer {
 	 *
 	 * @var string
 	 */
-	const PACKAGE_VERSION = '6.23.0-alpha';
+	const PACKAGE_VERSION = '6.23.1-alpha';
 
 	/**
 	 * Feature flag that swaps the single-screen onboarding takeover for the setup wizard.
@@ -1472,7 +1472,7 @@ class Initializer {
 	 *
 	 * Nested so `wp_localize_script()` keeps them booleans: it casts top-level scalars to strings.
 	 *
-	 * @since 6.23.0-alpha
+	 * @since 6.23.0
 	 *
 	 * @return array{isA11n: bool, isTest: bool}
 	 */

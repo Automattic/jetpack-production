@@ -5,22 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.21.1-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.21.1] - 2026-12-10
 ### Added
-- Post page: Add the Requests by source widget for the post, behind the AI tab feature flag.
+- Post page: Add the Requests by source widget for the post, behind the AI tab feature flag. [#55937]
 
 ### Changed
-- AI tab: Explain in the Top AI companies, Requests by source and company Summary help that company totals include search crawlers such as Googlebot.
+- AI tab: Explain in the Top AI companies, Requests by source and company Summary help that company totals include search crawlers such as Googlebot. [#55944]
 
 ### Fixed
-- AI tab: Fold the companies a short Top AI companies tile has no room for into Other companies.
-- AI tab: Show hourly requests at the right hours for sites outside UTC, and keep today's requests on sites ahead of UTC.
-- Date picker: Fix the custom date range calendar crashing the dashboard in older browsers on sites set to a UTC offset.
-- Date picker: Keep the dashboard working when the custom range calendar fails to load, and show a message in its place.
-- Error reporting: Stop logging failed requests that a browser extension reports a second time, and tag reports that have a browser extension in the stack.
+- AI tab: Fold the companies a short Top AI companies tile has no room for into Other companies. [#55828]
+- AI tab: Show hourly requests at the right hours for sites outside UTC, and keep today's requests on sites ahead of UTC. [#55936]
+- Date picker: Fix the custom date range calendar crashing the dashboard in older browsers on sites set to a UTC offset. [#55894]
+- Date picker: Keep the dashboard working when the custom range calendar fails to load, and show a message in its place. [#55895]
+- Error reporting: Stop logging failed requests that a browser extension reports a second time, and tag reports that have a browser extension in the stack. [#55970]
 
 ## [0.21.0] - 2026-12-07
 ### Security
@@ -943,7 +940,7 @@ This is an alpha version! The changes listed here are not final.
 - VideoPress: Add a video detail page with plays leaderboard, video highlights, and embed locations. [#50311] [#50536]
 - WordAds: Add widgets for ads served, average CPM and revenue over time, all-time earnings highlights, and earnings, sponsored content and adjustments history. [#50314] [#50490]
 
-[0.21.1-alpha]: https://github.com/Automattic/jetpack-premium-analytics/compare/0.21.0...0.21.1-alpha
+[0.21.1]: https://github.com/Automattic/jetpack-premium-analytics/compare/0.21.0...0.21.1
 [0.21.0]: https://github.com/Automattic/jetpack-premium-analytics/compare/0.20.0...0.21.0
 [0.20.0]: https://github.com/Automattic/jetpack-premium-analytics/compare/0.19.0...0.20.0
 [0.19.0]: https://github.com/Automattic/jetpack-premium-analytics/compare/0.18.0...0.19.0

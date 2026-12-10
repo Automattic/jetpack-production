@@ -5,13 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [5.8.0-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [5.8.0] - 2026-12-10
 ### Fixed
-- WooCommerce Analytics: Sync order dates with the site's UTC offset on that date, not today's, so dates across a daylight saving change keep their local time.
-- WooCommerce Analytics: Sync order stats as WooCommerce stores them, including refund statuses and changes made through the order stats filter.
+- WooCommerce Analytics: Sync order dates with the site's UTC offset on that date, not today's, so dates across a daylight saving change keep their local time. [#55902]
+- WooCommerce Analytics: Sync order stats as WooCommerce stores them, including refund statuses and changes made through the order stats filter. [#55530]
 
 ## [5.7.4] - 2026-12-09
 ### Changed
@@ -1939,7 +1936,7 @@ This is an alpha version! The changes listed here are not final.
 
 - Packages: Move sync to a classmapped package
 
-[5.8.0-alpha]: https://github.com/Automattic/jetpack-sync/compare/v5.7.4...v5.8.0-alpha
+[5.8.0]: https://github.com/Automattic/jetpack-sync/compare/v5.7.4...v5.8.0
 [5.7.4]: https://github.com/Automattic/jetpack-sync/compare/v5.7.3...v5.7.4
 [5.7.3]: https://github.com/Automattic/jetpack-sync/compare/v5.7.2...v5.7.3
 [5.7.2]: https://github.com/Automattic/jetpack-sync/compare/v5.7.1...v5.7.2
