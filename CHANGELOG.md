@@ -20,6 +20,7 @@ This is an alpha version! The changes listed here are not final.
 - Protect: Return to the Protect dashboard after connecting a WordPress.com account from its Downtime monitoring card.
 - Search: Add abilities that let AI agents read and change the Search settings.
 - SEO: Add a Person image setting to Schema, used in place of the Site Logo or Site Icon.
+- Top Posts block: Add filters to exclude posts by category or tag, filter the list of posts, and hook into each item's output.
 
 ### Improved compatibility
 - General: Update minimum WordPress version to 7.1, tested up to 7.2.
