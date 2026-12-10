@@ -1471,23 +1471,23 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-podcast/src/class-tracks.php'
 	),
 	'Automattic\\Jetpack\\Post_List\\Post_List' => array(
-		'version' => '0.10.15.0-alpha1796915388',
+		'version' => '0.10.15.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-post-list/src/class-post-list.php'
 	),
 	'Automattic\\Jetpack\\Post_List\\Post_Thumbnail' => array(
-		'version' => '0.10.15.0-alpha1796915388',
+		'version' => '0.10.15.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-post-list/src/class-post-thumbnail.php'
 	),
 	'Automattic\\Jetpack\\Post_Media' => array(
-		'version' => '0.3.7.0-alpha1796918272',
+		'version' => '0.3.7.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-post-media/src/class-post-media.php'
 	),
 	'Automattic\\Jetpack\\Post_Media\\Images' => array(
-		'version' => '0.3.7.0-alpha1796918272',
+		'version' => '0.3.7.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-post-media/src/class-images.php'
 	),
 	'Automattic\\Jetpack\\Post_Media\\Twitter_Cards' => array(
-		'version' => '0.3.7.0-alpha1796918272',
+		'version' => '0.3.7.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-post-media/src/class-twitter-cards.php'
 	),
 	'Automattic\\Jetpack\\PremiumAnalytics\\AI_Traffic' => array(
@@ -1863,147 +1863,147 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-protect-status/src/class-status.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Abilities\\Social_Abilities' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/abilities/class-social-abilities.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Connections' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/class-connections.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Focal_Point' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/class-focal-point.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Jetpack_Social_Settings\\Settings' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/jetpack-social-settings/class-settings.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Keyring_Helper' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/class-keyring-helper.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Keyring_Result_Handler' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/class-keyring-result-handler.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Message_Templates_Placeholders' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/class-message-templates-placeholders.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Publicize' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/class-publicize.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Publicize_Assets' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/class-publicize-assets.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Publicize_Base' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/class-publicize-base.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Publicize_Script_Data' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/class-publicize-script-data.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Publicize_Setup' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/class-publicize-setup.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Publicize_UI' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/class-publicize-ui.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Publicize_Utils' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/class-publicize-utils.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\REST_API\\Base_Controller' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/rest-api/class-base-controller.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\REST_API\\Connections_Controller' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/rest-api/class-connections-controller.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\REST_API\\Connections_Post_Field' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/rest-api/class-connections-post-field.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\REST_API\\Keyring_Result_Controller' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/rest-api/class-keyring-result-controller.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\REST_API\\Message_Templates_Placeholders_Controller' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/rest-api/class-message-templates-placeholders-controller.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\REST_API\\Proxy_Requests' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/rest-api/class-proxy-requests.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\REST_API\\Render_Messages_Controller' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/rest-api/class-render-messages-controller.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\REST_API\\Scheduled_Actions_Controller' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/rest-api/class-scheduled-actions-controller.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\REST_API\\Script_Data_Controller' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/rest-api/class-script-data-controller.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\REST_API\\Services_Controller' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/rest-api/class-services-controller.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\REST_API\\Share_Post_Controller' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/rest-api/class-share-post-controller.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\REST_API\\Share_Status_Controller' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/rest-api/class-share-status-controller.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\REST_API\\Social_Image_Generator_Controller' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/rest-api/class-social-image-generator-controller.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Services' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/class-services.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Share_Status' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/class-share-status.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Social_Admin_Page' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/class-social-admin-page.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Social_Image_Generator\\Post_Settings' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/social-image-generator/class-post-settings.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Social_Image_Generator\\REST_Settings_Controller' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/social-image-generator/class-rest-settings-controller.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Social_Image_Generator\\REST_Token_Controller' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/social-image-generator/class-rest-token-controller.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Social_Image_Generator\\Settings' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/social-image-generator/class-settings.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Social_Image_Generator\\Setup' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/social-image-generator/class-setup.php'
 	),
 	'Automattic\\Jetpack\\Publicize\\Social_Image_Generator\\Templates' => array(
-		'version' => '0.91.3.0-alpha1796915388',
+		'version' => '0.91.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/social-image-generator/class-templates.php'
 	),
 	'Automattic\\Jetpack\\Redirect' => array(
@@ -2023,135 +2023,135 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-roles/src/class-roles.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Admin_Page' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-admin-page.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Ai_Crawlers' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-ai-crawlers.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Ai_Seo' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-ai-seo.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Author_Schema_Node' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-author-schema-node.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Breadcrumb_Schema_Node' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-breadcrumb-schema-node.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Canonical_Urls' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-canonical-urls.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Content_Coverage' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-content-coverage.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Content_Gate' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-content-gate.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Dashboard_Data' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-dashboard-data.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Data_Sharing' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-data-sharing.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Indexnow' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-indexnow.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Indexnow_Client' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-indexnow-client.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Indexnow_Events' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-indexnow-events.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Indexnow_Queue' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-indexnow-queue.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Initializer' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-initializer.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Llms_Txt' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-llms-txt.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Local_Business_Schema_Node' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-local-business-schema-node.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Nav_Menu_Pages' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-nav-menu-pages.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Organization_Schema_Node' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-organization-schema-node.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Person_Schema_Node' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-person-schema-node.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Post_Schema_Node' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-post-schema-node.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Post_Seo' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-post-seo.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Post_Types' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-post-types.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Schema_Builder' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-schema-builder.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Schema_Graph' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-schema-graph.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Schema_Node_Ids' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-schema-node-ids.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Schema_Settings' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-schema-settings.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Schema_Settings_Controller' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-schema-settings-controller.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Seo_Tools' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-seo-tools.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Share_Image' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-share-image.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Static_Files' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-static-files.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Surface_Visibility' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-surface-visibility.php'
 	),
 	'Automattic\\Jetpack\\SEO\\Website_Schema_Node' => array(
-		'version' => '0.16.1.0-alpha1796933918',
+		'version' => '0.16.1.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-website-schema-node.php'
 	),
 	'Automattic\\Jetpack\\Search\\AI_Answers' => array(
@@ -2455,7 +2455,7 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-sharing-likes/src/class-share-destination.php'
 	),
 	'Automattic\\Jetpack\\Shortcodes' => array(
-		'version' => '0.3.7.0-alpha1796918272',
+		'version' => '0.3.7.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-post-media/src/class-shortcodes.php'
 	),
 	'Automattic\\Jetpack\\SignatureInvalidException' => array(
