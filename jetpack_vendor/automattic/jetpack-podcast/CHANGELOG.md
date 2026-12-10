@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update dependencies.
 
+### Fixed
+- Podcast Episode block: Keep episode text and links readable on dark themes.
+
 ## [2.3.1] - 2026-12-09
 ### Fixed
 - Feed: Leave episodes restricted to subscribers or paywalled out of the podcast feed.
