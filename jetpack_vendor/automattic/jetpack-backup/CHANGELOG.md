@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [5.3.4-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Fixed
+- Dashboard: When backups have stopped for lack of storage, show the storage-full notice and the backup list instead of the whole-page backup error or first-backup progress.
+
 ## [5.3.3] - 2026-12-09
 ### Fixed
 - Flag comment backup reads as Sync reads.
@@ -1348,6 +1355,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Add API endpoints and Jetpack Backup package for managing Help…
 
+[5.3.4-alpha]: https://github.com/Automattic/jetpack-backup/compare/v5.3.3...v5.3.4-alpha
 [5.3.3]: https://github.com/Automattic/jetpack-backup/compare/v5.3.2...v5.3.3
 [5.3.2]: https://github.com/Automattic/jetpack-backup/compare/v5.3.1...v5.3.2
 [5.3.1]: https://github.com/Automattic/jetpack-backup/compare/v5.3.0...v5.3.1

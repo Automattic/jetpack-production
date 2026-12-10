@@ -19,7 +19,7 @@
 		"automattic/jetpack-agents-manager": "^0.12.14",
 		"automattic/jetpack-assets": "^5.0.24",
 		"automattic/jetpack-autoloader": "^6.0.4",
-		"automattic/jetpack-backup": "^5.3.3",
+		"automattic/jetpack-backup": "^5.3.4-alpha",
 		"automattic/jetpack-blaze": "^0.30.2",
 		"automattic/jetpack-blocks": "^4.0.2",
 		"automattic/jetpack-boost-speed-score": "^0.7.0",

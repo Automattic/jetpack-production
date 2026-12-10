@@ -23,6 +23,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Bug fixes
 - Activity Log: On the free plan, explain why search, filters and the date picker are locked.
+- Backup: When backups have stopped for lack of storage, show the storage-full notice and the backup list instead of the whole-page backup error or first-backup progress.
 - Blog Stats block: Stop showing a post's views to users who cannot open that post.
 - Carousel: Fix the photo metadata setting showing as off in Jetpack settings when it was never saved.
 - Charts: Fix a line chart crash in Premium Analytics, VideoPress and My Jetpack when the chart data changes while a tooltip is open.

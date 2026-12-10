@@ -110,9 +110,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-backup' => array(
-            'pretty_version' => '5.3.3',
-            'version' => '5.3.3.0',
-            'reference' => '47cdb9d28f555dd2b4ba899b5f340f219109c6ad',
+            'pretty_version' => '5.3.4-alpha.1796898473',
+            'version' => '5.3.4.0-alpha1796898473',
+            'reference' => '10067e2b586d9dba53cf4ae8d54c9945403d0107',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-backup',
             'aliases' => array(),
