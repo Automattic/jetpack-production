@@ -5,12 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [6.23.1-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [6.23.1] - 2026-12-10
 ### Changed
-- Jetpack AI: Call the product Jetpack AI rather than Jetpack AI Assistant.
+- Jetpack AI: Call the product Jetpack AI rather than Jetpack AI Assistant. [#53942]
 
 ## [6.23.0] - 2026-12-10
 ### Added
@@ -3436,7 +3433,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Created package
 
-[6.23.1-alpha]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.0...6.23.1-alpha
+[6.23.1]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.0...6.23.1
 [6.23.0]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.22.1...6.23.0
 [6.22.1]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.22.0...6.22.1
 [6.22.0]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.21.0...6.22.0
