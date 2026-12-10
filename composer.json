@@ -35,7 +35,7 @@
 		"automattic/jetpack-external-connections": "^0.2.13",
 		"automattic/jetpack-external-media": "^0.9.17",
 		"automattic/jetpack-feature-flags": "^0.2.1",
-		"automattic/jetpack-forms": "^8.5.1",
+		"automattic/jetpack-forms": "^8.6.0-alpha",
 		"automattic/jetpack-image-cdn": "^0.8.7",
 		"automattic/jetpack-import": "^0.10.3",
 		"automattic/jetpack-ip": "^0.8.1",
