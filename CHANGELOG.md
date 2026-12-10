@@ -50,6 +50,7 @@ This is an alpha version! The changes listed here are not final.
 - SSO: Fix the hidden code field on the Two-Factor plugin's login step.
 - Subscriptions: Show a text cursor on the Subscribe block's email field instead of a pointing hand.
 - WordPress.com Reader: Turn on the Reader link for new sites that another plugin, such as WooCommerce, connected to WordPress.com before Jetpack was installed.
+- WordPress.com REST API: Load posts faster when the author belongs to many sites.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
 - AI image editor: Remove the video clip setting, post meta and flag, and deprecate the video clip capability check and its filter.
