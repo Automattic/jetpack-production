@@ -33,6 +33,7 @@ This is an alpha version! The changes listed here are not final.
 - Donations Form: Fix the layout of the border and color settings in the block sidebar.
 - Editor: Prevent duplicate revisions when saving an unchanged post or page.
 - Jetpack AI Assistant: Hide title optimization and featured image options when the current post type does not support those features.
+- JSON API: Fix a PHP warning when listing posts on sites with certain custom post types.
 - My Jetpack: Leave the notices you dismissed out of the Jetpack menu badge, and load notices faster.
 - My Jetpack: Show the Search and VideoPress cards as not included in your plan, rather than asking to connect, on WordPress.com plans that can't run them without a connected account.
 - Newsletter: Explain that the subscription forms under "Homepage and posts" can only be edited with a block theme.
