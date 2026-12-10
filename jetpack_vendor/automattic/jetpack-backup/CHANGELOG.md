@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Removed
 - Remove the legacy dashboard, the `rsm_jetpack_ui_modernization_backup` filter and the `use-backup-legacy-dashboard` sticker. The redesigned dashboard is the only one.
+- Remove the `backup-capabilities`, `has-backup-plan`, `site/current-purchases` and `site/dismissed-review-request` REST routes. Only the legacy dashboard called them.
 
 ### Fixed
 - Dashboard: When backups have stopped for lack of storage, show the storage-full notice and the backup list instead of the whole-page backup error or first-backup progress.
