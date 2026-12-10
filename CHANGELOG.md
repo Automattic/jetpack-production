@@ -45,6 +45,7 @@ This is an alpha version! The changes listed here are not final.
 - WordPress.com Reader: Turn on the Reader link for new sites that another plugin, such as WooCommerce, connected to WordPress.com before Jetpack was installed.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
+- AI image editor: Remove the video clip setting, post meta and flag, and deprecate the video clip capability check and its filter.
 - Dashboard: Require the matching permissions to read stats, backup state and plugin updates, and to dismiss notices.
 - Dashboard: Return only the settings that the block editor and Writing screen read to users who can't manage options.
 - Update package dependencies.
