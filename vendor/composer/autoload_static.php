@@ -574,6 +574,7 @@ class ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_6_a_0
         'Automattic\\Jetpack\\SEO\\Surface_Visibility' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-seo/src/class-surface-visibility.php',
         'Automattic\\Jetpack\\SEO\\Website_Schema_Node' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-seo/src/class-website-schema-node.php',
         'Automattic\\Jetpack\\Search\\AI_Answers' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-search/src/class-ai-answers.php',
+        'Automattic\\Jetpack\\Search\\Abilities\\Search_Abilities' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-search/src/abilities/class-search-abilities.php',
         'Automattic\\Jetpack\\Search\\CLI' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-search/src/class-cli.php',
         'Automattic\\Jetpack\\Search\\Classic_Search' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-search/src/classic-search/class-classic-search.php',
         'Automattic\\Jetpack\\Search\\Custom_Taxonomy_Slot_Mapping' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/class-custom-taxonomy-slot-mapping.php',

@@ -542,6 +542,7 @@ return array(
     'Automattic\\Jetpack\\SEO\\Surface_Visibility' => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-surface-visibility.php',
     'Automattic\\Jetpack\\SEO\\Website_Schema_Node' => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-website-schema-node.php',
     'Automattic\\Jetpack\\Search\\AI_Answers' => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/class-ai-answers.php',
+    'Automattic\\Jetpack\\Search\\Abilities\\Search_Abilities' => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/abilities/class-search-abilities.php',
     'Automattic\\Jetpack\\Search\\CLI' => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/class-cli.php',
     'Automattic\\Jetpack\\Search\\Classic_Search' => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/classic-search/class-classic-search.php',
     'Automattic\\Jetpack\\Search\\Custom_Taxonomy_Slot_Mapping' => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/class-custom-taxonomy-slot-mapping.php',
