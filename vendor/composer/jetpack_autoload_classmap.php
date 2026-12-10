@@ -179,75 +179,75 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-plugins-installer/src/class-automatic-install-skin.php'
 	),
 	'Automattic\\Jetpack\\Backup\\Package_Version' => array(
-		'version' => '5.4.0.0-alpha1796919250',
+		'version' => '5.4.0.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/src/class-package-version.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0001\\Package_Version' => array(
-		'version' => '5.4.0.0-alpha1796919250',
+		'version' => '5.4.0.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/src/class-package-version-compat.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\Abilities\\Backup_Abilities' => array(
-		'version' => '5.4.0.0-alpha1796919250',
+		'version' => '5.4.0.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/src/abilities/class-backup-abilities.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\Helper_Script_Manager' => array(
-		'version' => '0.4.3.0-alpha1796919250',
+		'version' => '0.4.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup-helper-script-manager/src/class-helper-script-manager.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\Helper_Script_Manager_Impl' => array(
-		'version' => '0.4.3.0-alpha1796919250',
+		'version' => '0.4.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup-helper-script-manager/src/class-helper-script-manager-impl.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\Jetpack_Backup' => array(
-		'version' => '5.4.0.0-alpha1796919250',
+		'version' => '5.4.0.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/src/class-jetpack-backup.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\Jetpack_Backup_Upgrades' => array(
-		'version' => '5.4.0.0-alpha1796919250',
+		'version' => '5.4.0.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/src/class-jetpack-backup-upgrades.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\REST\\Activity_Log_Bridge' => array(
-		'version' => '5.4.0.0-alpha1796919250',
+		'version' => '5.4.0.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-activity-log-bridge.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\REST\\Backup_Sizes_Bridge' => array(
-		'version' => '5.4.0.0-alpha1796919250',
+		'version' => '5.4.0.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-backup-sizes-bridge.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\REST\\Capabilities_Bridge' => array(
-		'version' => '5.4.0.0-alpha1796919250',
+		'version' => '5.4.0.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-capabilities-bridge.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\REST\\Download_Bridge' => array(
-		'version' => '5.4.0.0-alpha1796919250',
+		'version' => '5.4.0.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-download-bridge.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\REST\\File_Browser_Bridge' => array(
-		'version' => '5.4.0.0-alpha1796919250',
+		'version' => '5.4.0.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-file-browser-bridge.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\REST\\Rest_Controller' => array(
-		'version' => '5.4.0.0-alpha1796919250',
+		'version' => '5.4.0.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-rest-controller.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\REST\\Restore_Bridge' => array(
-		'version' => '5.4.0.0-alpha1796919250',
+		'version' => '5.4.0.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-restore-bridge.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\REST\\Retention_Bridge' => array(
-		'version' => '5.4.0.0-alpha1796919250',
+		'version' => '5.4.0.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-retention-bridge.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\REST\\Schedule_Bridge' => array(
-		'version' => '5.4.0.0-alpha1796919250',
+		'version' => '5.4.0.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/src/rest/class-schedule-bridge.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\REST_Controller' => array(
-		'version' => '5.4.0.0-alpha1796919250',
+		'version' => '5.4.0.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/src/class-rest-controller.php'
 	),
 	'Automattic\\Jetpack\\Backup\\V0006\\Throw_On_Errors' => array(
-		'version' => '0.4.3.0-alpha1796919250',
+		'version' => '0.4.3.0',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup-helper-script-manager/src/class-throw-on-errors.php'
 	),
 	'Automattic\\Jetpack\\BeforeValidException' => array(
