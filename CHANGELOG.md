@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 - Carousel: Let AI agents read and change the carousel background color, photo metadata and comments settings.
 - Embeds: Add Threads as an oEmbed provider so Threads post URLs render as embeds.
 - Forms: Let AI agents change a form's title, fields, messages and status, and, for administrators who confirm, its notification email.
+- Jetpack AI: Add a Skills tab to the AI Hub, where site owners browse agent skills by category and send one to their AI agent. The Overview opens with how to connect an agent, then two skills to start with.
+- Jetpack AI: Rename the AI Hub's MCP and Connectors tab to Settings and bring AI features into it. Replace the Overview's Quick start and walkthrough videos with connect buttons for ChatGPT and Claude.
+- My Jetpack: Call the product Jetpack AI rather than Jetpack AI Assistant.
 - Newsletter: Add an Imported filter to the Subscribers screen, so you can find and remove only imported subscribers.
 - Post by Email: Add abilities that let AI agents check whether a user has a Post by Email address, and create, replace or delete it.
 - Protect: Return to the Protect dashboard after connecting a WordPress.com account from its Downtime monitoring card.

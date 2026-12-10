@@ -11,7 +11,7 @@ return array(
 		'name'        => 'ai-hub',
 		'path'        => '/',
 		'page'        => 'jetpack-ai-hub',
-		'has_route'   => false,
+		'has_route'   => true,
 		'has_content' => true,
 	),
 	array(

@@ -1212,7 +1212,7 @@ __( "Get VideoPress", "jetpack-my-jetpack" );
 __( "Use license key", "jetpack-my-jetpack" );
 _x( "/month", "Price description representing \"per month\" price", "jetpack-my-jetpack" );
 __( "* Limits apply for high request capacity. <link>Learn more about it here</link>.", "jetpack-my-jetpack" );
-__( "Generate and edit content faster with Jetpack AI Assistant", "jetpack-my-jetpack" );
+__( "Generate and edit content faster with Jetpack AI", "jetpack-my-jetpack" );
 __( "Create featured images with one click", "jetpack-my-jetpack" );
 __( "Optimize your titles effortlessly", "jetpack-my-jetpack" );
 __( "Build forms using prompts", "jetpack-my-jetpack" );
