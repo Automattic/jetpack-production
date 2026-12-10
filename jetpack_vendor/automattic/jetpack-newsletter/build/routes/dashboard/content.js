@@ -452,6 +452,7 @@ __( "Shown at the top of the subscribe popup that appears when a visitor clicks 
 __( "Subscription pop-up in post", "jetpack-newsletter" );
 __( "Subscribe block at the end of each post", "jetpack-newsletter" );
 __( "Floating button on bottom corner", "jetpack-newsletter" );
+__( "These subscription forms use a default design. You can only edit their text and appearance with a block theme.", "jetpack-newsletter" );
 __( "Add the Subscribe block to the navigation", "jetpack-newsletter" );
 __( "Add the Subscriber Login block to the navigation", "jetpack-newsletter" );
 __( "Welcome message", "jetpack-newsletter" );

@@ -15,6 +15,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Subscribers: Simplify the CSV link in the bulk remove dialog, and give the notices above the subscriber list the page's side and top spacing.
 
+### Fixed
+- Settings: Explain that the subscription forms under "Homepage and posts" can only be edited with a block theme.
+
 ## [0.20.0] - 2026-12-07
 ### Added
 - Add a `jetpack_newsletter_payment_plans_url` filter for where the Paid newsletter card's plan buttons go, and open the new-tier form from "Add plans". [#55612]
