@@ -7,7 +7,6 @@
 // loaders are pinned to the .min.js sibling.
 
 __( "Jetpack Logo", "jetpack-activity-log" );
-__( "An Automattic Airline", "jetpack-activity-log" );
 __( "Loading", "jetpack-activity-log" );
 __( "Keyboard shortcut: %s", "jetpack-activity-log" );
 __( "(opens in a new tab)", "jetpack-activity-log" );
@@ -27,6 +26,7 @@ __( "Select", "jetpack-activity-log" );
 __( "Features", "jetpack-activity-log" );
 __( "Help", "jetpack-activity-log" );
 __( "Jetpack", "jetpack-activity-log" );
+__( "An Automattic Airline", "jetpack-activity-log" );
 __( "Sections", "jetpack-activity-log" );
 __( "There was an error testing Jetpack. Error: %s", "jetpack-activity-log" );
 __( "There was an error reconnecting Jetpack. Error: %s", "jetpack-activity-log" );

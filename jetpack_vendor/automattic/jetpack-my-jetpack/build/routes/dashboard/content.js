@@ -7,7 +7,6 @@
 // loaders are pinned to the .min.js sibling.
 
 __( "Jetpack Logo", "jetpack-my-jetpack" );
-__( "An Automattic Airline", "jetpack-my-jetpack" );
 __( "Loading", "jetpack-my-jetpack" );
 __( "Keyboard shortcut: %s", "jetpack-my-jetpack" );
 __( "(opens in a new tab)", "jetpack-my-jetpack" );
@@ -21,6 +20,7 @@ __( "Select", "jetpack-my-jetpack" );
 __( "Features", "jetpack-my-jetpack" );
 __( "Help", "jetpack-my-jetpack" );
 __( "Jetpack", "jetpack-my-jetpack" );
+__( "An Automattic Airline", "jetpack-my-jetpack" );
 __( "By clicking <strong>%1$s</strong> or <strong>%2$s</strong>, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-my-jetpack" );
 __( "By clicking the buttons above, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-my-jetpack" );
 __( "By clicking <strong>%s</strong>, you agree to our <tosLink>Terms of Service</tosLink> and to <shareDetailsLink>sync your site‘s data</shareDetailsLink> with us.", "jetpack-my-jetpack" );
