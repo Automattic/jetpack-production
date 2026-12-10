@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 - Forms: Let AI agents change a form's title, fields, messages and status, and, for administrators who confirm, its notification email.
 - Newsletter: Add an Imported filter to the Subscribers screen, so you can find and remove only imported subscribers.
 - Post by Email: Add abilities that let AI agents check whether a user has a Post by Email address, and create, replace or delete it.
+- Protect: Return to the Protect dashboard after connecting a WordPress.com account from its Downtime monitoring card.
 - Search: Add abilities that let AI agents read and change the Search settings.
 - SEO: Add a Person image setting to Schema, used in place of the Site Logo or Site Icon.
 
