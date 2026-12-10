@@ -9,6 +9,7 @@ This is an alpha version! The changes listed here are not final.
 ### Enhancements
 - Abilities: Let AI agents list the site's Jetpack products and their status.
 - AI Assistant: Add Greek (`el`) to supported translate languages.
+- Carousel: Let AI agents read and change the carousel background color, photo metadata and comments settings.
 - Embeds: Add Threads as an oEmbed provider so Threads post URLs render as embeds.
 - Newsletter: Add an Imported filter to the Subscribers screen, so you can find and remove only imported subscribers.
 - Post by Email: Add abilities that let AI agents check whether a user has a Post by Email address, and create, replace or delete it.
@@ -20,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 ### Bug fixes
 - Activity Log: On the free plan, explain why search, filters and the date picker are locked.
 - Blog Stats block: Stop showing a post's views to users who cannot open that post.
+- Carousel: Fix the photo metadata setting showing as off in Jetpack settings when it was never saved.
 - Charts: Fix a line chart crash in Premium Analytics, VideoPress and My Jetpack when the chart data changes while a tooltip is open.
 - Donations Form: Fix the layout of the border and color settings in the block sidebar.
 - Editor: Prevent duplicate revisions when saving an unchanged post or page.
