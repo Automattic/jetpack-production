@@ -53,6 +53,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
 - AI image editor: Remove the video clip setting, post meta and flag, and deprecate the video clip capability check and its filter.
+- Backup: Remove the legacy dashboard. The `rsm_jetpack_ui_modernization_backup` filter no longer restores it.
 - Dashboard: Require the matching permissions to read stats, backup state and plugin updates, and to dismiss notices.
 - Dashboard: Return only the settings that the block editor and Writing screen read to users who can't manage options.
 - Update package dependencies.
