@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Subscribers: Add an Imported filter, so you can find and remove only imported subscribers.
 
 ### Changed
+- Settings: Show "Preview and edit" for the homepage overlay, pop-up and floating button as soon as they are ticked, opening it in a new tab while there are unsaved changes.
 - Subscribers: Simplify the CSV link in the bulk remove dialog, and give the notices above the subscriber list the page's side and top spacing.
 
 ### Fixed
