@@ -10,6 +10,7 @@ This is an alpha version! The changes listed here are not final.
 - Abilities: Let AI agents list the site's Jetpack products and their status.
 - AI Assistant: Add Greek (`el`) to supported translate languages.
 - Carousel: Let AI agents read and change the carousel background color, photo metadata and comments settings.
+- Comments: Let AI agents read and change the comment form greeting and blocks setting.
 - Embeds: Add Threads as an oEmbed provider so Threads post URLs render as embeds.
 - Forms: Let AI agents change a form's title, fields, messages and status, and, for administrators who confirm, its notification email.
 - Jetpack AI: Add a Skills tab to the AI Hub, where site owners browse agent skills by category and send one to their AI agent. The Overview opens with how to connect an agent, then two skills to start with.
