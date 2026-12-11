@@ -27,5 +27,5 @@
 		'wp-theme',
 		'wp-url'
 	),
-	'version' => '787c3995cd573542751d'
+	'version' => 'dc914a05e559f0e276f6'
 );

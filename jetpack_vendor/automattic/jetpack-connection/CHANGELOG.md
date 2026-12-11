@@ -5,9 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [9.21.4-alpha] - unreleased
+## [9.22.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Let any connected administrator transfer connection ownership from the Connectors card and the manage connection dialog, where the site allows it.
 
 ### Fixed
 - Options: Stop deleting the WordPress core site logo when Jetpack options are removed.
@@ -2334,7 +2337,7 @@ This is an alpha version! The changes listed here are not final.
 
 - Separate the connection library into its own package.
 
-[9.21.4-alpha]: https://github.com/Automattic/jetpack-connection/compare/v9.21.3...v9.21.4-alpha
+[9.22.0-alpha]: https://github.com/Automattic/jetpack-connection/compare/v9.21.3...v9.22.0-alpha
 [9.21.3]: https://github.com/Automattic/jetpack-connection/compare/v9.21.2...v9.21.3
 [9.21.2]: https://github.com/Automattic/jetpack-connection/compare/v9.21.1...v9.21.2
 [9.21.1]: https://github.com/Automattic/jetpack-connection/compare/v9.21.0...v9.21.1
