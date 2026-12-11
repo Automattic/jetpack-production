@@ -362,9 +362,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-masterbar' => array(
-            'pretty_version' => '0.30.8',
-            'version' => '0.30.8.0',
-            'reference' => 'e3d062262197e51e6d839c757918e05b0960516f',
+            'pretty_version' => '0.30.9-alpha.1796960047',
+            'version' => '0.30.9.0-alpha1796960047',
+            'reference' => 'fad26efbef235a4ab8505301c1147239a6299420',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-masterbar',
             'aliases' => array(),
