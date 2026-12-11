@@ -34,6 +34,7 @@ This is an alpha version! The changes listed here are not final.
 - Charts: Fix a line chart crash in Premium Analytics, VideoPress and My Jetpack when the chart data changes while a tooltip is open.
 - Donations Form: Fix the layout of the border and color settings in the block sidebar.
 - Editor: Prevent duplicate revisions when saving an unchanged post or page.
+- Jetpack AI: Return a 403 instead of a 500 when the user has no WordPress.com connection.
 - Jetpack AI Assistant: Hide title optimization and featured image options when the current post type does not support those features.
 - JSON API: Fix a PHP warning when listing posts on sites with certain custom post types.
 - My Jetpack: Leave the notices you dismissed out of the Jetpack menu badge, and load notices faster.
