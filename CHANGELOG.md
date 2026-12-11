@@ -62,6 +62,7 @@ This is an alpha version! The changes listed here are not final.
 - Backup: Remove the legacy dashboard. The `rsm_jetpack_ui_modernization_backup` filter no longer restores it.
 - Dashboard: Require the matching permissions to read stats, backup state and plugin updates, and to dismiss notices.
 - Dashboard: Return only the settings that the block editor and Writing screen read to users who can't manage options.
+- Premium Analytics: Point the Visitor consent notice's Learn more link at the visitor consent setup guide.
 - Update package dependencies.
 
 ## 16.5 - 2026-12-09
