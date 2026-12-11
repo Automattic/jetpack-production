@@ -112,7 +112,7 @@
         'automattic/jetpack-backup' => array(
             'pretty_version' => '5.4.1-alpha.1796946055',
             'version' => '5.4.1.0-alpha1796946055',
-            'reference' => 'eabd383037278cbf5fd6273362f60111870f14cc',
+            'reference' => 'fa3853dd42e0283815a8439f31dfd84c2592f1d1',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-backup',
             'aliases' => array(),
@@ -398,9 +398,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-my-jetpack' => array(
-            'pretty_version' => '6.23.3',
-            'version' => '6.23.3.0',
-            'reference' => '6789d8a3f8db8cb3eb0eed99f2d228e02427402e',
+            'pretty_version' => '6.23.4-alpha.1796980332',
+            'version' => '6.23.4.0-alpha1796980332',
+            'reference' => '41614d1b7dc639910d4c30b02f3f107014167859',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-my-jetpack',
             'aliases' => array(),
@@ -544,7 +544,7 @@
         'automattic/jetpack-search' => array(
             'pretty_version' => '8.5.1-alpha.1796933918',
             'version' => '8.5.1.0-alpha1796933918',
-            'reference' => 'be027525b7c7b40c291201603e41c37ff989057d',
+            'reference' => 'ad6574038628de982daab60298d1cdb1285186e1',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-search',
             'aliases' => array(),
@@ -607,7 +607,7 @@
         'automattic/jetpack-videopress' => array(
             'pretty_version' => '0.67.1-alpha.1796933918',
             'version' => '0.67.1.0-alpha1796933918',
-            'reference' => 'ce15f587274826f5aaf0eb4f09d3ac0edeaaed2b',
+            'reference' => '52560f97e0cce44775fba1d60858ca1d8ac3a15e',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-videopress',
             'aliases' => array(),
