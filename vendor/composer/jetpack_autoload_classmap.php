@@ -1362,10 +1362,6 @@ return array(
 		'version' => 'dev-trunk',
 		'path'    => $baseDir . '/src/abilities/class-modules-abilities.php'
 	),
-	'Automattic\\Jetpack\\Plugin\\Abilities\\Monitor_Abilities' => array(
-		'version' => 'dev-trunk',
-		'path'    => $baseDir . '/src/abilities/class-monitor-abilities.php'
-	),
 	'Automattic\\Jetpack\\Plugin\\Admin_Chrome_Logo' => array(
 		'version' => 'dev-trunk',
 		'path'    => $baseDir . '/src/class-admin-chrome-logo.php'

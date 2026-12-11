@@ -27,6 +27,7 @@ This is an alpha version! The changes listed here are not final.
 - General: Update minimum WordPress version to 7.1, tested up to 7.2.
 
 ### Bug fixes
+- Abilities: Let the Monitor status be read without passing any input.
 - Activity Log: On the free plan, explain why search, filters and the date picker are locked.
 - Backup: When backups have stopped for lack of storage, show the storage-full notice and the backup list instead of the whole-page backup error or first-backup progress.
 - Blog Stats block: Stop showing a post's views to users who cannot open that post.
@@ -59,6 +60,7 @@ This is an alpha version! The changes listed here are not final.
 - WordPress.com REST API: Load posts faster when the author belongs to many sites.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
+- Abilities: Remove the always-true module_active and user_connected fields from the Monitor status.
 - Admin bar: Stop returning the WordPress.com free domain upsell chip from the site admin-bar endpoint.
 - AI image editor: Remove the video clip setting, post meta and flag, and deprecate the video clip capability check and its filter.
 - Backup: Remove the legacy dashboard. The `rsm_jetpack_ui_modernization_backup` filter no longer restores it.

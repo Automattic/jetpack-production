@@ -342,7 +342,6 @@ return array(
     'Automattic\\Jetpack\\Paypal_Payments\\Widgets\\Simple_Payments_Widget' => $baseDir . '/jetpack_vendor/automattic/jetpack-paypal-payments/src/widget/class-simple-payments-widget.php',
     'Automattic\\Jetpack\\Plans' => $vendorDir . '/automattic/jetpack-plans/src/class-plans.php',
     'Automattic\\Jetpack\\Plugin\\Abilities\\Modules_Abilities' => $baseDir . '/src/abilities/class-modules-abilities.php',
-    'Automattic\\Jetpack\\Plugin\\Abilities\\Monitor_Abilities' => $baseDir . '/src/abilities/class-monitor-abilities.php',
     'Automattic\\Jetpack\\Plugin\\Admin_Chrome_Logo' => $baseDir . '/src/class-admin-chrome-logo.php',
     'Automattic\\Jetpack\\Plugin\\Deprecate' => $baseDir . '/src/class-deprecate.php',
     'Automattic\\Jetpack\\Plugin\\Footer_Links' => $baseDir . '/src/class-footer-links.php',
