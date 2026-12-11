@@ -57,10 +57,10 @@ _n( "%d subscriber imported.", "%d subscribers imported.", 1, "jetpack-newslette
 _n( "%d email address is already subscribed.", "%d email addresses are already subscribed.", 1, "jetpack-newsletter" );
 __( "Your subscribers have been imported.", "jetpack-newsletter" );
 __( "Subscription type", "jetpack-newsletter" );
-__( "Email subscription", "jetpack-newsletter" );
 __( "Paid", "jetpack-newsletter" );
 __( "Comp", "jetpack-newsletter" );
 __( "Free", "jetpack-newsletter" );
+__( "Email subscription", "jetpack-newsletter" );
 __( "Subscribed", "jetpack-newsletter" );
 __( "Not subscribed", "jetpack-newsletter" );
 __( "Not confirmed", "jetpack-newsletter" );

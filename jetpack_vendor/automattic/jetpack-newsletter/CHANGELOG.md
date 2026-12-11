@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Settings: Explain that the subscription forms under "Homepage and posts" can only be edited with a block theme.
+- Subscribers: Stop polling a stalled bulk removal, and tidy the bulk remove code.
 
 ## [0.20.0] - 2026-12-07
 ### Added
