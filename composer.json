@@ -56,7 +56,7 @@
 		"automattic/jetpack-post-media": "^0.3.7",
 		"automattic/jetpack-premium-analytics": "^0.21.2-alpha",
 		"automattic/jetpack-protect": "^0.7.5",
-		"automattic/jetpack-publicize": "^0.91.3",
+		"automattic/jetpack-publicize": "^0.91.4-alpha",
 		"automattic/jetpack-redirect": "^4.0.1",
 		"automattic/jetpack-roles": "^4.0.1",
 		"automattic/jetpack-search": "^8.5.1-alpha",
