@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - Jetpack AI: Rename the AI Hub's MCP and Connectors tab to Settings and bring AI features into it. Replace the Overview's Quick start and walkthrough videos with connect buttons for ChatGPT and Claude.
 - My Jetpack: Call the product Jetpack AI rather than Jetpack AI Assistant.
 - Newsletter: Add an Imported filter to the Subscribers screen, so you can find and remove only imported subscribers.
+- Newsletter: Add a setting under Comments to enable or disable the post-comment subscription pop-up.
 - Newsletter: Show "Preview and edit" for the homepage overlay, pop-up and floating button as soon as they are ticked, without saving first.
 - Post by Email: Add abilities that let AI agents check whether a user has a Post by Email address, and create, replace or delete it.
 - Protect: Return to the Protect dashboard after connecting a WordPress.com account from its Downtime monitoring card.
