@@ -50,6 +50,7 @@ This is an alpha version! The changes listed here are not final.
 - Open Graph: Avoid leaving a partial HTML entity at the end of a shortened og:description in languages such as Japanese.
 - Open Graph: Avoid leaving a partial HTML entity at the end of a truncated og:description, which showed up as "&amp;#8217" in share previews.
 - Podcast: Keep Podcast Episode block text and links readable on dark themes.
+- Podcast: Show all front-end Podcast Episode block elements in the editor preview and omit empty people lists.
 - Premium Analytics: Fix refund statuses in the WooCommerce reports, and include changes other plugins make to order stats, on WooCommerce 11.5 and later.
 - Premium Analytics: Fix the custom date range calendar crashing the dashboard in older browsers on sites set to a UTC offset.
 - Premium Analytics: Fix WooCommerce order times that were an hour off for orders placed on the other side of a daylight saving change.
