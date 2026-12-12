@@ -46,6 +46,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Show the Search and VideoPress cards as not included in your plan, rather than asking to connect, on WordPress.com plans that can't run them without a connected account.
 - Newsletter: Explain that the subscription forms under "Homepage and posts" can only be edited with a block theme.
 - Newsletter: Show an error instead of a success message when a test email is requested for a post that can't be found.
+- Newsletter: Stop the email design editor from requesting personalization tags and templates the site cannot provide.
 - Open Graph: Avoid leaving a partial HTML entity at the end of a shortened og:description in languages such as Japanese.
 - Open Graph: Avoid leaving a partial HTML entity at the end of a truncated og:description, which showed up as "&amp;#8217" in share previews.
 - Podcast: Keep Podcast Episode block text and links readable on dark themes.
