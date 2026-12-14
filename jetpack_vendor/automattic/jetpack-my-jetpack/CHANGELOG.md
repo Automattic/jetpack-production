@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Admin shell: Stop announcing "Loading…" to screen readers after the title of the page you switched to, unless loading is slow.
 - Features: Align the info icon with the text in the feature details note.
 - Record one page view per visit when the red bubble alerts fail to load.
 

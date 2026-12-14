@@ -54,6 +54,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Align the info icon with the text in the feature details note.
 - My Jetpack: Leave the notices you dismissed out of the Jetpack menu badge, and load notices faster.
 - My Jetpack: Show the Search and VideoPress cards as not included in your plan, rather than asking to connect, on WordPress.com plans that can't run them without a connected account.
+- My Jetpack: Stop announcing "Loading…" to screen readers after the title of the page you switched to, unless loading is slow.
 - Newsletter: Explain that the subscription forms under "Homepage and posts" can only be edited with a block theme.
 - Newsletter: Show an error instead of a success message when a test email is requested for a post that can't be found.
 - Newsletter: Stop the email design editor from requesting personalization tags and templates the site cannot provide.
