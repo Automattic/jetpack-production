@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Admin shell: Record a product page view when the shell shows a product page again.
+- Admin shell: Show features switched on another Jetpack page when returning to My Jetpack.
 - Admin shell: Stop announcing "Loading…" to screen readers after the title of the page you switched to, unless loading is slow.
 - Features: Align the info icon with the text in the feature details note.
 - Record one page view per visit when the red bubble alerts fail to load.
