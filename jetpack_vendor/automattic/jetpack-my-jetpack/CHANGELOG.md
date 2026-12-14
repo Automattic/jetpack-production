@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - Admin shell: Stop announcing "Loading…" to screen readers after the title of the page you switched to, unless loading is slow.
 - Features: Align the info icon with the text in the feature details note.
 - Record one page view per visit when the red bubble alerts fail to load.
+- Record only one page view when the notification alerts load again while the same tab is open.
 
 ## [6.23.3] - 2026-12-10
 ### Changed
