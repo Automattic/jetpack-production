@@ -5,9 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.21.2-alpha] - unreleased
+## [0.22.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
+
+### Added
+- AI tab: Turn the tab on for sites that WordPress.com grants the stats-ai-tab feature, so a beta list can be kept on WordPress.com.
 
 ### Changed
 - Point the Visitor consent notice's Learn more link at the visitor consent setup guide.
@@ -951,7 +954,7 @@ This is an alpha version! The changes listed here are not final.
 - VideoPress: Add a video detail page with plays leaderboard, video highlights, and embed locations. [#50311] [#50536]
 - WordAds: Add widgets for ads served, average CPM and revenue over time, all-time earnings highlights, and earnings, sponsored content and adjustments history. [#50314] [#50490]
 
-[0.21.2-alpha]: https://github.com/Automattic/jetpack-premium-analytics/compare/0.21.1...0.21.2-alpha
+[0.22.0-alpha]: https://github.com/Automattic/jetpack-premium-analytics/compare/0.21.1...0.22.0-alpha
 [0.21.1]: https://github.com/Automattic/jetpack-premium-analytics/compare/0.21.0...0.21.1
 [0.21.0]: https://github.com/Automattic/jetpack-premium-analytics/compare/0.20.0...0.21.0
 [0.20.0]: https://github.com/Automattic/jetpack-premium-analytics/compare/0.19.0...0.20.0
