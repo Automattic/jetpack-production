@@ -43,6 +43,7 @@ This is an alpha version! The changes listed here are not final.
 - Blog Stats block: Stop showing a post's views to users who cannot open that post.
 - Carousel: Fix the photo metadata setting showing as off in Jetpack settings when it was never saved.
 - Charts: Fix a line chart crash in Premium Analytics, VideoPress and My Jetpack when the chart data changes while a tooltip is open.
+- Custom CSS: Redirect the legacy Additional CSS admin page to the Customizer instead of showing a blank page.
 - Donations Form: Fix the layout of the border and color settings in the block sidebar.
 - Editor: Prevent duplicate revisions when saving an unchanged post or page.
 - Jetpack AI: Return a 403 instead of a 500 when the user has no WordPress.com connection.
