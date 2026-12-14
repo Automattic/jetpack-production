@@ -20,6 +20,9 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Call the product Jetpack AI rather than Jetpack AI Assistant.
 - Newsletter: Add an Imported filter to the Subscribers screen, so you can find and remove only imported subscribers.
 - Newsletter: Add a setting under Comments to enable or disable the post-comment subscription pop-up.
+- Newsletter: Add settings for when and on which posts the subscribe pop-up opens, how long it stays away once a reader closes it, and to record when it is shown and dismissed.
+- Newsletter: Add settings for when the homepage subscribe overlay opens and how long it stays away once a reader has seen it, and record when it is shown, dismissed or used to subscribe.
+- Newsletter: Add settings to show the floating subscribe button only on posts in chosen categories, tags or other taxonomies, or everywhere except those posts, and record when it is clicked and when a reader subscribes through it.
 - Newsletter: Show "Preview and edit" for the homepage overlay, pop-up and floating button as soon as they are ticked, without saving first.
 - Notifications: Enable the redesigned panel by default.
 - Post by Email: Add abilities that let AI agents check whether a user has a Post by Email address, and create, replace or delete it.

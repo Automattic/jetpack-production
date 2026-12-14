@@ -11,6 +11,10 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Add a toggle under Comments to enable or disable the post-comment subscription pop-up.
+- Settings: Add an "Edit rules" dialog for the floating subscribe button, behind the `newsletter-form-rules` feature flag, which is off by default, and record when a form's rules are saved.
+- Settings: Add an "Edit rules" dialog for the homepage subscription overlay, behind the `newsletter-form-rules` feature flag, which is off by default.
+- Settings: Add the subscription pop-up to the "Edit rules" dialog, behind the `newsletter-form-rules` feature flag, which is off by default.
+- Settings: Let the Edit rules dialog include or exclude categories, tags and other taxonomies on posts, for forms that take them. No form uses it yet.
 - Subscribers: Add an Imported filter, so you can find and remove only imported subscribers.
 
 ### Changed

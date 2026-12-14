@@ -17,7 +17,8 @@
 		'wp-primitives',
 		'wp-private-apis',
 		'wp-theme',
-		'wp-url'
+		'wp-url',
+		'wp-warning'
 	),
-	'version' => 'ff6eb6ebee0425132ba7'
+	'version' => 'd85227cd9654c3555f11'
 );
