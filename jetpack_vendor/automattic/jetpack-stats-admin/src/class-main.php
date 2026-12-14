@@ -23,7 +23,7 @@ class Main {
 	/**
 	 * Stats version.
 	 */
-	const VERSION = '0.42.1-alpha';
+	const VERSION = '0.43.0-alpha';
 
 	/**
 	 * Singleton Main instance.
