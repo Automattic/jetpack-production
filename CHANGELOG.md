@@ -85,6 +85,7 @@ This is an alpha version! The changes listed here are not final.
 - Backup: Remove the legacy dashboard. The `rsm_jetpack_ui_modernization_backup` filter no longer restores it.
 - Dashboard: Require the matching permissions to read stats, backup state and plugin updates, and to dismiss notices.
 - Dashboard: Return only the settings that the block editor and Writing screen read to users who can't manage options.
+- Newsletter: add the wpcom_subscription_emails_only_track_if_allowed option to the settings endpoints. No setting is shown yet.
 - Premium Analytics: Point the Visitor consent notice's Learn more link at the visitor consent setup guide.
 - Update package dependencies.
 
