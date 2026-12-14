@@ -254,9 +254,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-external-connections' => array(
-            'pretty_version' => '0.2.14-alpha.1796915388',
-            'version' => '0.2.14.0-alpha1796915388',
-            'reference' => 'c471c365b4290452c7f0475755639fbc740d6aef',
+            'pretty_version' => '0.2.14-alpha.1797239371',
+            'version' => '0.2.14.0-alpha1797239371',
+            'reference' => 'ff0191235715e2890d7486dc85e0fdeacd368c78',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-external-connections',
             'aliases' => array(),
