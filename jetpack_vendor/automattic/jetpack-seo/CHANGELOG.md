@@ -13,7 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
-- Overview: Show a site verified with Google or Bing, or with a code just saved in Settings, as verified in the Site verification card.
+- Overview: Show a verification code saved in Settings as set without a page reload.
 
 ## [0.16.1] - 2026-12-10
 ### Changed
