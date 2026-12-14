@@ -21,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Add an Imported filter to the Subscribers screen, so you can find and remove only imported subscribers.
 - Newsletter: Add a setting under Comments to enable or disable the post-comment subscription pop-up.
 - Newsletter: Show "Preview and edit" for the homepage overlay, pop-up and floating button as soon as they are ticked, without saving first.
+- Notifications: Enable the redesigned panel by default.
 - Post by Email: Add abilities that let AI agents check whether a user has a Post by Email address, and create, replace or delete it.
 - Protect: Return to the Protect dashboard after connecting a WordPress.com account from its Downtime monitoring card.
 - Search: Add abilities that let AI agents read and change the Search settings.
