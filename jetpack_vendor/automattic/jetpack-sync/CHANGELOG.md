@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- Sync: Add the subheadline and newspack_post_subtitle post meta keys to the allowlist.
 - Sync the wpcom_subscription_emails_only_track_if_allowed option.
 
 ## [5.8.0] - 2026-12-10
