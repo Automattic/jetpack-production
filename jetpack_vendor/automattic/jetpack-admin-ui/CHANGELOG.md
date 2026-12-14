@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Admin shell: Move focus to the page heading and announce the page as soon as a dashboard you return to is on screen, without waiting for its feature check. A page whose feature turns out to be off says so in the tab title.
+- Admin shell: When a dashboard's feature turns out to be off, keep the site name in the tab title on translated sites, move focus to the card even if the page had no heading, and announce the same title the tab shows.
 
 ## [0.18.0] - 2026-12-10
 ### Changed
