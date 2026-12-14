@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Point the Visitor consent notice's Learn more link at the visitor consent setup guide.
+- Stats links: Open the report page of the post type, so a page opens on its own report.
 - Update dependencies.
 
 ### Fixed
