@@ -68,6 +68,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Fix WooCommerce order times that were an hour off for orders placed on the other side of a daylight saving change.
 - Premium Analytics: Keep the dashboard working when the custom range calendar fails to load, and show a message in its place.
 - Premium Analytics: Open the report of a page from its Stats links, as the dashboard does.
+- Premium Analytics: Use DataViews' native title ellipsis and hide dual-CSS row fade gutters.
 - Search: Save the Excluded Post Types checkboxes in the Customizer when they change, and open the search overlay in the preview again.
 - SEO: Fix the default share image picker not opening when you reach SEO from another Jetpack page.
 - SEO: Include the Organization schema on posts and author archives that reference it, so they pass the Schema.org validator.
