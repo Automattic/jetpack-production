@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Features: Align the info icon with the text in the feature details note.
+- Record one page view per visit when the red bubble alerts fail to load.
 
 ## [6.23.3] - 2026-12-10
 ### Changed
