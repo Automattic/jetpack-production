@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Instant Search: Describe the results by their sort order, instead of always as "popular", when the search box is empty. Products sorted by relevance are still shown as popular.
 - Update dependencies.
 
 ## [8.5.0] - 2026-12-10
