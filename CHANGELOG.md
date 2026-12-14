@@ -72,6 +72,7 @@ This is an alpha version! The changes listed here are not final.
 - Search: Save the Excluded Post Types checkboxes in the Customizer when they change, and open the search overlay in the preview again.
 - SEO: Fix the default share image picker not opening when you reach SEO from another Jetpack page.
 - SEO: Include the Organization schema on posts and author archives that reference it, so they pass the Schema.org validator.
+- SEO: Show a site verified with Google or Bing as verified on the SEO dashboard's Overview.
 - Simple Payments: Apply standard per-post edit permissions to payment buttons and orders, so authors and contributors can only edit their own.
 - SSO: Fix the hidden code field on the Two-Factor plugin's login step.
 - Stats: Hide private and draft posts from Stats lists for users who cannot open them, and let editors see the stats of a post whose type is no longer registered.

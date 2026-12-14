@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update package dependencies.
 
+### Fixed
+- Overview: Show a site verified with Google or Bing, or with a code just saved in Settings, as verified in the Site verification card.
+
 ## [0.16.1] - 2026-12-10
 ### Changed
 - Update dependencies. [#56045]
