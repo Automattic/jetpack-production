@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 - Update dependencies.
 
 ### Fixed
+- AI tab: Compare against the full previous period on ranges that end today.
 - Stats: Leave posts the user cannot open out of Stats lists, such as top posts and top authors.
 
 ## [0.21.1] - 2026-12-10
