@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Point the Visitor consent notice's Learn more link at the visitor consent setup guide.
 - Update dependencies.
 
+### Fixed
+- Stats: Leave posts the user cannot open out of Stats lists, such as top posts and top authors.
+
 ## [0.21.1] - 2026-12-10
 ### Added
 - Post page: Add the Requests by source widget for the post, behind the AI tab feature flag. [#55937]

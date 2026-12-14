@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Fixed
+- Leave posts the user cannot open out of Stats lists, such as top posts and top authors.
+
 ## 0.42.0 - 2026-12-10
 ### Added
 - Admin bar: Add the 7-day chart's length and Traffic link to the admin bar data, so the WordPress.com toolbar can show the same chart. [#55978]

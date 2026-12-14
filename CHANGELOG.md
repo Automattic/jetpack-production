@@ -61,6 +61,7 @@ This is an alpha version! The changes listed here are not final.
 - SEO: Include the Organization schema on posts and author archives that reference it, so they pass the Schema.org validator.
 - Simple Payments: Apply standard per-post edit permissions to payment buttons and orders, so authors and contributors can only edit their own.
 - SSO: Fix the hidden code field on the Two-Factor plugin's login step.
+- Stats: Hide private and draft posts from Stats lists for users who cannot open them, and let editors see the stats of a post whose type is no longer registered.
 - Subscriptions: Hide the floating subscribe button on private sites.
 - Subscriptions: Show a text cursor on the Subscribe block's email field instead of a pointing hand.
 - Uninstall: Keep the site logo when Jetpack is deleted or when its options are reset.
