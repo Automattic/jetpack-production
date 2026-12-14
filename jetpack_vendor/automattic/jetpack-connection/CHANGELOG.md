@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Track failed connection attempts on the Connectors card, and record the connection entry point when site registration starts.
+
 ### Changed
 - Let any connected administrator transfer connection ownership from the Connectors card and the manage connection dialog, where the site allows it.
 
