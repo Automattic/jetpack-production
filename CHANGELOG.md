@@ -51,6 +51,7 @@ This is an alpha version! The changes listed here are not final.
 - JSON API: Fix a PHP warning when listing posts on sites with certain custom post types.
 - JSON API: Improve permission checks when updating a user.
 - Mailchimp, Instagram Gallery: Fix Disconnect in Settings → Writing doing nothing; it now opens WordPress.com.
+- My Jetpack: Align the info icon with the text in the feature details note.
 - My Jetpack: Leave the notices you dismissed out of the Jetpack menu badge, and load notices faster.
 - My Jetpack: Show the Search and VideoPress cards as not included in your plan, rather than asking to connect, on WordPress.com plans that can't run them without a connected account.
 - Newsletter: Explain that the subscription forms under "Homepage and posts" can only be edited with a block theme.

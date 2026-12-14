@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Fixed
+- Features: Align the info icon with the text in the feature details note.
+
 ## [6.23.3] - 2026-12-10
 ### Changed
 - Update dependencies.
