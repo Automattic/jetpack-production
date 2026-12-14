@@ -21,6 +21,7 @@ __( "Next month", "jetpack-monetize" );
 __( "Previous month", "jetpack-monetize" );
 __( "Today, %s, selected", "jetpack-monetize" );
 __( "%s, selected", "jetpack-monetize" );
+__( "Loading…", "jetpack-monetize" );
 __( "Required", "jetpack-monetize" );
 __( "Optional", "jetpack-monetize" );
 __( "Remove", "jetpack-monetize" );

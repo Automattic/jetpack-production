@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Abilities: Add update-form to change a form's title, status, fields, messages and notification email. Make get-form list only the fields visitors see, with their labels and choices, and return the form's messages and edit link.
 
 ### Changed
+- Update package dependencies.
 - Update Phan suppressions for WP 7.2.
 
 ## [8.5.1] - 2026-12-09

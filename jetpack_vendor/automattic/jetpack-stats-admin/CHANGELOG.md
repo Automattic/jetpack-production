@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Admin bar: Draw the 7-day chart as bars or a line, following the chart type picked on the Stats traffic chart.
+- Update package dependencies.
 
 ### Fixed
 - Leave pages the user cannot open out of the pages a video was played on.

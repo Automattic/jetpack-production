@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Update dependencies.
+- Update package dependencies.
 
 ### Fixed
 - Fix Mailchimp and Instagram Disconnect doing nothing on Jetpack sites by linking to WordPress.com, and show an error when a disconnect fails.

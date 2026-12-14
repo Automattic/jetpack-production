@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Let any connected administrator transfer connection ownership from the Connectors card and the manage connection dialog, where the site allows it.
+- Update package dependencies.
 
 ### Fixed
 - Options: Stop deleting the WordPress core site logo when Jetpack options are removed.

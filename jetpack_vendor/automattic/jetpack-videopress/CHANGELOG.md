@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Explain on the video details page why a private video may have appeared after a plan change, and how to restore access.
 - Update dependencies.
+- Update package dependencies.
 
 ## [0.67.0] - 2026-12-10
 ### Changed

@@ -15,5 +15,5 @@
 		'wp-jp-i18n-loader',
 		'wp-primitives'
 	),
-	'version' => 'af2a75a2a73e6d2f9bc5'
+	'version' => '717fbf7cf386acb17311'
 );

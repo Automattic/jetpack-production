@@ -8,6 +8,10 @@
  * @package jetpack_forms
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 	'version' => '8.6.0-alpha',
 	'build_url' => plugin_dir_url( __FILE__ ),

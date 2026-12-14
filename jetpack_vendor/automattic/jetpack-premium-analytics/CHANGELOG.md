@@ -19,6 +19,7 @@ This is an alpha version! The changes listed here are not final.
 - Stats links: Open the report page of the post type, so a page opens on its own report.
 - Traffic summary: Keep the admin bar's Stats chart in step with the chosen chart type, right away and after a reload.
 - Update dependencies.
+- Update package dependencies.
 
 ### Fixed
 - AI tab: Compare against the full previous period on ranges that end today.

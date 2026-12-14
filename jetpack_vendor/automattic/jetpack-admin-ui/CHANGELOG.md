@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Update package dependencies.
+
 ### Fixed
 - Admin shell: Move focus to the page heading and announce the page as soon as a dashboard you return to is on screen, without waiting for its feature check. A page whose feature turns out to be off says so in the tab title.
 

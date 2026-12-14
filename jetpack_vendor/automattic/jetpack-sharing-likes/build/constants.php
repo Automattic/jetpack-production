@@ -8,6 +8,10 @@
  * @package jetpack_sharing_likes
  */
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 return array(
 	'version' => '0.6.6-alpha',
 	'build_url' => plugin_dir_url( __FILE__ ),

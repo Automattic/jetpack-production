@@ -23,6 +23,7 @@ __( "Next month", "jetpack-newsletter" );
 __( "Previous month", "jetpack-newsletter" );
 __( "Today, %s, selected", "jetpack-newsletter" );
 __( "%s, selected", "jetpack-newsletter" );
+__( "Loading…", "jetpack-newsletter" );
 __( "Required", "jetpack-newsletter" );
 __( "Optional", "jetpack-newsletter" );
 __( "Remove", "jetpack-newsletter" );
