@@ -23,6 +23,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - AI tab: Compare against the full previous period on ranges that end today.
+- Referrers: Keep the message about marking a site as spam from showing on another Jetpack page.
 - Reports: Use DataViews' native title ellipsis and hide dual-CSS row fade gutters.
 - Stats: Leave posts the user cannot open out of Stats lists, such as top posts and top authors.
 
