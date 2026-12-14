@@ -413,6 +413,7 @@ __( "Your podcast was sent to Pocket Casts.", "jetpack-podcast" );
 __( "Submit to %1$s. %2$s", "jetpack-podcast" );
 __( "Connect this site to WordPress.com to submit your podcast to Pocket Casts.", "jetpack-podcast" );
 __( "Connect Jetpack", "jetpack-podcast" );
+__( "Pocket Casts checks your feed on its own schedule. Changes usually show up within 20 minutes and new artwork within 24 hours. There is no account to create or listing to claim. <link>Pocket Casts guide for podcast authors</link>", "jetpack-podcast" );
 __( "Pocket Casts could not accept this feed.", "jetpack-podcast" );
 __( "Your %s URL is too long.", "jetpack-podcast" );
 __( "Enter a valid %s URL.", "jetpack-podcast" );

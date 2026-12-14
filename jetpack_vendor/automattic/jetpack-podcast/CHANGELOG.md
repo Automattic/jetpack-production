@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Distribution: Explain on the Pocket Casts row when show changes reach Pocket Casts and that there is no listing to claim.
+
 ### Fixed
 - Podcast Episode block: Show the linked title, author link, soundbites, alternate files, people, and metadata links in the editor preview to match the front end, and omit empty people lists.
 
