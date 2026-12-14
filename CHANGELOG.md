@@ -62,6 +62,7 @@ This is an alpha version! The changes listed here are not final.
 - Simple Payments: Apply standard per-post edit permissions to payment buttons and orders, so authors and contributors can only edit their own.
 - SSO: Fix the hidden code field on the Two-Factor plugin's login step.
 - Stats: Hide private and draft posts from Stats lists for users who cannot open them, and let editors see the stats of a post whose type is no longer registered.
+- Stats: Leave pages the user cannot open out of the pages a video was played on.
 - Subscriptions: Hide the floating subscribe button on private sites.
 - Subscriptions: Show a text cursor on the Subscribe block's email field instead of a pointing hand.
 - Uninstall: Keep the site logo when Jetpack is deleted or when its options are reset.

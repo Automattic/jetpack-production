@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Fixed
+- Leave pages the user cannot open out of the pages a video was played on.
 - Leave posts the user cannot open out of Stats lists, such as top posts and top authors.
 
 ## 0.42.0 - 2026-12-10

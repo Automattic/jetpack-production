@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Fixed
+- Leave pages the user cannot open out of the pages a video was played on.
 - Leave posts the user cannot open out of the abilities' post lists, and let editors see the stats of a post whose type is no longer registered.
 
 ## [0.27.1] - 2026-12-09
