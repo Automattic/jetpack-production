@@ -391,6 +391,7 @@ return array(
     'Automattic\\Jetpack\\PremiumAnalytics\\Promo_Registry' => $baseDir . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/class-promo-registry.php',
     'Automattic\\Jetpack\\PremiumAnalytics\\REST\\Api_Proxy_Controller' => $baseDir . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/REST/class-api-proxy-controller.php',
     'Automattic\\Jetpack\\PremiumAnalytics\\REST\\Notices_Controller' => $baseDir . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/REST/class-notices-controller.php',
+    'Automattic\\Jetpack\\PremiumAnalytics\\Report_Data_Policy' => $baseDir . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/class-report-data-policy.php',
     'Automattic\\Jetpack\\PremiumAnalytics\\Report_Page' => $baseDir . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/class-report-page.php',
     'Automattic\\Jetpack\\PremiumAnalytics\\Reports\\Export\\Abstract_Csv_Report_Controller' => $baseDir . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/Reports/Export/class-abstract-csv-report-controller.php',
     'Automattic\\Jetpack\\PremiumAnalytics\\Reports\\Export\\Csv_Export_Controller' => $baseDir . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/Reports/Export/class-csv-export-controller.php',

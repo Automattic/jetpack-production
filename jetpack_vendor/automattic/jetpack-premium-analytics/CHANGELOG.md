@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - AI tab: Turn the tab on for sites that WordPress.com grants the stats-ai-tab feature, so a beta list can be kept on WordPress.com.
 - Record which tabs, report pages and detail pages readers open, and which widget rows they drill into or follow.
+- Report data policy: Let a dashboard section or a report page declare one when it registers.
 
 ### Changed
 - Point the Visitor consent notice's Learn more link at the visitor consent setup guide.
