@@ -66,6 +66,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Open Plans for the current site when upgrading from subscription form rules.
 - Newsletter: Show an error instead of a success message when a test email is requested for a post that can't be found.
 - Newsletter: Stop the email design editor from requesting personalization tags and templates the site cannot provide.
+- Newsletter: Wait for the first scroll or the configured delay before showing the subscription pop-up on short posts.
 - Notifications: Open the panel after clicking the bell while wp-admin is loading.
 - Open Graph: Avoid leaving a partial HTML entity at the end of a shortened og:description in languages such as Japanese.
 - Open Graph: Avoid leaving a partial HTML entity at the end of a truncated og:description, which showed up as "&amp;#8217" in share previews.
