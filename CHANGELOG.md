@@ -33,6 +33,7 @@ This is an alpha version! The changes listed here are not final.
 - Search: Add abilities that let AI agents read and change the Search settings.
 - Search: Describe the results by their sort order, instead of always as "popular", when the search box is empty. Products sorted by relevance are still shown as popular.
 - SEO: Add a Person image setting to Schema, used in place of the Site Logo or Site Icon.
+- Sharing: Let AI agents read and change the sharing buttons and Likes settings.
 - Stats: Show a 7-day views chart in the admin bar, with views and visitors on hover, instead of the 48-hour chart.
 - Subscriptions: Show a confirmation message when a reader confirms their subscription.
 - Top Posts block: Add filters to exclude posts by category or tag, filter the list of posts, and hook into each item's output.
