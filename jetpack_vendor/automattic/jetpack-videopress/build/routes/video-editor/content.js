@@ -177,7 +177,7 @@ __( "%1$s%% off", "jetpack-videopress-pkg" );
 __( "/month, billed yearly", "jetpack-videopress-pkg" );
 __( "Get VideoPress", "jetpack-videopress-pkg" );
 __( "Start for free", "jetpack-videopress-pkg" );
-__( "Upload one video", "jetpack-videopress-pkg" );
+__( "Upload 5 videos", "jetpack-videopress-pkg" );
 __( "English (auto-generated)", "jetpack-videopress-pkg" );
 __( "Video chapters could not be updated.", "jetpack-videopress-pkg" );
 __( "Your unsaved chapter changes will be discarded and the chapters will return to the last saved version.", "jetpack-videopress-pkg" );

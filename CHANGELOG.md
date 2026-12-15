@@ -107,6 +107,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: add the wpcom_subscription_emails_only_track_if_allowed option to the settings endpoints. No setting is shown yet.
 - Premium Analytics: Point the Visitor consent notice's Learn more link at the visitor consent setup guide.
 - Update package dependencies.
+- VideoPress: the settings banner names the free plan of 5 videos.
 
 ## 16.5 - 2026-12-09
 ### Major Enhancements

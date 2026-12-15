@@ -5,12 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.67.1-alpha] - unreleased
+## [0.68.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Explain on the video details page why a private video may have appeared after a plan change, and how to restore access.
+- Free plan: up to 5 videos; deleting one opens a slot. Update the dashboard limit, the upgrade copy and the editor upload error.
 - Update dependencies.
 - Update package dependencies.
 
@@ -2516,7 +2517,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Created empty package [#24952]
 
-[0.67.1-alpha]: https://github.com/Automattic/jetpack-videopress/compare/v0.67.0...v0.67.1-alpha
+[0.68.0-alpha]: https://github.com/Automattic/jetpack-videopress/compare/v0.67.0...v0.68.0-alpha
 [0.67.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.66.1...v0.67.0
 [0.66.1]: https://github.com/Automattic/jetpack-videopress/compare/v0.66.0...v0.66.1
 [0.66.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.65.0...v0.66.0

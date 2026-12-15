@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Update package dependencies.
+- VideoPress: the free plan now hosts 5 videos.
 
 ### Fixed
 - Admin shell: Record a product page view when the shell shows a product page again.

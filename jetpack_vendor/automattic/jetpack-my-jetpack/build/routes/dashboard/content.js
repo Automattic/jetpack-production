@@ -1203,7 +1203,7 @@ __( "Get Paid Stats", "jetpack-my-jetpack" );
 __( "VideoPress Logo", "jetpack-my-jetpack" );
 __( "Stunning‑quality video for WordPress", "jetpack-my-jetpack" );
 __( "Video Storage", "jetpack-my-jetpack" );
-__( "One video", "jetpack-my-jetpack" );
+__( "5 videos", "jetpack-my-jetpack" );
 __( "1TB of storage", "jetpack-my-jetpack" );
 __( "All VideoPress features", "jetpack-my-jetpack" );
 __( "Built into WordPress editor", "jetpack-my-jetpack" );
