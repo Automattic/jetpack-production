@@ -38,9 +38,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-account-protection' => array(
-            'pretty_version' => '0.4.6',
-            'version' => '0.4.6.0',
-            'reference' => '65c26cb8ace43e9abd147032dce72fedce7d03dd',
+            'pretty_version' => '0.4.7-alpha.1797351879',
+            'version' => '0.4.7.0-alpha1797351879',
+            'reference' => '22820cbd859f2177b10168c3e03ed57ccc6aff2b',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-account-protection',
             'aliases' => array(),
