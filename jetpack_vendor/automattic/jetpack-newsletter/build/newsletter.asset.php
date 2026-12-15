@@ -12,6 +12,7 @@
 		'wp-data',
 		'wp-date',
 		'wp-element',
+		'wp-html-entities',
 		'wp-i18n',
 		'wp-notices',
 		'wp-primitives',
@@ -20,5 +21,5 @@
 		'wp-url',
 		'wp-warning'
 	),
-	'version' => '7ea154b6fe64fcf16a6f'
+	'version' => 'c236467a935c5ba5a57b'
 );
