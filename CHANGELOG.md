@@ -61,6 +61,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Add a button to connect your WordPress.com account on the Email Design screen when it is not connected yet.
 - Newsletter: Distinguish categories with the same name in subscription pop-up and floating button rules.
 - Newsletter: Explain that the subscription forms under "Homepage and posts" can only be edited with a block theme.
+- Newsletter: Open Plans for the current site when upgrading from subscription form rules.
 - Newsletter: Show an error instead of a success message when a test email is requested for a post that can't be found.
 - Newsletter: Stop the email design editor from requesting personalization tags and templates the site cannot provide.
 - Notifications: Open the panel after clicking the bell while wp-admin is loading.

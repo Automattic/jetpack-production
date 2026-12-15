@@ -25,6 +25,7 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - Settings: Distinguish categories with the same name in subscription pop-up and floating button rules.
 - Settings: Explain that the subscription forms under "Homepage and posts" can only be edited with a block theme.
+- Settings: Open Plans for the current site when upgrading from subscription form rules.
 - Subscribers: Stop polling a stalled bulk removal, and tidy the bulk remove code.
 
 ## [0.20.0] - 2026-12-07
