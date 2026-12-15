@@ -16,6 +16,9 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 - Update Phan suppressions for WP 7.2.
 
+### Fixed
+- Stop the form block from marking a post, template, or template part as having unsaved changes the moment it loads.
+
 ## [8.5.1] - 2026-12-09
 ### Security
 - Image Select field: Fix option captions when a field ID or option letter contains special characters.
