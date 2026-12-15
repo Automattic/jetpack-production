@@ -472,6 +472,7 @@ __( "Rules are part of the Business plan", "jetpack-newsletter" );
 __( "Upgrade to Business", "jetpack-newsletter" );
 __( "When it appears", "jetpack-newsletter" );
 __( "Where it shows", "jetpack-newsletter" );
+__( "Also show on your homepage, pages and archives", "jetpack-newsletter" );
 __( "After a reader closes it", "jetpack-newsletter" );
 __( "Save rules", "jetpack-newsletter" );
 __( "Subscription overlay on homepage", "jetpack-newsletter" );
