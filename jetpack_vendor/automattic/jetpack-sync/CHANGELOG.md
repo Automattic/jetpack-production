@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Sync: Add the subheadline and newspack_post_subtitle post meta keys to the allowlist.
 - Sync the wpcom_subscription_emails_only_track_if_allowed option.
 
+### Fixed
+- Sync the site's configured language as its locale, not the language a multilingual plugin picks for the current request, and compare user locales against it.
+
 ## [5.8.0] - 2026-12-10
 ### Fixed
 - WooCommerce Analytics: Sync order dates with the site's UTC offset on that date, not today's, so dates across a daylight saving change keep their local time. [#55902]

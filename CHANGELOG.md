@@ -85,6 +85,7 @@ This is an alpha version! The changes listed here are not final.
 - Stats: Leave pages the user cannot open out of the pages a video was played on.
 - Subscriptions: Hide the floating subscribe button on private sites.
 - Subscriptions: Show a text cursor on the Subscribe block's email field instead of a pointing hand.
+- Sync: Report the Site Language setting to WordPress.com instead of the language a multilingual plugin picked for the current page, and keep users' own language choice.
 - Uninstall: Keep the site logo when Jetpack is deleted or when its options are reset.
 - VideoPress: Fix core Video blocks with wide or full alignment not displaying wider in the editor when Jetpack is active.
 - Widget Visibility: Keep the "Include children" setting when a rule is added or removed.
