@@ -84,6 +84,7 @@ This is an alpha version! The changes listed here are not final.
 - Subscriptions: Hide the floating subscribe button on private sites.
 - Subscriptions: Show a text cursor on the Subscribe block's email field instead of a pointing hand.
 - Uninstall: Keep the site logo when Jetpack is deleted or when its options are reset.
+- VideoPress: Fix core Video blocks with wide or full alignment not displaying wider in the editor when Jetpack is active.
 - Widget Visibility: Keep the "Include children" setting when a rule is added or removed.
 - WordPress.com Reader: Turn on the Reader link for new sites that another plugin, such as WooCommerce, connected to WordPress.com before Jetpack was installed.
 - WordPress.com REST API: Load posts faster when the author belongs to many sites.
