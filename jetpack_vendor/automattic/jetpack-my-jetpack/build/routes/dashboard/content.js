@@ -977,6 +977,7 @@ __( "Manage Protect", "jetpack-my-jetpack" );
 __( "Failed to load threats", "jetpack-my-jetpack" );
 __( "Add malware scanning", "jetpack-my-jetpack" );
 __( "Failed to load blocked logins", "jetpack-my-jetpack" );
+__( "Scan pending", "jetpack-my-jetpack" );
 _n( "%s more view", "%s more views", 1, "jetpack-my-jetpack" );
 _n( "%s fewer view", "%s fewer views", 1, "jetpack-my-jetpack" );
 _n( "%s more visitor", "%s more visitors", 1, "jetpack-my-jetpack" );
