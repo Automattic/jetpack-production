@@ -1038,12 +1038,12 @@ __( "Redeem your coupon and get started with %s for free the first year!", "jetp
 __( "Due to your server settings, we can't automatically install the plugin for you. Please manually install the %s plugin.", "jetpack-my-jetpack" );
 __( "Get plugin", "jetpack-my-jetpack" );
 __( "Popular upgrade", "jetpack-my-jetpack" );
-__( "Yearly", "jetpack-my-jetpack" );
-__( "Every two years", "jetpack-my-jetpack" );
-__( "Monthly", "jetpack-my-jetpack" );
 __( "trial for the first month, then $%s /month, billed yearly", "jetpack-my-jetpack" );
 __( "/month, paid every two years", "jetpack-my-jetpack" );
 __( "/month", "jetpack-my-jetpack" );
+__( "Yearly", "jetpack-my-jetpack" );
+__( "Every two years", "jetpack-my-jetpack" );
+__( "Monthly", "jetpack-my-jetpack" );
 __( "Install %s", "jetpack-my-jetpack" );
 __( "Get %s", "jetpack-my-jetpack" );
 __( "Manage plan", "jetpack-my-jetpack" );

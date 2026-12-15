@@ -56,6 +56,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Align the info icon with the text in the feature details note.
 - My Jetpack: Leave the notices you dismissed out of the Jetpack menu badge, and load notices faster.
 - My Jetpack: Show features switched on another Jetpack page, such as Search, when returning to My Jetpack.
+- My Jetpack: Show Jetpack Pro alongside Backup and Scan in the pricing table and keep the "Popular upgrade" label readable.
 - My Jetpack: Show the Search and VideoPress cards as not included in your plan, rather than asking to connect, on WordPress.com plans that can't run them without a connected account.
 - My Jetpack: Stop announcing "Loading…" to screen readers after the title of the page you switched to, unless loading is slow.
 - Newsletter: Add a button to connect your WordPress.com account on the Email Design screen when it is not connected yet.
