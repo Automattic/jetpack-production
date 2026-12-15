@@ -67,6 +67,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Show Jetpack Pro alongside Backup and Scan in the pricing table and keep the "Popular upgrade" label readable.
 - My Jetpack: Show the Search and VideoPress cards as not included in your plan, rather than asking to connect, on WordPress.com plans that can't run them without a connected account.
 - My Jetpack: Stop announcing "Loading…" to screen readers after the title of the page you switched to, unless loading is slow.
+- My Jetpack: Stop showing "Not supported by current plan" beside Search's Install button on the Features tab.
 - Newsletter: Add a button to connect your WordPress.com account on the Email Design screen when it is not connected yet.
 - Newsletter: Distinguish categories with the same name in subscription pop-up and floating button rules.
 - Newsletter: Explain that the subscription forms under "Homepage and posts" can only be edited with a block theme.

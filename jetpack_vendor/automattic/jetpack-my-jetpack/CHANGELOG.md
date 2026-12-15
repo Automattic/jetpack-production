@@ -19,6 +19,7 @@ This is an alpha version! The changes listed here are not final.
 - Admin shell: Stop announcing "Loading…" to screen readers after the title of the page you switched to, unless loading is slow.
 - Features: Align the info icon with the text in the feature details note.
 - Features: Show Jetpack AI when searching for MCP.
+- Features: Stop showing a Jetpack module's restriction beside Install or Activate for its standalone plugin, such as Search without a Search plan.
 - Overview: Show "Scan pending" instead of 0 under "Threats found" in the Protect item until the first scan finishes (behind the Overview v1 feature flag).
 - Record one page view per visit when the red bubble alerts fail to load.
 - Record only one page view when the notification alerts load again while the same tab is open.
