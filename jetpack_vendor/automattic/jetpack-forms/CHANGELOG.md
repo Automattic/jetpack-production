@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Abilities: Add update-form to change a form's title, status, fields, messages and notification email. Make get-form list only the fields visitors see, with their labels and choices, and return the form's messages and edit link.
+- Webhooks: Add the jetpack_forms_webhook_blocked_ip filter, so a site can allow a webhook URL that validation would otherwise skip.
 
 ### Changed
 - Update package dependencies.
@@ -18,6 +19,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Stop the form block from marking a post, template, or template part as having unsaved changes the moment it loads.
+- Webhooks: Tighten webhook URL validation.
 
 ## [8.5.1] - 2026-12-09
 ### Security

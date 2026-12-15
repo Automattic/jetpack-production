@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Comments: Let AI agents read and change the comment form greeting and blocks setting.
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.
 - Embeds: Add Threads as an oEmbed provider so Threads post URLs render as embeds.
+- Forms: Add a filter to allow webhook URLs that validation would otherwise skip.
 - Forms: Let AI agents change a form's title, fields, messages and status, and, for administrators who confirm, its notification email.
 - Jetpack AI: Add a Skills tab to the AI Hub, where site owners browse agent skills by category and send one to their AI agent. The Overview opens with how to connect an agent, then two skills to start with.
 - Jetpack AI: Rename the AI Hub's MCP and Connectors tab to Settings and bring AI features into it. Replace the Overview's Quick start and walkthrough videos with connect buttons for ChatGPT and Claude.
@@ -52,6 +53,7 @@ This is an alpha version! The changes listed here are not final.
 - Donations Form: Fix the layout of the border and color settings in the block sidebar.
 - Editor: Prevent duplicate revisions when saving an unchanged post or page.
 - Forms: Stop the form block from marking a post, template, or template part as having unsaved changes the moment it loads.
+- Forms: Tighten webhook URL validation.
 - Jetpack AI: Return a 403 instead of a 500 when the user has no WordPress.com connection.
 - Jetpack AI Assistant: Hide title optimization and featured image options when the current post type does not support those features.
 - JSON API: Fix a PHP warning when listing posts on sites with certain custom post types.
