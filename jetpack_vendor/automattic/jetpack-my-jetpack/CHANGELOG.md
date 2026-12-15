@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 - Overview: Show "Scan pending" instead of 0 under "Threats found" in the Protect item until the first scan finishes (behind the Overview v1 feature flag).
 - Record one page view per visit when the red bubble alerts fail to load.
 - Record only one page view when the notification alerts load again while the same tab is open.
+- Stats: Fix the Stats card's chart and metric cards for screen readers and keyboard users.
 - Upgrade screens: Show Jetpack Pro alongside Backup and Scan in the pricing table and keep the "Popular upgrade" label readable.
 
 ## [6.23.3] - 2026-12-10
