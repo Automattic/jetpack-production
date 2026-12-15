@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Admin bar: Draw the 7-day chart as bars or a line, following the chart type picked on the Stats traffic chart.
+- Admin bar: Show a 7-day views chart, with views and visitors on hover, instead of the 48-hour chart.
 - Update package dependencies.
 
 ### Fixed
