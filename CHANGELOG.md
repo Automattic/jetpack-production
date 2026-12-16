@@ -103,6 +103,7 @@ This is an alpha version! The changes listed here are not final.
 - Stats: Hide private and draft posts from Stats lists for users who cannot open them, and let editors see the stats of a post whose type is no longer registered.
 - Stats: Leave pages the user cannot open out of the pages a video was played on.
 - Subscribe block: Give the email input a distinct screen-reader label and announce the logged-in email address on the submit button.
+- Subscribe overlay: Allow custom template part designs wider than 400px while keeping the default 400px layout width.
 - Subscriptions: Hide the floating subscribe button on private sites.
 - Subscriptions: Show a text cursor on the Subscribe block's email field instead of a pointing hand.
 - Sync: Report the Site Language setting to WordPress.com instead of the language a multilingual plugin picked for the current page, and keep users' own language choice.
