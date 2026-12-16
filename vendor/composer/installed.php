@@ -74,9 +74,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-agents-manager' => array(
-            'pretty_version' => '0.12.16-alpha.1797267417',
-            'version' => '0.12.16.0-alpha1797267417',
-            'reference' => 'fc87b4609c615738b6758aa35c3c4be286fa4504',
+            'pretty_version' => '0.13.0-alpha.1797426396',
+            'version' => '0.13.0.0-alpha1797426396',
+            'reference' => 'e9ef7372393f845935a1bf725df56f10e887d498',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-agents-manager',
             'aliases' => array(),
