@@ -89,6 +89,8 @@ __( "Couldn’t copy the prompt.", "jetpack" );
 __( "Prompt copied. Opening %s…", "jetpack" );
 __( "Opening %s…", "jetpack" );
 __( "I’d like to suggest a new skill for the WordPress.com skills catalog. Ask me what I’d like the skill to do, then use the WordPress.com connector’s send feedback tool to submit my suggestion.", "jetpack" );
+_n( "%d skill found.", "%d skills found.", 1, "jetpack" );
+__( "No skills found.", "jetpack" );
 __( "No skills match", "jetpack" );
 __( "Tell us what you need, or browse everything in the public catalog.", "jetpack" );
 __( "Skills load once Offline Mode is off", "jetpack" );
