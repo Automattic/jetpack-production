@@ -21,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Contact Form: record Tracks events for submissions from logged-out visitors, which were previously dropped.
+- Forms: Keep the default rating or slider value while retyping the rating maximum or slider range, unless the new range no longer includes it.
 - Load only a small activation placeholder for the Form block in the editor while the Forms feature is off, instead of the full Forms editor.
 - Stop the form block from marking a post, template, or template part as having unsaved changes the moment it loads.
 - Webhooks: Tighten webhook URL validation.

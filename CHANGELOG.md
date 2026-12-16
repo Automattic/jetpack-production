@@ -59,6 +59,7 @@ This is an alpha version! The changes listed here are not final.
 - Donations Form: Fix the layout of the border and color settings in the block sidebar.
 - Editor: Prevent duplicate revisions when saving an unchanged post or page.
 - External Media: Delete the temporary file when a Google Photos import fails.
+- Forms: Keep the default rating or slider value while retyping the rating maximum or slider range, unless the new range no longer includes it.
 - Forms: Stop loading the full Forms editor in the block editor while the Forms feature is off.
 - Forms: Stop the form block from marking a post, template, or template part as having unsaved changes the moment it loads.
 - Forms: Tighten webhook URL validation.
