@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Update dependencies.
 - Update package dependencies.
 
+### Fixed
+- Payment Buttons: Fix the editor on WordPress.com Simple sites and show the previous editor while PayPal is unavailable.
+
 ## [0.15.4] - 2026-12-10
 ### Fixed
 - Simple Payments: Apply standard per-post edit permissions to payment buttons and orders, so authors and contributors can only edit their own. [#55918]

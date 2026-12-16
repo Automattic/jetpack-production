@@ -97,6 +97,7 @@ This is an alpha version! The changes listed here are not final.
 - Notifications: Open the panel after clicking the bell while wp-admin is loading.
 - Open Graph: Avoid leaving a partial HTML entity at the end of a shortened og:description in languages such as Japanese.
 - Open Graph: Avoid leaving a partial HTML entity at the end of a truncated og:description, which showed up as "&amp;#8217" in share previews.
+- PayPal Payment Buttons: Fix the editor on WordPress.com Simple sites and show the previous editor while PayPal is unavailable.
 - Podcast: Keep free episodes in the podcast feed when only other parts of the post are behind a Paid Content block.
 - Podcast: Keep Podcast Episode block text and links readable on dark themes.
 - Podcast: Show all front-end Podcast Episode block elements in the editor preview and omit empty people lists.
