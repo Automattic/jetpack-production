@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - Update Phan suppressions for WP 7.2.
 
 ### Fixed
+- Load only a small activation placeholder for the Form block in the editor while the Forms feature is off, instead of the full Forms editor.
 - Stop the form block from marking a post, template, or template part as having unsaved changes the moment it loads.
 - Webhooks: Tighten webhook URL validation.
 
