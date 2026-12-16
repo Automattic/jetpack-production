@@ -440,6 +440,7 @@ __( "Name", "jetpack-monetize" );
 __( "Enter a name.", "jetpack-monetize" );
 __( "Let your audience know what they’ll get when they subscribe.", "jetpack-monetize" );
 __( "Paid newsletter tier", "jetpack-monetize" );
+__( "Saving this tier makes it live right away, and visitors will see it when they subscribe.", "jetpack-monetize" );
 __( "What subscribers get at this tier", "jetpack-monetize" );
 __( "e.g. Full archive access, community Q&A, and bonus newsletters", "jetpack-monetize" );
 __( "Optional. Shown to readers when they choose a paid tier. %1$d/%2$d characters; Markdown is supported.", "jetpack-monetize" );
