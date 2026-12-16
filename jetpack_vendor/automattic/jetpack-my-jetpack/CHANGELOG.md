@@ -23,6 +23,7 @@ This is an alpha version! The changes listed here are not final.
 - Features: Stop showing a Jetpack module's restriction beside Install or Activate for its standalone plugin, such as Search without a Search plan.
 - Overview: Show "Scan pending" instead of 0 under "Threats found" in the Protect item until the first scan finishes (behind the Overview v1 feature flag).
 - Overview: Show a banner about turning features on when no feature has a card yet, with the inactive Stats card below it for users who can view Stats on sites with the Jetpack or Stats plugin. Show an error with a Reload button when features can't be loaded.
+- Pricing: Show the introductory payment and renewal schedule on plan detail cards.
 - Record one page view per visit when the red bubble alerts fail to load.
 - Record only one page view when the notification alerts load again while the same tab is open.
 - Stats: Fix the Stats card's chart and metric cards for screen readers and keyboard users.

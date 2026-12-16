@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Pricing: Show the same discount percentage for Social and Pro as in My Jetpack.
 - Show a warning in the dashboard on private WordPress.com sites.
 
 ## [0.91.3] - 2026-12-10
