@@ -183,6 +183,8 @@ __( "Person name", "jetpack-seo" );
 __( "Your full name, as you want it to appear in search results. Leave blank to use your Site Title.", "jetpack-seo" );
 __( "Short bio", "jetpack-seo" );
 __( "A sentence or two about who you are and what you do. Leave blank to use your site Tagline.", "jetpack-seo" );
+__( "Person identifier (@id)", "jetpack-seo" );
+__( "Use the same URL on each site that represents you. Leave blank to use an identifier based on this site’s address.", "jetpack-seo" );
 __( "Person image", "jetpack-seo" );
 __( "A photo of you. Leave empty to use your Site Logo or Site Icon.", "jetpack-seo" );
 __( "Current person image", "jetpack-seo" );

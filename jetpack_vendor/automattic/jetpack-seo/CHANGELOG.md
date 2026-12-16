@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Add a check for whether a media file outside a post's Paid Content blocks is public.
+- Add an optional Person identifier that several sites can share.
 
 ### Changed
 - Update package dependencies.
