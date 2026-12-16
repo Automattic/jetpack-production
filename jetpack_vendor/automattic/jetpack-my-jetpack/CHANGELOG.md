@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Social: Compare Free, Social and Jetpack Pro in one table when Pro is available.
 - Update package dependencies.
 - VideoPress: the free plan now hosts 5 videos.
 
