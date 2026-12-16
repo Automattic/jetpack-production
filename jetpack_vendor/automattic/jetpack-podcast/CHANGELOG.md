@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Feed: Keep episodes whose audio sits outside a Paid Content block.
 - Podcast Episode block: Show the linked title, author link, soundbites, alternate files, people, and metadata links in the editor preview to match the front end, and omit empty people lists.
 
 ## [2.3.2] - 2026-12-11

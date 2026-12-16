@@ -5,9 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.16.2-alpha] - unreleased
+## [0.17.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
+
+### Added
+- Add a check for whether a media file outside a post's Paid Content blocks is public.
 
 ### Changed
 - Update package dependencies.
@@ -351,7 +354,7 @@ This is an alpha version! The changes listed here are not final.
 - Create a Settings screen with site visibility, post title structure, front-page description, and site verification. [#49256]
 - Scaffold the new `jetpack-seo` package and mount its admin page. [#49203]
 
-[0.16.2-alpha]: https://github.com/Automattic/jetpack-seo/compare/0.16.1...0.16.2-alpha
+[0.17.0-alpha]: https://github.com/Automattic/jetpack-seo/compare/0.16.1...0.17.0-alpha
 [0.16.1]: https://github.com/Automattic/jetpack-seo/compare/0.16.0...0.16.1
 [0.16.0]: https://github.com/Automattic/jetpack-seo/compare/0.15.1...0.16.0
 [0.15.1]: https://github.com/Automattic/jetpack-seo/compare/0.15.0...0.15.1

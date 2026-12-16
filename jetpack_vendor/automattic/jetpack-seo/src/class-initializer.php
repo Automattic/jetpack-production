@@ -22,7 +22,7 @@ class Initializer {
 	 *
 	 * @var string
 	 */
-	const PACKAGE_VERSION = '0.16.2-alpha';
+	const PACKAGE_VERSION = '0.17.0-alpha';
 
 	/**
 	 * Key under `window.JetpackScriptData` the React app reads its state from

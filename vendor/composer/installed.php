@@ -452,9 +452,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-podcast' => array(
-            'pretty_version' => '2.3.3-alpha.1797267417',
-            'version' => '2.3.3.0-alpha1797267417',
-            'reference' => '18b1ea388ed69462f77c2d9738b4fb56006097e9',
+            'pretty_version' => '2.3.3-alpha.1797430159',
+            'version' => '2.3.3.0-alpha1797430159',
+            'reference' => 'f68549070e5fb3486b5bfb0d52b5b5b7a9323cac',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-podcast',
             'aliases' => array(),
@@ -472,7 +472,7 @@
         'automattic/jetpack-post-media' => array(
             'pretty_version' => '0.3.7',
             'version' => '0.3.7.0',
-            'reference' => 'bdb04d2e81f873e20d1ed8e368bdc30cefe958a0',
+            'reference' => 'e217d51ca0bdbb3de09922ce036faa996ad0ce71',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-post-media',
             'aliases' => array(),
@@ -551,9 +551,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-seo' => array(
-            'pretty_version' => '0.16.2-alpha.1797277747',
-            'version' => '0.16.2.0-alpha1797277747',
-            'reference' => '981fccb5c840865257469d690a465c13b8d0cf4f',
+            'pretty_version' => '0.17.0-alpha.1797430159',
+            'version' => '0.17.0.0-alpha1797430159',
+            'reference' => '5d6688de4ca3b7ca24fac4a2a958afc0f86e5661',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-seo',
             'aliases' => array(),
@@ -607,7 +607,7 @@
         'automattic/jetpack-videopress' => array(
             'pretty_version' => '0.68.0-alpha.1797414928',
             'version' => '0.68.0.0-alpha1797414928',
-            'reference' => 'f1de1972930d6dccb5a94613be9a45c412d76371',
+            'reference' => '5d856ce55fe57ee147057e1f6ebf3b8b9852bc48',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-videopress',
             'aliases' => array(),
