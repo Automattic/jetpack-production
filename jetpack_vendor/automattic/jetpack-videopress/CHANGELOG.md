@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- VideoPress library: add Cancel for uploads that are queued or still sending. A cancelled upload stops and leaves the library.
+
 ### Changed
 - Explain on the video details page why a private video may have appeared after a plan change, and how to restore access.
 - Free plan: up to 5 videos; deleting one opens a slot. Update the dashboard limit, the upgrade copy and the editor upload error.

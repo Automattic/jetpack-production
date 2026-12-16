@@ -460,6 +460,7 @@ __( "Reset to site default", "jetpack-videopress-pkg" );
 __( "Edit details", "jetpack-videopress-pkg" );
 __( "Manage subtitles", "jetpack-videopress-pkg" );
 __( "Upload to VideoPress", "jetpack-videopress-pkg" );
+__( "Cancel upload", "jetpack-videopress-pkg" );
 __( "Details weren’t saved", "jetpack-videopress-pkg" );
 __( "Upload failed", "jetpack-videopress-pkg" );
 __( "Jetpack connection issue", "jetpack-videopress-pkg" );
