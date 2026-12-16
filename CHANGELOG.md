@@ -64,6 +64,7 @@ This is an alpha version! The changes listed here are not final.
 - JSON API: Fix a PHP warning when listing posts on sites with certain custom post types.
 - JSON API: Improve permission checks when updating a user.
 - Mailchimp, Instagram Gallery: Fix Disconnect in Settings → Writing doing nothing; it now opens WordPress.com.
+- Monetize: Explain on the Monetize page that only paid newsletter tiers unlock paid posts.
 - My Jetpack: Align the info icon with the text in the feature details note.
 - My Jetpack: Fix the Stats card's chart and metric cards for screen readers and keyboard users.
 - My Jetpack: Leave the notices you dismissed out of the Jetpack menu badge, and load notices faster.

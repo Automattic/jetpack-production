@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Payments: Explain in the Add a newsletter tier dialog that saving makes the tier live to visitors right away.
 - Update package dependencies.
 
+### Fixed
+- Payments: Explain on the Monetize page that only paid newsletter tiers unlock paid posts.
+
 ## [0.5.1] - 2026-12-11
 ### Changed
 - Stop adding an unused purchase token to the upgrade link. [#55947]
