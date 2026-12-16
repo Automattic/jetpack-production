@@ -28,6 +28,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Add settings for when the homepage subscribe overlay opens and how long it stays away once a reader has seen it, and record when it is shown, dismissed or used to subscribe.
 - Newsletter: Add settings to show the floating subscribe button only on posts in chosen categories, tags or other taxonomies, or everywhere except those posts, and record when it is clicked and when a reader subscribes through it.
 - Newsletter: Let creators keep the floating Subscribe button on the homepage, pages and archives when targeting posts by category, tag or other taxonomy.
+- Newsletter: Show "Edit rules" links by default for the subscription overlay, pop-up and floating button.
 - Newsletter: Show "Preview and edit" for the homepage overlay, pop-up and floating button as soon as they are ticked, without saving first.
 - Notifications: Enable the redesigned panel by default.
 - Podcast: Explain on the Pocket Casts row when show changes reach Pocket Casts and that there is no listing to claim.

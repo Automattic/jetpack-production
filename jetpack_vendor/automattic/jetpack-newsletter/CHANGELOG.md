@@ -11,15 +11,16 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Add a toggle under Comments to enable or disable the post-comment subscription pop-up.
-- Settings: Add an "Edit rules" dialog for the floating subscribe button, behind the `newsletter-form-rules` feature flag, which is off by default, and record when a form's rules are saved.
-- Settings: Add an "Edit rules" dialog for the homepage subscription overlay, behind the `newsletter-form-rules` feature flag, which is off by default.
+- Settings: Add an "Edit rules" dialog for the floating subscribe button and record when a form's rules are saved.
+- Settings: Add an "Edit rules" dialog for the homepage subscription overlay.
 - Settings: Add an option to keep the floating Subscribe button on the homepage, pages and archives when limiting it to selected posts.
-- Settings: Add the subscription pop-up to the "Edit rules" dialog, behind the `newsletter-form-rules` feature flag, which is off by default.
-- Settings: Let the Edit rules dialog include or exclude categories, tags and other taxonomies on posts, for forms that take them. No form uses it yet.
+- Settings: Add the subscription pop-up to the "Edit rules" dialog.
+- Settings: Let the subscription pop-up and floating button include or exclude posts by category, tag or other taxonomy.
 - Subscribers: Add an Imported filter, so you can find and remove only imported subscribers.
 
 ### Changed
 - Action Bar: Remove the duplicate subscription confirmation notice now handled by the confirmation toast.
+- Settings: Show "Edit rules" links by default for the subscription overlay, pop-up and floating button.
 - Settings: Show "Preview and edit" for the homepage overlay, pop-up and floating button as soon as they are ticked, opening it in a new tab while there are unsaved changes.
 - Subscribers: Simplify the CSV link in the bulk remove dialog, and give the notices above the subscriber list the page's side and top spacing.
 - Update package dependencies.
