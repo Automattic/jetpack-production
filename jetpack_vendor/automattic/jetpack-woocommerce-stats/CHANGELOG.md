@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Orders over time: Read from the site's report source, and show a field that source can't serve as unavailable instead of 0.
 - Reports: Answer a WordPress.com failure as a REST error, with its code, message and data.
+- Store performance: Show a metric the site's plan does not cover as locked, and keep the other metrics on screen.
 - Update package dependencies.
 
 ## [0.7.1] - 2026-12-10

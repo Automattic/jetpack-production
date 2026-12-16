@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 - Post highlights: Add AI bots and Other bots to the post page behind the AI tab feature flag, and let plugins add their own metrics through the `jetpack.premiumAnalytics.postHighlights.metrics` filter.
 - Record which tabs, report pages and detail pages readers open, and which widget rows they drill into or follow.
 - Report data policy: Let a dashboard section or a report page declare one when it registers.
+- Widgets toolkit: Let a metric of the metric tabs chart show a message in place of its data: an icon, a title, a badge, a description and an action.
 
 ### Changed
 - Point the Visitor consent notice's Learn more link at the visitor consent setup guide.
