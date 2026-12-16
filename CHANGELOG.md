@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - Admin menu: Draw a smaller Jetpack menu icon on WordPress 7.2 and later, so it sits better beside the new line icons, and center it vertically in the folded and mobile menus.
 
 ### Bug fixes
+- Carousel: Open galleries on a homepage built from a Front Page template when the site has no published posts.
 - Firewall: Create the block log table with the site's database charset and collation.
 - Forms: Keep the default rating or slider value while retyping the rating maximum or slider range, unless the new range no longer includes it.
 - Forms: Stop loading the full Forms editor in the block editor while the Forms feature is off.
