@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Abilities: Add update-form to change a form's title, status, fields, messages and notification email. Make get-form list only the fields visitors see, with their labels and choices, and return the form's messages and edit link.
 - Contact Form: record which check rejected a submission, so a blocked response can be told apart from a spam verdict.
+- Responses: Show notes on the single response page when notes are enabled.
 - Webhooks: Add the jetpack_forms_webhook_blocked_ip filter, so a site can allow a webhook URL that validation would otherwise skip.
 
 ### Changed
