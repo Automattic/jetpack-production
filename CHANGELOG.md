@@ -36,6 +36,7 @@ This is an alpha version! The changes listed here are not final.
 - Protect: Return to the Protect dashboard after connecting a WordPress.com account from its Downtime monitoring card.
 - Search: Add abilities that let AI agents read and change the Search settings.
 - Search: Describe the results by their sort order, instead of always as "popular", when the search box is empty. Products sorted by relevance are still shown as popular.
+- Search: Let a scoped Instant Search offer a wider scope when it finds nothing, for sites that configure one.
 - SEO: Add an optional Person identifier that several sites can share.
 - SEO: Add a Person image setting to Schema, used in place of the Site Logo or Site Icon.
 - Sharing: Let AI agents read and change the sharing buttons and Likes settings.

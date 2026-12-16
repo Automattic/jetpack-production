@@ -59,7 +59,7 @@
 		"automattic/jetpack-publicize": "^0.91.4-alpha",
 		"automattic/jetpack-redirect": "^4.0.1",
 		"automattic/jetpack-roles": "^4.0.1",
-		"automattic/jetpack-search": "^8.5.1-alpha",
+		"automattic/jetpack-search": "^8.6.0-alpha",
 		"automattic/jetpack-seo": "^0.17.0-alpha",
 		"automattic/jetpack-sharing-likes": "^0.6.6-alpha",
 		"automattic/jetpack-stats": "^0.27.2-alpha",
