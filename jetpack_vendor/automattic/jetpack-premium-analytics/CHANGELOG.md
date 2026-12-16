@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- AI tab: Hide the AI and bot traffic surfaces on sites that WordPress.com opts out with the stats-ai-tab-opt-out feature.
 - AI tab: Turn the tab on for sites that WordPress.com grants the stats-ai-tab feature, so a beta list can be kept on WordPress.com.
 - Post highlights: Add AI bots and Other bots to the post page behind the AI tab feature flag, and let plugins add their own metrics through the `jetpack.premiumAnalytics.postHighlights.metrics` filter.
 - Record which tabs, report pages and detail pages readers open, and which widget rows they drill into or follow.
