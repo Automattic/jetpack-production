@@ -81,6 +81,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Explain that the subscription forms under "Homepage and posts" can only be edited with a block theme.
 - Newsletter: Link dashboard widget subscriber counts to the Subscribers management page instead of Subscriber Stats.
 - Newsletter: Open Plans for the current site when upgrading from subscription form rules.
+- Newsletter: Respect the "Email new posts to subscribers by default" setting in the editor on WordPress.com.
 - Newsletter: Show an error instead of a success message when a test email is requested for a post that can't be found.
 - Newsletter: Stop search engines from indexing the email link redirect page.
 - Newsletter: Stop the email design editor from requesting personalization tags and templates the site cannot provide.
