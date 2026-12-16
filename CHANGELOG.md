@@ -43,6 +43,7 @@ This is an alpha version! The changes listed here are not final.
 - Top Posts block: Add filters to exclude posts by category or tag, filter the list of posts, and hook into each item's output.
 
 ### Improved compatibility
+- Admin menu: Draw a smaller Jetpack menu icon on WordPress 7.2 and later, so it sits better beside the new line icons, and center it vertically in the folded and mobile menus.
 - General: Update minimum WordPress version to 7.1, tested up to 7.2.
 
 ### Bug fixes
