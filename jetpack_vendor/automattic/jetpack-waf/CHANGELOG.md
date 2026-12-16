@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update Phan baseline.
 
+### Fixed
+- WAF: Create the block log table with the site's database charset and collation.
+
 ## [0.33.0] - 2026-12-09
 ### Changed
 - Multisite: Use each network's main site's allow list for logins on every site in a multisite network.

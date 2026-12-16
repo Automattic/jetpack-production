@@ -614,9 +614,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-waf' => array(
-            'pretty_version' => '0.33.1-alpha.1797020856',
-            'version' => '0.33.1.0-alpha1797020856',
-            'reference' => '300fb85ba5202f82b83fd5095fc510b456131072',
+            'pretty_version' => '0.33.1-alpha.1797443415',
+            'version' => '0.33.1.0-alpha1797443415',
+            'reference' => '00a978804883e113413769aad2579e7b273bb386',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-waf',
             'aliases' => array(),
