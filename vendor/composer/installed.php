@@ -560,9 +560,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-sharing-likes' => array(
-            'pretty_version' => '0.6.6-alpha.1797267417',
-            'version' => '0.6.6.0-alpha1797267417',
-            'reference' => '999e3e0cb3d62737b6e60384af46a18805da555a',
+            'pretty_version' => '0.6.6-alpha.1797438098',
+            'version' => '0.6.6.0-alpha1797438098',
+            'reference' => '24e7a58727d39f3e0c259abbb7369c3bae79a5e7',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-sharing-likes',
             'aliases' => array(),

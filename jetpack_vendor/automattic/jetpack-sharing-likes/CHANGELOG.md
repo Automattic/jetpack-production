@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Update dependencies.
 - Update package dependencies.
 
+### Fixed
+- Settings: Fix the Sharing settings screen showing a blank page.
+
 ## [0.6.5] - 2026-12-07
 ### Changed
 - Update dependencies. [#55644]
