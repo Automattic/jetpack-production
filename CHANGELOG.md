@@ -10,6 +10,7 @@ This is an alpha version! The changes listed here are not final.
 - Abilities: Let AI agents list the site's Jetpack products and their status.
 - Agents Manager: Respect the setting that turns off its site tools for AI agents in your browser. When the setting can't be read, the site tools stay off.
 - AI Assistant: Add Greek (`el`) to supported translate languages.
+- Blaze: Load the Blaze Ads dashboard from Jetpack itself instead of WordPress.com.
 - Carousel: Let AI agents read and change the carousel background color, photo metadata and comments settings.
 - Comments: Let AI agents read and change the comment form greeting and blocks setting.
 - Connection: Let any connected administrator transfer connection ownership, not only the current owner.

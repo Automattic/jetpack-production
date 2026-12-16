@@ -1,0 +1,1 @@
+<?php return array('dependencies' => array(), 'version' => 'c7f959eab8b4f5da5310');
