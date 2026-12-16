@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Sync: Add the subheadline and newspack_post_subtitle post meta keys to the allowlist.
+- Sync: Add the woocommerce_store_id option to the WooCommerce options allowlist.
 - Sync the wpcom_subscription_emails_only_track_if_allowed option.
 
 ### Fixed
