@@ -14,6 +14,9 @@ This is an alpha version! The changes listed here are not final.
 - Sync: Add the woocommerce_store_id option to the WooCommerce options allowlist.
 - Sync the wpcom_subscription_emails_only_track_if_allowed option.
 
+### Changed
+- Sync: Add more taxonomies to the default taxonomies blacklist.
+
 ### Fixed
 - Sync the site's configured language as its locale, not the language a multilingual plugin picks for the current request, and compare user locales against it.
 
