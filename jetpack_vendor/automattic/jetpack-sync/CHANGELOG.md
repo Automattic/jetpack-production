@@ -5,20 +5,17 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [5.9.0-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [5.9.0] - 2026-12-16
 ### Added
-- Sync: Add the subheadline and newspack_post_subtitle post meta keys to the allowlist.
-- Sync: Add the woocommerce_store_id option to the WooCommerce options allowlist.
-- Sync the wpcom_subscription_emails_only_track_if_allowed option.
+- Sync: Add the subheadline and newspack_post_subtitle post meta keys to the allowlist. [#56133]
+- Sync: Add the woocommerce_store_id option to the WooCommerce options allowlist. [#56221]
+- Sync the wpcom_subscription_emails_only_track_if_allowed option. [#56132]
 
 ### Changed
-- Sync: Add more taxonomies to the default taxonomies blacklist.
+- Sync: Add more taxonomies to the default taxonomies blacklist. [#56256]
 
 ### Fixed
-- Sync the site's configured language as its locale, not the language a multilingual plugin picks for the current request, and compare user locales against it.
+- Sync the site's configured language as its locale, not the language a multilingual plugin picks for the current request, and compare user locales against it. [#56121]
 
 ## [5.8.0] - 2026-12-10
 ### Fixed
@@ -1951,7 +1948,7 @@ This is an alpha version! The changes listed here are not final.
 
 - Packages: Move sync to a classmapped package
 
-[5.9.0-alpha]: https://github.com/Automattic/jetpack-sync/compare/v5.8.0...v5.9.0-alpha
+[5.9.0]: https://github.com/Automattic/jetpack-sync/compare/v5.8.0...v5.9.0
 [5.8.0]: https://github.com/Automattic/jetpack-sync/compare/v5.7.4...v5.8.0
 [5.7.4]: https://github.com/Automattic/jetpack-sync/compare/v5.7.3...v5.7.4
 [5.7.3]: https://github.com/Automattic/jetpack-sync/compare/v5.7.2...v5.7.3

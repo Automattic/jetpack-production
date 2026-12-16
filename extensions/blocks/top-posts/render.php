@@ -75,7 +75,7 @@ function load_assets_implementation( $attributes ) {
 		 *
 		 * @module stats
 		 *
-		 * @since 16.6-a.0
+		 * @since 16.5.1
 		 *
 		 * @param string $permalink Post permalink.
 		 * @param array  $item      Information about the post.
@@ -90,7 +90,7 @@ function load_assets_implementation( $attributes ) {
 		 *
 		 * @module stats
 		 *
-		 * @since 16.6-a.0
+		 * @since 16.5.1
 		 *
 		 * @param int   $post_id    Post ID.
 		 * @param array $item       Information about the post.
@@ -132,7 +132,7 @@ function load_assets_implementation( $attributes ) {
 		 *
 		 * @module stats
 		 *
-		 * @since 16.6-a.0
+		 * @since 16.5.1
 		 *
 		 * @param int   $post_id    Post ID.
 		 * @param array $item       Information about the post.

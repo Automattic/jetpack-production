@@ -5,13 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.15.5-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.15.5] - 2026-12-16
 ### Changed
-- Update dependencies.
-- Update package dependencies.
+- Update dependencies. [#56045]
+- Update package dependencies. [#55217]
 
 ## [0.15.4] - 2026-12-10
 ### Fixed
@@ -507,7 +504,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Simple Payments: Move Simple Payments block to PayPal Payments package. [#43413]
 
-[0.15.5-alpha]: https://github.com/Automattic/jetpack-paypal-payments/compare/v0.15.4...v0.15.5-alpha
+[0.15.5]: https://github.com/Automattic/jetpack-paypal-payments/compare/v0.15.4...v0.15.5
 [0.15.4]: https://github.com/Automattic/jetpack-paypal-payments/compare/v0.15.3...v0.15.4
 [0.15.3]: https://github.com/Automattic/jetpack-paypal-payments/compare/v0.15.2...v0.15.3
 [0.15.2]: https://github.com/Automattic/jetpack-paypal-payments/compare/v0.15.1...v0.15.2
