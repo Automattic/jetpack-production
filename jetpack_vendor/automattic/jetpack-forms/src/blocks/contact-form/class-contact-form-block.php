@@ -1184,7 +1184,7 @@ class Contact_Form_Block {
 	/**
 	 * Loads the placeholder-only Form block used while the Forms module is off.
 	 *
-	 * @since 8.6.0-alpha
+	 * @since 8.6.1-alpha
 	 */
 	public static function load_inactive_editor_script() {
 		if ( ! self::can_manage_block() ) {

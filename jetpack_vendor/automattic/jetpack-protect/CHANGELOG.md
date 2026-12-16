@@ -5,12 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.7.6-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.7.6] - 2026-12-16
 ### Changed
-- Update package dependencies.
+- Update package dependencies. [#55217]
 
 ## [0.7.5] - 2026-12-10
 ### Changed
@@ -182,7 +179,7 @@ This is an alpha version! The changes listed here are not final.
 - Initial version. [#53298]
 - Protect dashboard: Add a Scan history tab for sites with Jetpack Scan, show threat actions on row hover, and offer to delete unused plugins and themes that have threats. [#53196]
 
-[0.7.6-alpha]: https://github.com/Automattic/jetpack-protect/compare/v0.7.5...v0.7.6-alpha
+[0.7.6]: https://github.com/Automattic/jetpack-protect/compare/v0.7.5...v0.7.6
 [0.7.5]: https://github.com/Automattic/jetpack-protect/compare/v0.7.4...v0.7.5
 [0.7.4]: https://github.com/Automattic/jetpack-protect/compare/v0.7.3...v0.7.4
 [0.7.3]: https://github.com/Automattic/jetpack-protect/compare/v0.7.2...v0.7.3

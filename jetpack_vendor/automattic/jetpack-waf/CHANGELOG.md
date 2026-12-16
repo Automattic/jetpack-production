@@ -5,15 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.33.1-alpha] - unreleased
+## [0.33.2-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
 
-### Changed
-- Update Phan baseline.
-
 ### Fixed
 - WAF: Create the block log table with the site's database charset and collation.
+
+## [0.33.1] - 2026-12-16
+### Changed
+- Update Phan baseline. [#55968]
 
 ## [0.33.0] - 2026-12-09
 ### Changed
@@ -644,7 +645,8 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Core: do not ship .phpcs.dir.xml in production builds.
 
-[0.33.1-alpha]: https://github.com/Automattic/jetpack-waf/compare/v0.33.0...v0.33.1-alpha
+[0.33.2-alpha]: https://github.com/Automattic/jetpack-waf/compare/v0.33.1...v0.33.2-alpha
+[0.33.1]: https://github.com/Automattic/jetpack-waf/compare/v0.33.0...v0.33.1
 [0.33.0]: https://github.com/Automattic/jetpack-waf/compare/v0.32.2...v0.33.0
 [0.32.2]: https://github.com/Automattic/jetpack-waf/compare/v0.32.1...v0.32.2
 [0.32.1]: https://github.com/Automattic/jetpack-waf/compare/v0.32.0...v0.32.1

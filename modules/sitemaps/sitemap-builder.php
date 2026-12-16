@@ -1500,7 +1500,7 @@ class Jetpack_Sitemap_Builder { // phpcs:ignore Generic.Files.OneObjectStructure
 	/**
 	 * Whether a media item is attached to a post whose body is withheld from visitors.
 	 *
-	 * @since 16.6-a.0
+	 * @since 16.5.1
 	 *
 	 * @param WP_Post $post The attachment.
 	 * @return bool

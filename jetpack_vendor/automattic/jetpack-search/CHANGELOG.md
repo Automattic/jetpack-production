@@ -12,10 +12,11 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Instant Search: Let a group static filter offer a wider search scope when a scoped search finds nothing.
 
+## [8.5.1] - 2026-12-16
 ### Changed
-- Instant Search: Describe the results by their sort order, instead of always as "popular", when the search box is empty. Products sorted by relevance are still shown as popular.
-- Update dependencies.
-- Update package dependencies.
+- Instant Search: Describe the results by their sort order, instead of always as "popular", when the search box is empty. Products sorted by relevance are still shown as popular. [#55984]
+- Update dependencies. [#56045]
+- Update package dependencies. [#55217]
 
 ## [8.5.0] - 2026-12-10
 ### Added
@@ -2046,7 +2047,8 @@ This is an alpha version! The changes listed here are not final.
 - Updated package dependencies.
 - Update PHPUnit configs to include just what needs coverage rather than include everything then try to exclude stuff that doesn't.
 
-[8.6.0-alpha]: https://github.com/Automattic/jetpack-search/compare/v8.5.0...v8.6.0-alpha
+[8.6.0-alpha]: https://github.com/Automattic/jetpack-search/compare/v8.5.1...v8.6.0-alpha
+[8.5.1]: https://github.com/Automattic/jetpack-search/compare/v8.5.0...v8.5.1
 [8.5.0]: https://github.com/Automattic/jetpack-search/compare/v8.4.7...v8.5.0
 [8.4.7]: https://github.com/Automattic/jetpack-search/compare/v8.4.6...v8.4.7
 [8.4.6]: https://github.com/Automattic/jetpack-search/compare/v8.4.5...v8.4.6

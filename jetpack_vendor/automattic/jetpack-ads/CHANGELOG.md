@@ -5,12 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.1.13-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.1.13] - 2026-12-16
 ### Changed
-- Update package dependencies.
+- Update package dependencies. [#55217]
 
 ## [0.1.12] - 2026-12-07
 ### Changed
@@ -76,7 +73,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Register the Ads section and its widget types on the Premium Analytics dashboard. [#52635]
 
-[0.1.13-alpha]: https://github.com/Automattic/jetpack-ads/compare/v0.1.12...v0.1.13-alpha
+[0.1.13]: https://github.com/Automattic/jetpack-ads/compare/v0.1.12...v0.1.13
 [0.1.12]: https://github.com/Automattic/jetpack-ads/compare/v0.1.11...v0.1.12
 [0.1.11]: https://github.com/Automattic/jetpack-ads/compare/v0.1.10...v0.1.11
 [0.1.10]: https://github.com/Automattic/jetpack-ads/compare/v0.1.9...v0.1.10
