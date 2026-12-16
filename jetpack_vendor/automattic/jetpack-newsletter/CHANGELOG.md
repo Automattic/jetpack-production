@@ -25,6 +25,7 @@ This is an alpha version! The changes listed here are not final.
 - Update package dependencies.
 
 ### Fixed
+- Settings: Clarify how to clear category and tag rules for the subscription pop-up and floating button.
 - Settings: Distinguish categories with the same name in subscription pop-up and floating button rules.
 - Settings: Explain that the subscription forms under "Homepage and posts" can only be edited with a block theme.
 - Settings: Open Plans for the current site when upgrading from subscription form rules.
