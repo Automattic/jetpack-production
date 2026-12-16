@@ -87,6 +87,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Add a button to connect your WordPress.com account on the Email Design screen when it is not connected yet.
 - Newsletter: Distinguish categories with the same name in subscription pop-up and floating button rules.
 - Newsletter: Explain that the subscription forms under "Homepage and posts" can only be edited with a block theme.
+- Newsletter: Keep paragraph breaks in Classic Editor posts when the end-of-post Subscribe block is enabled on classic themes.
 - Newsletter: Keep the subscription pop-up and floating button off unrelated posts when the last included category or tag is deleted. Choose “All categories” or “All tags” to clear a restriction.
 - Newsletter: Link dashboard widget subscriber counts to the Subscribers management page instead of Subscriber Stats.
 - Newsletter: Open Plans for the current site when upgrading from subscription form rules.
