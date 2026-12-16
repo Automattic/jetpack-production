@@ -77,6 +77,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Fix the Stats card's chart and metric cards for screen readers and keyboard users.
 - My Jetpack: Leave the notices you dismissed out of the Jetpack menu badge, and load notices faster.
 - My Jetpack: Show a banner about turning features on when no feature has an Overview card yet, with the inactive Stats card below it for users who can view Stats. Show an error with a Reload button when features can't be loaded.
+- My Jetpack: Show an Upgrade link for Ads when a WordPress.com plan does not include it.
 - My Jetpack: Show consistent discount percentages and billing periods when comparing upgrade offers.
 - My Jetpack: Show features switched on another Jetpack page, such as Search, when returning to My Jetpack.
 - My Jetpack: Show Jetpack AI in Features when searching for MCP, ChatGPT, or Claude.
