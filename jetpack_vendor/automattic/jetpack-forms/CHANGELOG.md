@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Abilities: Add update-form to change a form's title, status, fields, messages and notification email. Make get-form list only the fields visitors see, with their labels and choices, and return the form's messages and edit link.
+- Contact Form: record which check rejected a submission, so a blocked response can be told apart from a spam verdict.
 - Webhooks: Add the jetpack_forms_webhook_blocked_ip filter, so a site can allow a webhook URL that validation would otherwise skip.
 
 ### Changed
@@ -18,6 +19,7 @@ This is an alpha version! The changes listed here are not final.
 - Update Phan suppressions for WP 7.2.
 
 ### Fixed
+- Contact Form: record Tracks events for submissions from logged-out visitors, which were previously dropped.
 - Load only a small activation placeholder for the Form block in the editor while the Forms feature is off, instead of the full Forms editor.
 - Stop the form block from marking a post, template, or template part as having unsaved changes the moment it loads.
 - Webhooks: Tighten webhook URL validation.
