@@ -8,6 +8,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Enhancements
 - Blaze: Load the Blaze Ads dashboard from Jetpack itself instead of WordPress.com.
+- Newsletter: Allow administrators to manage paywall rules through the settings APIs.
 - Newsletter: Show "Edit rules" links by default for the subscription overlay, pop-up and floating button.
 - Podcast: Add a setting to redirect your podcast feed to a new host.
 - Protect: Add abilities that let AI agents check scan results, list threats, start a scan, and ignore or unignore threats.
