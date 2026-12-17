@@ -32,6 +32,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Keep paragraph breaks in Classic Editor posts when the end-of-post Subscribe block is enabled on classic themes.
 - Newsletter: Keep the subscription pop-up and floating button off unrelated posts when the last included category or tag is deleted. Choose “All categories” or “All tags” to clear a restriction.
 - Newsletter: Respect the "Email new posts to subscribers by default" setting in the editor on WordPress.com.
+- Paid Content block: Open in Subscriber View by default and visually distinguish Guest View with a header bar and border in the editor.
 - PayPal Payment Buttons: Fix the editor on WordPress.com Simple sites and show the previous editor while PayPal is unavailable.
 - Protect: Show a threat as fixed in the report opened from an alert email, instead of as no longer detected.
 - Shortcodes: Give the Google Maps embed an accessible title, and keep a title set on a pasted Google Maps iframe.
