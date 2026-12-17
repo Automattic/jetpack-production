@@ -787,6 +787,7 @@ return array(
     'Automattic\\Jetpack\\Waf\\Waf_Operators' => $baseDir . '/jetpack_vendor/automattic/jetpack-waf/src/class-waf-operators.php',
     'Automattic\\Jetpack\\Waf\\Waf_Request' => $baseDir . '/jetpack_vendor/automattic/jetpack-waf/src/class-waf-request.php',
     'Automattic\\Jetpack\\Waf\\Waf_Rules_Manager' => $baseDir . '/jetpack_vendor/automattic/jetpack-waf/src/class-waf-rules-manager.php',
+    'Automattic\\Jetpack\\Waf\\Waf_Rules_Validator' => $baseDir . '/jetpack_vendor/automattic/jetpack-waf/src/class-waf-rules-validator.php',
     'Automattic\\Jetpack\\Waf\\Waf_Runner' => $baseDir . '/jetpack_vendor/automattic/jetpack-waf/src/class-waf-runner.php',
     'Automattic\\Jetpack\\Waf\\Waf_Runtime' => $baseDir . '/jetpack_vendor/automattic/jetpack-waf/src/class-waf-runtime.php',
     'Automattic\\Jetpack\\Waf\\Waf_Self_Check' => $baseDir . '/jetpack_vendor/automattic/jetpack-waf/src/class-waf-self-check.php',
