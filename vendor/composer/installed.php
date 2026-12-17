@@ -67,7 +67,7 @@
         'automattic/jetpack-ads' => array(
             'pretty_version' => '0.1.13',
             'version' => '0.1.13.0',
-            'reference' => '8f337b08844894c1f8eea3d93f18872d5f6e048e',
+            'reference' => '30b29b2cc8c6d6e8885bc7a3ea96236f6209913d',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-ads',
             'aliases' => array(),
@@ -479,9 +479,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-premium-analytics' => array(
-            'pretty_version' => '0.22.0',
-            'version' => '0.22.0.0',
-            'reference' => 'd52fc6b0a49c3ffdf2f1792b0ee07c795396928d',
+            'pretty_version' => '0.23.0-alpha.1797501446',
+            'version' => '0.23.0.0-alpha1797501446',
+            'reference' => 'b5be75b69c9b863b473cf1f46b9394c900b38995',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-premium-analytics',
             'aliases' => array(),
@@ -625,7 +625,7 @@
         'automattic/jetpack-woocommerce-stats' => array(
             'pretty_version' => '0.8.0',
             'version' => '0.8.0.0',
-            'reference' => '8c885d51fc57ddb005f04f0f08c70411e6d47687',
+            'reference' => '8b2966d4fe32ee6743645a53a2360cf1bf496835',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-woocommerce-stats',
             'aliases' => array(),

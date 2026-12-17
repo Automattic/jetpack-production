@@ -246,6 +246,7 @@ __( "Tags & categories", "jetpack-premium-analytics-pkg" );
 __( "Videos", "jetpack-premium-analytics-pkg" );
 __( "All UTM values", "jetpack-premium-analytics-pkg" );
 __( "Referrers", "jetpack-premium-analytics-pkg" );
+__( "Upgrade", "jetpack-premium-analytics-pkg" );
 __( "Date range", "jetpack-premium-analytics-pkg" );
 __( "We couldn't load this page. Please try again in a moment.", "jetpack-premium-analytics-pkg" );
 __( "We couldn't find what you were looking for.", "jetpack-premium-analytics-pkg" );

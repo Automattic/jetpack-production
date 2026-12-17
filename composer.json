@@ -54,7 +54,7 @@
 		"automattic/jetpack-podcast": "^2.3.3",
 		"automattic/jetpack-post-list": "^0.10.16",
 		"automattic/jetpack-post-media": "^0.3.8",
-		"automattic/jetpack-premium-analytics": "^0.22.0",
+		"automattic/jetpack-premium-analytics": "^0.23.0-alpha",
 		"automattic/jetpack-protect": "^0.8.0-alpha",
 		"automattic/jetpack-publicize": "^0.91.4",
 		"automattic/jetpack-redirect": "^4.0.1",
