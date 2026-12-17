@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Add abilities that let AI agents check the site's scan results, list threats, start a scan, and ignore or unignore threats.
 
+### Fixed
+- Scan: Show a threat from an alert email as fixed in the report after Scan gives it a new ID.
+
 ## [0.7.6] - 2026-12-16
 ### Changed
 - Update package dependencies. [#55217]
