@@ -105,6 +105,7 @@ __( "Playlists", "jetpack-videopress-pkg" );
 __( "Stats", "jetpack-videopress-pkg" );
 __( "Settings", "jetpack-videopress-pkg" );
 __( "You’ve reached the free plan’s 5-video limit. Delete a video or upgrade to upload more.", "jetpack-videopress-pkg" );
+__( "VideoPress isn’t included in your plan. Upgrade to add videos.", "jetpack-videopress-pkg" );
 __( "Only video files can be uploaded.", "jetpack-videopress-pkg" );
 __( "Upgrade", "jetpack-videopress-pkg" );
 _n( "%d video wasn’t uploaded because it exceeds your plan’s limit.", "%d videos weren’t uploaded because they exceed your plan’s limit.", 1, "jetpack-videopress-pkg" );

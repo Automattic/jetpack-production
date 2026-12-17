@@ -231,6 +231,7 @@ __( "Manage subtitles", "jetpack-videopress-pkg" );
 __( "Download file", "jetpack-videopress-pkg" );
 __( "Conversion failed. Delete this video and upload it again.", "jetpack-videopress-pkg" );
 __( "You’ve reached the free plan’s 5-video limit. Delete a video or upgrade to upload more.", "jetpack-videopress-pkg" );
+__( "VideoPress isn’t included in your plan. Upgrade to add videos.", "jetpack-videopress-pkg" );
 __( "You’re on the free plan, which includes 5 videos. Delete one to open a slot, or upgrade for more storage and unlimited uploads.", "jetpack-videopress-pkg" );
 __( "You also have an unused Jetpack license.", "jetpack-videopress-pkg" );
 __( "Activate license", "jetpack-videopress-pkg" );

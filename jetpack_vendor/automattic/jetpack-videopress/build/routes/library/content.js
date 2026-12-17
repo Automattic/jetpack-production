@@ -435,6 +435,7 @@ __( "Playlists", "jetpack-videopress-pkg" );
 __( "Stats", "jetpack-videopress-pkg" );
 __( "Settings", "jetpack-videopress-pkg" );
 __( "You’ve reached the free plan’s 5-video limit. Delete a video or upgrade to upload more.", "jetpack-videopress-pkg" );
+__( "VideoPress isn’t included in your plan. Upgrade to add videos.", "jetpack-videopress-pkg" );
 __( "Only video files can be uploaded.", "jetpack-videopress-pkg" );
 __( "That video format can’t be uploaded. Convert your video to MP4 or MOV, then try again.", "jetpack-videopress-pkg" );
 __( "%s files can’t be uploaded. Convert your video to MP4 or MOV, then try again.", "jetpack-videopress-pkg" );

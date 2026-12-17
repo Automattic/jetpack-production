@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Save a video's rating on the site when its details had no rating before.
+- VideoPress: Refuse uploads on WoA plans without VideoPress with the plan copy, not the free-plan limit.
 
 ## [0.68.0] - 2026-12-16
 ### Added
