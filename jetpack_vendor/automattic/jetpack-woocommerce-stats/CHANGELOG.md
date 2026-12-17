@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Orders widgets: Read Net sales, Gross sales and Total sales over time, Average order value, Average items per order and Total returns from the site's report source, and show data that source can't serve as unavailable instead of 0.
+- Reports: Name why the site cannot offer a report's data in the error, under `refusal`.
 
 ## [0.8.0] - 2026-12-16
 ### Changed

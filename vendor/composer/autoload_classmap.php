@@ -810,6 +810,7 @@ return array(
     'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Report_Handler' => $baseDir . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/interface-report-handler.php',
     'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Report_Provider' => $baseDir . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/interface-report-provider.php',
     'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Report_Readiness' => $baseDir . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/interface-report-readiness.php',
+    'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Report_Refusal' => $baseDir . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/class-report-refusal.php',
     'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Report_Registry' => $baseDir . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/class-report-registry.php',
     'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Report_Request' => $baseDir . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/class-report-request.php',
     'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Report_Support' => $baseDir . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/interface-report-support.php',
