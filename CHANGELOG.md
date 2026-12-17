@@ -34,6 +34,9 @@ This is an alpha version! The changes listed here are not final.
 - Shortcodes: Give the Google Maps embed an accessible title, and keep a title set on a pasted Google Maps iframe.
 - VideoPress: Save a video's rating on the site when its details had no rating before.
 
+### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
+- Comments API: Include WordPress.com user ID and login for synced Jetpack comments when author_wpcom_data is requested on WordPress.com.
+
 ## 16.5.1-beta - 2026-12-16
 ### Enhancements
 - Abilities: Let AI agents list the site's Jetpack products and their status. [#55826]
