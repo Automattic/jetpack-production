@@ -5,14 +5,15 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [6.23.5-alpha] - unreleased
+## [6.23.6-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
 
+## [6.23.5] - 2026-12-17
 ### Fixed
-- Features: Show an Upgrade link for Ads when a WordPress.com plan does not include it.
-- Offline mode: Stop Backup's manage link and the Monitor notification setting from contacting WordPress.com.
-- Pricing: Show consistent discounts and billing periods across product cards and plan comparisons.
+- Features: Show an Upgrade link for Ads when a WordPress.com plan does not include it. [#56261]
+- Offline mode: Stop Backup's manage link and the Monitor notification setting from contacting WordPress.com. [#56197]
+- Pricing: Show consistent discounts and billing periods across product cards and plan comparisons. [#56254]
 
 ## [6.23.4] - 2026-12-16
 ### Changed
@@ -3471,7 +3472,8 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Created package
 
-[6.23.5-alpha]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.4...6.23.5-alpha
+[6.23.6-alpha]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.5...6.23.6-alpha
+[6.23.5]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.4...6.23.5
 [6.23.4]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.3...6.23.4
 [6.23.3]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.2...6.23.3
 [6.23.2]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.1...6.23.2
