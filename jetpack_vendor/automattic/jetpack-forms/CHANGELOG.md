@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 - Responses: Show notes on the single response page when notes are enabled.
 
 ### Fixed
+- Add the standard gap above the form's link in newsletter emails.
 - Contact Form: record Tracks events for submissions from logged-out visitors, which were previously dropped.
 - Form block: Line up the "Submit a form." link with the rest of the content in newsletter emails.
 - Forms: Keep the default rating or slider value while retyping the rating maximum or slider range, unless the new range no longer includes it.
