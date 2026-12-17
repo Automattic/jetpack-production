@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Bug fixes
 - Carousel: Open galleries on a homepage built from a Front Page template when the site has no published posts.
+- External Media: Show a download error when a photo can't be downloaded from Google Photos, instead of saying the file type is not allowed.
 - Firewall: Create the block log table with the site's database charset and collation.
 - Forms: Keep the default rating or slider value while retyping the rating maximum or slider range, unless the new range no longer includes it.
 - Forms: Stop loading the full Forms editor in the block editor while the Forms feature is off.
