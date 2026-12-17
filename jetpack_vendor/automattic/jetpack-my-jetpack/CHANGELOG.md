@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Features: Show an Upgrade link for Ads when a WordPress.com plan does not include it.
+- Offline mode: Stop Backup's manage link and the Monitor notification setting from contacting WordPress.com.
 
 ## [6.23.4] - 2026-12-16
 ### Changed
