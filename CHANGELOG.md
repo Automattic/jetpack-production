@@ -9,6 +9,7 @@ This is an alpha version! The changes listed here are not final.
 ### Enhancements
 - Blaze: Load the Blaze Ads dashboard from Jetpack itself instead of WordPress.com.
 - Newsletter: Show "Edit rules" links by default for the subscription overlay, pop-up and floating button.
+- Protect: Add abilities that let AI agents check scan results, list threats, start a scan, and ignore or unignore threats.
 - Search: Let a scoped Instant Search offer a wider scope when it finds nothing, for sites that configure one.
 - SEO: Add an optional Person identifier that several sites can share.
 - Site Chat: Add the jetpack_site_chat_display_config filter so sites can customize the chat heading.

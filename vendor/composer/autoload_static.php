@@ -476,6 +476,7 @@ class ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_6_a_0
         'Automattic\\Jetpack\\PremiumAnalytics\\Sync\\Sync_Status_Tracker' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/Sync/class-sync-status-tracker.php',
         'Automattic\\Jetpack\\PremiumAnalytics\\Widget_Type' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/class-widget-type.php',
         'Automattic\\Jetpack\\PremiumAnalytics\\Widget_Type_Registry' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/class-widget-type-registry.php',
+        'Automattic\\Jetpack\\Protect\\Abilities\\Protect_Abilities' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-protect/src/abilities/class-protect-abilities.php',
         'Automattic\\Jetpack\\Protect\\Dashboard' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-protect/src/class-dashboard.php',
         'Automattic\\Jetpack\\Protect\\Dashboard_Section' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-protect/src/interface-dashboard-section.php',
         'Automattic\\Jetpack\\Protect\\Dashboard_Threats' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-protect/src/class-dashboard-threats.php',

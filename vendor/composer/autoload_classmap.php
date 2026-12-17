@@ -444,6 +444,7 @@ return array(
     'Automattic\\Jetpack\\PremiumAnalytics\\Sync\\Sync_Status_Tracker' => $baseDir . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/Sync/class-sync-status-tracker.php',
     'Automattic\\Jetpack\\PremiumAnalytics\\Widget_Type' => $baseDir . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/class-widget-type.php',
     'Automattic\\Jetpack\\PremiumAnalytics\\Widget_Type_Registry' => $baseDir . '/jetpack_vendor/automattic/jetpack-premium-analytics/src/class-widget-type-registry.php',
+    'Automattic\\Jetpack\\Protect\\Abilities\\Protect_Abilities' => $baseDir . '/jetpack_vendor/automattic/jetpack-protect/src/abilities/class-protect-abilities.php',
     'Automattic\\Jetpack\\Protect\\Dashboard' => $baseDir . '/jetpack_vendor/automattic/jetpack-protect/src/class-dashboard.php',
     'Automattic\\Jetpack\\Protect\\Dashboard_Section' => $baseDir . '/jetpack_vendor/automattic/jetpack-protect/src/interface-dashboard-section.php',
     'Automattic\\Jetpack\\Protect\\Dashboard_Threats' => $baseDir . '/jetpack_vendor/automattic/jetpack-protect/src/class-dashboard-threats.php',
