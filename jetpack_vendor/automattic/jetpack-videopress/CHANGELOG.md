@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - Pricing: Show the same discount percentage as the upgrade screen in My Jetpack.
 - Save a video's rating on the site when its details had no rating before.
+- Video block: Only show the "finish your video upload" notice when someone tries to save or publish during an upload, and stop "Save draft" from saving the post before the video is uploaded.
 - VideoPress: Refuse uploads on WoA plans without VideoPress with the plan copy, not the free-plan limit.
 
 ## [0.68.0] - 2026-12-16
