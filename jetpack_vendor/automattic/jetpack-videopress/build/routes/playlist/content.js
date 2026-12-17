@@ -297,8 +297,6 @@ __( "This site is already connected to WordPress.com, but your account isn’t. 
 __( "VideoPress needs a connection to WordPress.com before you can upload and manage your videos.", "jetpack-videopress-pkg" );
 __( "Checkout could not start. Please try again.", "jetpack-videopress-pkg" );
 __( "An error occurred. Please try again.", "jetpack-videopress-pkg" );
-__( "%1$s%% off", "jetpack-videopress-pkg" );
-__( "/month, billed yearly", "jetpack-videopress-pkg" );
 __( "Get VideoPress", "jetpack-videopress-pkg" );
 __( "Start for free", "jetpack-videopress-pkg" );
 __( "Upload 5 videos", "jetpack-videopress-pkg" );

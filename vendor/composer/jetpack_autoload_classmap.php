@@ -1067,183 +1067,183 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-monitor/src/class-monitor.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Abilities\\My_Jetpack_Abilities' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/abilities/class-my-jetpack-abilities.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Feature_Visibility' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-feature-visibility.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Google_Analytics_Settings' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-google-analytics-settings.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Historically_Active_Modules' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-historically-active-modules.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Hybrid_Product' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-hybrid-product.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Initializer' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-initializer.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Jetpack_Manage' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-jetpack-manage.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Main_Features' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-main-features.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Menu_Visibility' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-menu-visibility.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Module_Product' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-module-product.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Product' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-product.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-products.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Activity_Log' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-activity-log.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Anti_Spam' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-anti-spam.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Backup' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-backup.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Boost' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-boost.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Complete' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-complete.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Creator' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-creator.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Crm' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-crm.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Extras' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-extras.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Growth' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-growth.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Jetpack_Ai' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-jetpack-ai.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Jetpack_Forms' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-jetpack-forms.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Newsletter' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-newsletter.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Pro' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-pro.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Protect' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-protect.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Related_Posts' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-related-posts.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Scan' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-scan.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Search' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-search.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Search_Stats' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-search-stats.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Security' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-security.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Site_Accelerator' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-site-accelerator.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Social' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-social.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Starter' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-starter.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Stats' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-stats.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Products\\Videopress' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/products/class-videopress.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\REST_Blog_Posts' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-rest-blog-posts.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\REST_Main_Features' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-rest-main-features.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\REST_Onboarding' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-rest-onboarding.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\REST_Products' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-rest-products.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\REST_Purchases' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-rest-purchases.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\REST_Recommendations_Evaluation' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-rest-recommendations-evaluation.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Red_Bubble_Notifications' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-red-bubble-notifications.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Turned_Off_Page' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-turned-off-page.php'
 	),
 	'Automattic\\Jetpack\\My_Jetpack\\Wpcom_Products' => array(
-		'version' => '6.23.5.0-alpha1797500078',
+		'version' => '6.23.5.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-wpcom-products.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Action_Bar' => array(
@@ -2159,183 +2159,183 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-seo/src/class-website-schema-node.php'
 	),
 	'Automattic\\Jetpack\\Search\\AI_Answers' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/class-ai-answers.php'
 	),
 	'Automattic\\Jetpack\\Search\\Abilities\\Search_Abilities' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/abilities/class-search-abilities.php'
 	),
 	'Automattic\\Jetpack\\Search\\CLI' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/class-cli.php'
 	),
 	'Automattic\\Jetpack\\Search\\Classic_Search' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/classic-search/class-classic-search.php'
 	),
 	'Automattic\\Jetpack\\Search\\Custom_Taxonomy_Slot_Mapping' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/class-custom-taxonomy-slot-mapping.php'
 	),
 	'Automattic\\Jetpack\\Search\\Customberg' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/customberg/class-customberg.php'
 	),
 	'Automattic\\Jetpack\\Search\\Customizer' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/customizer/class-customizer.php'
 	),
 	'Automattic\\Jetpack\\Search\\Dashboard' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/dashboard/class-dashboard.php'
 	),
 	'Automattic\\Jetpack\\Search\\Excluded_Post_Types_Control' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/customizer/customize-controls/class-excluded-post-types-control.php'
 	),
 	'Automattic\\Jetpack\\Search\\Filter_Checkbox' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/blocks/filter-checkbox/class-filter-checkbox.php'
 	),
 	'Automattic\\Jetpack\\Search\\Filter_Date' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/blocks/filter-date/class-filter-date.php'
 	),
 	'Automattic\\Jetpack\\Search\\Filter_Post_Type' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/class-filter-post-type.php'
 	),
 	'Automattic\\Jetpack\\Search\\Filter_Static' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/blocks/filter-static/class-filter-static.php'
 	),
 	'Automattic\\Jetpack\\Search\\Filter_Wc_Attribute' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/blocks/filter-wc-attribute/class-filter-wc-attribute.php'
 	),
 	'Automattic\\Jetpack\\Search\\Filter_Wc_Rating' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/blocks/filter-wc-rating/class-filter-wc-rating.php'
 	),
 	'Automattic\\Jetpack\\Search\\Helper' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/class-helper.php'
 	),
 	'Automattic\\Jetpack\\Search\\Initial_State' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/dashboard/class-initial-state.php'
 	),
 	'Automattic\\Jetpack\\Search\\Initializer' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/initializers/class-initializer.php'
 	),
 	'Automattic\\Jetpack\\Search\\Inline_Search' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/inline-search/class-inline-search.php'
 	),
 	'Automattic\\Jetpack\\Search\\Inline_Search_Correction' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/inline-search/class-inline-search-correction.php'
 	),
 	'Automattic\\Jetpack\\Search\\Inline_Search_Highlighter' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/inline-search/class-inline-search-highlighter.php'
 	),
 	'Automattic\\Jetpack\\Search\\Instant_Search' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/instant-search/class-instant-search.php'
 	),
 	'Automattic\\Jetpack\\Search\\Label_Control' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/customizer/customize-controls/class-label-control.php'
 	),
 	'Automattic\\Jetpack\\Search\\Module_Control' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/class-module-control.php'
 	),
 	'Automattic\\Jetpack\\Search\\No_Results' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/class-no-results.php'
 	),
 	'Automattic\\Jetpack\\Search\\Options' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/class-options.php'
 	),
 	'Automattic\\Jetpack\\Search\\Overlay_Template' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/class-overlay-template.php'
 	),
 	'Automattic\\Jetpack\\Search\\Package' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/class-package.php'
 	),
 	'Automattic\\Jetpack\\Search\\Plan' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/class-plan.php'
 	),
 	'Automattic\\Jetpack\\Search\\Product_Overlay_Template' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/class-product-overlay-template.php'
 	),
 	'Automattic\\Jetpack\\Search\\Product_Search_Template' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/class-product-search-template.php'
 	),
 	'Automattic\\Jetpack\\Search\\REST_Controller' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/class-rest-controller.php'
 	),
 	'Automattic\\Jetpack\\Search\\Results_Sort' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/blocks/results-sort/class-results-sort.php'
 	),
 	'Automattic\\Jetpack\\Search\\Search_Blocks' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/class-search-blocks.php'
 	),
 	'Automattic\\Jetpack\\Search\\Search_Product_Filter_Status' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/blocks/filter-wc-stock-status/class-search-product-filter-status.php'
 	),
 	'Automattic\\Jetpack\\Search\\Search_Template' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/class-search-template.php'
 	),
 	'Automattic\\Jetpack\\Search\\Search_Widget' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/widgets/class-search-widget.php'
 	),
 	'Automattic\\Jetpack\\Search\\Settings' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/class-settings.php'
 	),
 	'Automattic\\Jetpack\\Search\\Singleton_Template_Cpt' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/class-singleton-template-cpt.php'
 	),
 	'Automattic\\Jetpack\\Search\\Stats' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/class-stats.php'
 	),
 	'Automattic\\Jetpack\\Search\\Template_Tags' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/class-template-tags.php'
 	),
 	'Automattic\\Jetpack\\Search\\Theme_Chrome_Slug_Resolver' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/class-theme-chrome-slug-resolver.php'
 	),
 	'Automattic\\Jetpack\\Search\\WPES\\Query_Builder' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/wpes/class-query-builder.php'
 	),
 	'Automattic\\Jetpack\\Search\\WPES\\Query_Parser' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/wpes/class-query-parser.php'
 	),
 	'Automattic\\Jetpack\\Search\\Wc_Block_Helpers' => array(
-		'version' => '8.6.0.0-alpha1797447852',
+		'version' => '8.6.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-search/src/search-blocks/class-wc-block-helpers.php'
 	),
 	'Automattic\\Jetpack\\Sharing_Likes\\Block_Names' => array(
@@ -2827,227 +2827,227 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-connection/src/class-tracking.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\AJAX' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-ajax.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Abilities\\VideoPress_Abilities' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/abilities/class-videopress-abilities.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Access_Control' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-access-control.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Admin_UI' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-admin-ui.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\All_Playlists_Block' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-all-playlists-block.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Analytics_Dashboard' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-analytics-dashboard.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Attachment_Handler' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-attachment-handler.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Block_Editor_Content' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-block-editor-content.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Block_Editor_Extensions' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-block-editor-extensions.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Block_Replacement' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-block-replacement.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Caption_Tracks' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-caption-tracks.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Channel' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-channel.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Channel_Blocks' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-channel-blocks.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Channel_Data' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-channel-data.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Data' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-data.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Divi' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-divi.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Divi5\\Divi_5' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/videopress-divi-5/class-divi-5.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Divi5\\Traits\\Custom_Css_Trait' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/videopress-divi-5/traits/trait-custom-css.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Divi5\\Traits\\Module_Classnames_Trait' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/videopress-divi-5/traits/trait-module-classnames.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Divi5\\Traits\\Module_Script_Data_Trait' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/videopress-divi-5/traits/trait-module-script-data.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Divi5\\Traits\\Module_Styles_Trait' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/videopress-divi-5/traits/trait-module-styles.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Divi5\\Traits\\Render_Callback_Trait' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/videopress-divi-5/traits/trait-render-callback.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Divi5\\VideoPress_Module' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/videopress-divi-5/class-videopress-module.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Initial_State' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-initial-state.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Initializer' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-initializer.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Inline_Player' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-inline-player.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Jwt_Token_Bridge' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-jwt-token-bridge.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Module_Control' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-module-control.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Options' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-options.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Package_Version' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-package-version.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Plan' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-plan.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Playlist_Block_Email_Renderer' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-playlist-block-email-renderer.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Playlist_Index' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-playlist-index.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Playlist_Manager' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-playlist-manager.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Rest_Controller' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-rest-controller.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Site' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-site.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Stats' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-stats.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Status' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-status.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Transcript_Index' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-transcript-index.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Upload_Exception' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-upload-exception.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Uploader' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-uploader.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Uploader_Rest_Endpoints' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-uploader-rest-endpoints.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Utils' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-utils.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\VideoPressToken' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-videopresstoken.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\VideoPress_Rest_Api_V1_Features' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-videopress-rest-api-v1-features.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\VideoPress_Rest_Api_V1_Settings' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-videopress-rest-api-v1-settings.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\VideoPress_Rest_Api_V1_Site' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-videopress-rest-api-v1-site.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\VideoPress_Rest_Api_V1_Stats' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-videopress-rest-api-v1-stats.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\Video_Block_Email_Renderer' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-video-block-email-renderer.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\WPCOM_REST_API_V2_Attachment_VideoPress_Data' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-wpcom-rest-api-v2-attachment-videopress-data.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\WPCOM_REST_API_V2_Attachment_VideoPress_Field' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-wpcom-rest-api-v2-attachment-field-videopress.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\WPCOM_REST_API_V2_Endpoint_VideoPress' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-wpcom-rest-api-v2-endpoint-videopress.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\WPCOM_REST_API_V2_Endpoint_VideoPress_Caption_Tracks' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-wpcom-rest-api-v2-endpoint-videopress-caption-tracks.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\WPCOM_REST_API_V2_Endpoint_VideoPress_Edits' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-wpcom-rest-api-v2-endpoint-videopress-edits.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\WPCOM_REST_API_V3_Endpoint_VideoPress_Playlists' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-wpcom-rest-api-v3-endpoint-videopress-playlists.php'
 	),
 	'Automattic\\Jetpack\\VideoPress\\XMLRPC' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-xmlrpc.php'
 	),
 	'Automattic\\Jetpack\\WP_Abilities\\Registrar' => array(
@@ -3403,7 +3403,7 @@ return array(
 		'path'    => $vendorDir . '/wp-php-toolkit/reprint-server/src/class-hmac-client.php'
 	),
 	'VIDEOPRESS_PRIVACY' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/utility-functions.php'
 	),
 	'Version_Loader' => array(
@@ -3415,39 +3415,39 @@ return array(
 		'path'    => $vendorDir . '/automattic/jetpack-autoloader/src/class-version-selector.php'
 	),
 	'VideoPressUploader\\File_Exception' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/tus/class-file-exception.php'
 	),
 	'VideoPressUploader\\Transient_Store' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/tus/class-transient-store.php'
 	),
 	'VideoPressUploader\\Tus_Abstract_Cache' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/tus/class-tus-abstract-cache.php'
 	),
 	'VideoPressUploader\\Tus_Client' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/tus/class-tus-client.php'
 	),
 	'VideoPressUploader\\Tus_Date_Utils' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/tus/class-tus-date-utils.php'
 	),
 	'VideoPressUploader\\Tus_Exception' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/tus/class-tus-exception.php'
 	),
 	'VideoPressUploader\\Tus_File' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/tus/class-tus-file.php'
 	),
 	'VideoPress_Divi_Extension' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/videopress-divi/class-videopress-divi-extension.php'
 	),
 	'VideoPress_Divi_Module' => array(
-		'version' => '0.69.0.0-alpha1797505408',
+		'version' => '0.69.0.0-alpha1797507288',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/videopress-divi/class-videopress-divi-module.php'
 	),
 	'WordPress\\Reprint\\Server\\DatabasePush' => array(

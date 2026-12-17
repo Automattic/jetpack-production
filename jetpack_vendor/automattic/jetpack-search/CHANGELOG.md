@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Instant Search: Let a group static filter offer a wider search scope when a scoped search finds nothing.
 
+### Fixed
+- Pricing: Show the same discount percentage as the upgrade screen in My Jetpack.
+
 ## [8.5.1] - 2026-12-16
 ### Changed
 - Instant Search: Describe the results by their sort order, instead of always as "popular", when the search box is empty. Products sorted by relevance are still shown as popular. [#55984]

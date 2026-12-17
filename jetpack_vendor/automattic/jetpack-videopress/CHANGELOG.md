@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Add abilities that let AI agents read and update videos, set posters, and read and change the VideoPress settings.
 
 ### Fixed
+- Pricing: Show the same discount percentage as the upgrade screen in My Jetpack.
 - Save a video's rating on the site when its details had no rating before.
 - VideoPress: Refuse uploads on WoA plans without VideoPress with the plan copy, not the free-plan limit.
 
