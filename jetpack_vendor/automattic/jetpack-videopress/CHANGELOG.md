@@ -18,6 +18,11 @@ This is an alpha version! The changes listed here are not final.
 - Video block: Only show the "finish your video upload" notice when someone tries to save or publish during an upload, and stop "Save draft" from saving the post before the video is uploaded.
 - VideoPress: Refuse uploads on WoA plans without VideoPress with the plan copy, not the free-plan limit.
 
+## [0.68.1] - 2026-12-17
+### Fixed
+- Private videos: Count a video as part of a page only when the page itself displays it.
+- Private videos: Harden Paid Content plan checks.
+
 ## [0.68.0] - 2026-12-16
 ### Added
 - VideoPress library: add Cancel for uploads that are queued or still sending. A cancelled upload stops and leaves the library. [#56250]
@@ -2530,7 +2535,8 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Created empty package [#24952]
 
-[0.69.0-alpha]: https://github.com/Automattic/jetpack-videopress/compare/v0.68.0...v0.69.0-alpha
+[0.69.0-alpha]: https://github.com/Automattic/jetpack-videopress/compare/v0.68.1...v0.69.0-alpha
+[0.68.1]: https://github.com/Automattic/jetpack-videopress/compare/v0.68.0...v0.68.1
 [0.68.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.67.0...v0.68.0
 [0.67.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.66.1...v0.67.0
 [0.66.1]: https://github.com/Automattic/jetpack-videopress/compare/v0.66.0...v0.66.1

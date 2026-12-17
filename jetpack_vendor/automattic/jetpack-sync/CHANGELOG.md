@@ -5,12 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [5.9.1-alpha] - unreleased
+## [5.9.2-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Full Sync and checksums: Select users by role instead of user level, and include users hidden from user queries.
+
+## [5.9.1] - 2026-12-17
+### Security
+- Limit object lookups to the meta Sync sends for the current site's own content and, on multisite networks, to the current site's users.
+
+### Fixed
+- Keep VaultPress settings out of Sync data.
 
 ## [5.9.0] - 2026-12-16
 ### Added
@@ -1955,7 +1962,8 @@ This is an alpha version! The changes listed here are not final.
 
 - Packages: Move sync to a classmapped package
 
-[5.9.1-alpha]: https://github.com/Automattic/jetpack-sync/compare/v5.9.0...v5.9.1-alpha
+[5.9.2-alpha]: https://github.com/Automattic/jetpack-sync/compare/v5.9.1...v5.9.2-alpha
+[5.9.1]: https://github.com/Automattic/jetpack-sync/compare/v5.9.0...v5.9.1
 [5.9.0]: https://github.com/Automattic/jetpack-sync/compare/v5.8.0...v5.9.0
 [5.8.0]: https://github.com/Automattic/jetpack-sync/compare/v5.7.4...v5.8.0
 [5.7.4]: https://github.com/Automattic/jetpack-sync/compare/v5.7.3...v5.7.4
