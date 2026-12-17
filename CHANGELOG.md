@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 - Search: Let a scoped Instant Search offer a wider scope when it finds nothing, for sites that configure one.
 - SEO: Add an optional Person identifier that several sites can share.
 - Site Chat: Add the jetpack_site_chat_display_config filter so sites can customize the chat heading.
+- Stats: Limit Stats abilities for AI agents to the last 30 days on sites without full Stats history.
 
 ### Improved compatibility
 - Admin menu: Draw a smaller Jetpack menu icon on WordPress 7.2 and later, so it sits better beside the new line icons, and center it vertically in the folded and mobile menus.
