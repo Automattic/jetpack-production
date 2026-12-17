@@ -9,6 +9,7 @@ This is an alpha version! The changes listed here are not final.
 ### Enhancements
 - Blaze: Load the Blaze Ads dashboard from Jetpack itself instead of WordPress.com.
 - Newsletter: Show "Edit rules" links by default for the subscription overlay, pop-up and floating button.
+- Podcast: Add a setting to redirect your podcast feed to a new host.
 - Protect: Add abilities that let AI agents check scan results, list threats, start a scan, and ignore or unignore threats.
 - Search: Let a scoped Instant Search offer a wider scope when it finds nothing, for sites that configure one.
 - SEO: Add an optional Person identifier that several sites can share.

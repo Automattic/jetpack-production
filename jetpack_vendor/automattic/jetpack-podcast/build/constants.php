@@ -13,6 +13,6 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 return array(
-	'version' => '2.3.3',
+	'version' => '2.4.0-alpha',
 	'build_url' => plugin_dir_url( __FILE__ ),
 );
