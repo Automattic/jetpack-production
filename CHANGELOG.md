@@ -36,6 +36,7 @@ This is an alpha version! The changes listed here are not final.
 - Protect: Show a threat as fixed in the report opened from an alert email, instead of as no longer detected.
 - Shortcodes: Give the Google Maps embed an accessible title, and keep a title set on a pasted Google Maps iframe.
 - VideoPress: Save a video's rating on the site when its details had no rating before.
+- VideoPress: Split `useBlockAttributes` into separate `useSelect` calls to avoid returning new object references in the site editor.
 - Writing Prompt block: Render the prompt label as a heading and the prompt text as a quote in newsletter emails, with a link to all responses and no gravatars.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
