@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 - SEO: Add an optional Person identifier that several sites can share.
 - Site Chat: Add the jetpack_site_chat_display_config filter so sites can customize the chat heading.
 - Stats: Limit Stats abilities for AI agents to the last 30 days on sites without full Stats history.
+- VideoPress: Add abilities that let AI agents read and update videos, set posters, and read and change the VideoPress settings.
 
 ### Improved compatibility
 - Admin menu: Draw a smaller Jetpack menu icon on WordPress 7.2 and later, so it sits better beside the new line icons, and center it vertically in the folded and mobile menus.
@@ -30,6 +31,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Respect the "Email new posts to subscribers by default" setting in the editor on WordPress.com.
 - PayPal Payment Buttons: Fix the editor on WordPress.com Simple sites and show the previous editor while PayPal is unavailable.
 - Shortcodes: Give the Google Maps embed an accessible title, and keep a title set on a pasted Google Maps iframe.
+- VideoPress: Save a video's rating on the site when its details had no rating before.
 
 ## 16.5.1-beta - 2026-12-16
 ### Enhancements

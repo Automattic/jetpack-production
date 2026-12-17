@@ -709,6 +709,7 @@ return array(
     'Automattic\\Jetpack\\Terms_Of_Service' => $baseDir . '/jetpack_vendor/automattic/jetpack-connection/src/class-terms-of-service.php',
     'Automattic\\Jetpack\\Tracking' => $baseDir . '/jetpack_vendor/automattic/jetpack-connection/src/class-tracking.php',
     'Automattic\\Jetpack\\VideoPress\\AJAX' => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-ajax.php',
+    'Automattic\\Jetpack\\VideoPress\\Abilities\\VideoPress_Abilities' => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/abilities/class-videopress-abilities.php',
     'Automattic\\Jetpack\\VideoPress\\Access_Control' => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-access-control.php',
     'Automattic\\Jetpack\\VideoPress\\Admin_UI' => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-admin-ui.php',
     'Automattic\\Jetpack\\VideoPress\\All_Playlists_Block' => $baseDir . '/jetpack_vendor/automattic/jetpack-videopress/src/class-all-playlists-block.php',
