@@ -96,14 +96,15 @@ __( "Tell us what you need, or browse everything in the public catalog.", "jetpa
 __( "Skills load once Offline Mode is off", "jetpack" );
 __( "Until then, browse everything in the public catalog.", "jetpack" );
 __( "Skills couldn’t be loaded", "jetpack" );
-__( "Try again later, or browse everything in the public catalog.", "jetpack" );
+__( "Reload the page in a few minutes, or browse everything in the public catalog.", "jetpack" );
 __( "No skills match “%s”", "jetpack" );
+__( "%1$s. %2$s", "jetpack" );
+__( "Browse the full catalog", "jetpack" );
 __( "Skills for your AI agent", "jetpack" );
 __( "Give your agent the expertise to run your site.", "jetpack" );
 __( "Suggest a skill", "jetpack" );
 __( "Search skills", "jetpack" );
 __( "Clear search", "jetpack" );
-__( "Browse the full catalog", "jetpack" );
 __( "Content", "jetpack" );
 __( "Writing Assistant", "jetpack" );
 __( "Draft, rewrite, translate, and adjust tone for your content right in the block editor.", "jetpack" );
