@@ -26,6 +26,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Keep the subscription pop-up and floating button off unrelated posts when the last included category or tag is deleted. Choose “All categories” or “All tags” to clear a restriction.
 - Newsletter: Respect the "Email new posts to subscribers by default" setting in the editor on WordPress.com.
 - PayPal Payment Buttons: Fix the editor on WordPress.com Simple sites and show the previous editor while PayPal is unavailable.
+- Shortcodes: Give the Google Maps embed an accessible title, and keep a title set on a pasted Google Maps iframe.
 
 ## 16.5.1-beta - 2026-12-16
 ### Enhancements
