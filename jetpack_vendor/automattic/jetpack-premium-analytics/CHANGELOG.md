@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Report data policy: Apply the policy a dashboard section or a single-report page declares to its date controls and its URLs.
 
 ### Changed
+- AI tab: Stop checking the stats-ai-tab-opt-out feature. WordPress.com now opts a site out by withholding the stats-ai-tab feature.
 - Unlock UTM, device, and region and city stats for free sites connected after the new Stats pricing launches.
 
 ## [0.22.0] - 2026-12-16
