@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.69.1-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Fixed
+- Onboarding modal: Remember the dismissal for each user, so it stays closed in every browser.
+
 ## [0.69.0] - 2026-12-18
 ### Added
 - Add abilities that let AI agents read and update videos, set posters, and read and change the VideoPress settings. [#56243]
@@ -2533,6 +2540,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Created empty package [#24952]
 
+[0.69.1-alpha]: https://github.com/Automattic/jetpack-videopress/compare/v0.69.0...v0.69.1-alpha
 [0.69.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.68.1...v0.69.0
 [0.68.1]: https://github.com/Automattic/jetpack-videopress/compare/v0.68.0...v0.68.1
 [0.68.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.67.0...v0.68.0

@@ -48,6 +48,7 @@ This is an alpha version! The changes listed here are not final.
 - VideoPress: Only show the "finish your video upload" notice when someone tries to save or publish during an upload, and stop "Save draft" from saving the post before the video is uploaded.
 - VideoPress: Save a video's rating on the site when its details had no rating before.
 - VideoPress: Split `useBlockAttributes` into separate `useSelect` calls to avoid returning new object references in the site editor.
+- VideoPress: Stop the onboarding modal from reopening in new browsers after it is dismissed.
 - Writing Prompt block: add the block to a new prompt answer on the server, so it no longer goes missing when the editor loads.
 - Writing Prompt block: Render the prompt label as a heading and the prompt text as a quote in newsletter emails, with a link to all responses and no gravatars.
 
