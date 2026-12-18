@@ -5,9 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.6.7-alpha] - unreleased
+## [0.7.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
+
+### Added
+- Likes: Add a way to tell whether a post shows visitors a Like button, from legacy Likes or the Like block.
 
 ### Fixed
 - Settings: Fix the Sharing settings screen showing a blank page.
@@ -106,7 +109,7 @@ This is an alpha version! The changes listed here are not final.
 - Settings: Add the wp-admin Settings > Sharing screen, covering sharing buttons, Like buttons, and where they appear. [#52407] [#52727] [#52756] [#52758]
 - Settings: Give Comment Likes their own section on every platform, and offer the Like block to Jetpack and Atomic sites running Comment Likes. [#52796]
 
-[0.6.7-alpha]: https://github.com/Automattic/jetpack-sharing-likes/compare/v0.6.6...v0.6.7-alpha
+[0.7.0-alpha]: https://github.com/Automattic/jetpack-sharing-likes/compare/v0.6.6...v0.7.0-alpha
 [0.6.6]: https://github.com/Automattic/jetpack-sharing-likes/compare/v0.6.5...v0.6.6
 [0.6.5]: https://github.com/Automattic/jetpack-sharing-likes/compare/v0.6.4...v0.6.5
 [0.6.4]: https://github.com/Automattic/jetpack-sharing-likes/compare/v0.6.3...v0.6.4

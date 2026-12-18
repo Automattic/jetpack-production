@@ -61,7 +61,7 @@
 		"automattic/jetpack-roles": "^4.0.1",
 		"automattic/jetpack-search": "^8.6.0",
 		"automattic/jetpack-seo": "^0.18.0",
-		"automattic/jetpack-sharing-likes": "^0.6.7-alpha",
+		"automattic/jetpack-sharing-likes": "^0.7.0-alpha",
 		"automattic/jetpack-stats": "^0.28.0",
 		"automattic/jetpack-stats-admin": "^0.43.1",
 		"automattic/jetpack-status": "^7.1.4",
