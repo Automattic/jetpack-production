@@ -800,6 +800,7 @@ return array(
     'Automattic\\Jetpack\\WooCommerceStats\\Analytics_Dashboard' => $baseDir . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/class-analytics-dashboard.php',
     'Automattic\\Jetpack\\WooCommerceStats\\Api_Proxy_Controller' => $baseDir . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/class-api-proxy-controller.php',
     'Automattic\\Jetpack\\WooCommerceStats\\Lookup_Data_Backfill' => $baseDir . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/class-lookup-data-backfill.php',
+    'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Core_Customer_Stats_Handler' => $baseDir . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/local/class-core-customer-stats-handler.php',
     'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Core_Report_Handler' => $baseDir . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/local/class-core-report-handler.php',
     'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Core_Revenue_Stats_Handler' => $baseDir . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/local/class-core-revenue-stats-handler.php',
     'Automattic\\Jetpack\\WooCommerceStats\\Report_Execution\\Default_Reports' => $baseDir . '/jetpack_vendor/automattic/jetpack-woocommerce-stats/src/report-execution/class-default-reports.php',
