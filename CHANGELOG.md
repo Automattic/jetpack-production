@@ -8,6 +8,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Enhancements
 - Blaze: Load the Blaze Ads dashboard from Jetpack itself instead of WordPress.com.
+- Connection: When the connection owner is no longer an administrator, hand the connection to another connected administrator where the site allows it.
 - Newsletter: Allow administrators to manage paywall rules through the settings APIs.
 - Newsletter: Show "Edit rules" links by default for the subscription overlay, pop-up and floating button.
 - Podcast: Add a setting to redirect your podcast feed to a new host.
