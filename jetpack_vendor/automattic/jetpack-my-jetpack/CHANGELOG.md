@@ -5,9 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [6.23.6-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
+## [6.23.6] - 2026-12-17
+### Changed
+- Internal updates.
 
 ## [6.23.5] - 2026-12-17
 ### Fixed
@@ -3472,7 +3472,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Created package
 
-[6.23.6-alpha]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.5...6.23.6-alpha
+[6.23.6]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.5...6.23.6
 [6.23.5]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.4...6.23.5
 [6.23.4]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.3...6.23.4
 [6.23.3]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.2...6.23.3

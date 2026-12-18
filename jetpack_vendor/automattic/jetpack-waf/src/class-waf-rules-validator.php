@@ -10,7 +10,7 @@ namespace Automattic\Jetpack\Waf;
 /**
  * Accepts only the PHP constructs the rules compiler emits.
  *
- * @since 0.33.3-alpha
+ * @since 0.33.3
  */
 class Waf_Rules_Validator {
 
