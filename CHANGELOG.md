@@ -32,6 +32,7 @@ This is an alpha version! The changes listed here are not final.
 - Forms: Add the standard gap above the form's link in newsletter emails.
 - Forms: Keep the default rating or slider value while retyping the rating maximum or slider range, unless the new range no longer includes it.
 - Forms: Stop loading the full Forms editor in the block editor while the Forms feature is off.
+- Mailchimp block: Give the email field default padding and a border on themes that don't style form inputs.
 - My Jetpack: Show an Upgrade link for Ads when a WordPress.com plan does not include it.
 - My Jetpack: Stop Features from contacting WordPress.com about Backup and the Monitor notification setting in offline mode.
 - Newsletter: Keep paragraph breaks in Classic Editor posts when the end-of-post Subscribe block is enabled on classic themes.
