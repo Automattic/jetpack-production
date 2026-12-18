@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.10.0-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Changed
+- Items sold widget: Read from the site's report source. The store's own data leaves out refunded items, while WordPress.com counts them.
+
 ## [0.9.0] - 2026-12-18
 ### Changed
 - Orders widgets: Read Net sales, Gross sales and Total sales over time, Average order value, Average items per order and Total returns from the site's report source, and show data that source can't serve as unavailable instead of 0. [#56069]
@@ -153,6 +160,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Initial version.
 
+[0.10.0-alpha]: https://github.com/Automattic/jetpack-woocommerce-stats/compare/v0.9.0...v0.10.0-alpha
 [0.9.0]: https://github.com/Automattic/jetpack-woocommerce-stats/compare/v0.8.0...v0.9.0
 [0.8.0]: https://github.com/Automattic/jetpack-woocommerce-stats/compare/v0.7.1...v0.8.0
 [0.7.1]: https://github.com/Automattic/jetpack-woocommerce-stats/compare/v0.7.0...v0.7.1
