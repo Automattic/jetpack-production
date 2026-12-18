@@ -9,9 +9,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Report the placement of connection registration failures.
+
 ### Fixed
 - Boost: Return to the Boost pricing page when leaving checkout without buying, once your WordPress.com account is connected.
 - Overview: Avoid duplicate product requests on page load.
+- Report the current connection status and connected plugins on Tracks events, rather than the values from when the page loaded.
 
 ## [6.23.6] - 2026-12-17
 ### Changed
