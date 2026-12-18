@@ -112,7 +112,7 @@
         'automattic/jetpack-backup' => array(
             'pretty_version' => '5.4.3-alpha.1797551240',
             'version' => '5.4.3.0-alpha1797551240',
-            'reference' => '3e1e003565e7b216496508ade1b14204628b0611',
+            'reference' => 'e405ed7a557988e1f5a6898669d2b3997b6f60ba',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-backup',
             'aliases' => array(),
@@ -398,9 +398,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-my-jetpack' => array(
-            'pretty_version' => '6.23.6',
-            'version' => '6.23.6.0',
-            'reference' => 'a37adad9e98f23cba382b60b8049a6c2ca427533',
+            'pretty_version' => '6.23.7-alpha.1797591460',
+            'version' => '6.23.7.0-alpha1797591460',
+            'reference' => 'ec061061b0f891c15fdce7d09fded6b5dd713527',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-my-jetpack',
             'aliases' => array(),
@@ -544,7 +544,7 @@
         'automattic/jetpack-search' => array(
             'pretty_version' => '8.6.0',
             'version' => '8.6.0.0',
-            'reference' => '37ce775bd3058c53d5b68b4b315cbba4db646994',
+            'reference' => '1a42085003b1e4e96393e9c81516cb03b2b578c7',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-search',
             'aliases' => array(),
@@ -607,7 +607,7 @@
         'automattic/jetpack-videopress' => array(
             'pretty_version' => '0.69.1-alpha.1797589171',
             'version' => '0.69.1.0-alpha1797589171',
-            'reference' => 'c4cc418b55450ee1d7d0d12823c6b7d103d392ce',
+            'reference' => '9daf447bf7003da3a3bb430af151399e1c9845a5',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-videopress',
             'aliases' => array(),
