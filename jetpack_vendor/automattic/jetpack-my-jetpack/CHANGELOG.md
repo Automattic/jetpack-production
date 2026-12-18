@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- Features: List everything a feature includes under the site's plan, instead of free and paid tiers, when the site already pays for it.
 - Report the placement of connection registration failures.
 
 ### Fixed

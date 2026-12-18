@@ -885,6 +885,8 @@ __( "Included in <plan0 />", "jetpack-my-jetpack" );
 __( "Included in <plan0 /> and <plan1 />", "jetpack-my-jetpack" );
 __( "Included in <plan0 />, <plan1 /> and <plan2 />", "jetpack-my-jetpack" );
 __( "Renew the plan for %s", "jetpack-my-jetpack" );
+__( "Included with %s", "jetpack-my-jetpack" );
+__( "Included with your plan", "jetpack-my-jetpack" );
 __( "With an upgrade", "jetpack-my-jetpack" );
 __( "With a paid plan", "jetpack-my-jetpack" );
 __( "Configure %s", "jetpack-my-jetpack" );

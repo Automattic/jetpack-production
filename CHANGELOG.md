@@ -10,6 +10,7 @@ This is an alpha version! The changes listed here are not final.
 - Blaze: Load the Blaze Ads dashboard from Jetpack itself instead of WordPress.com.
 - Connection: Show the site as disconnected on the Connectors card as soon as disconnecting it succeeds.
 - Connection: When the connection owner is no longer an administrator, hand the connection to another connected administrator where the site allows it.
+- My Jetpack: Show what your plan includes in a feature's details on the Features tab, instead of free and paid tiers, when you already pay for it.
 - Newsletter: Allow administrators to manage paywall rules through the settings APIs.
 - Newsletter: Show "Edit rules" links by default for the subscription overlay, pop-up and floating button.
 - Podcast: Add a setting to redirect your podcast feed to a new host.
