@@ -5,15 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.28.0-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.28.0] - 2026-12-18
 ### Changed
-- Stats abilities: Limit sites without the stats-full-history feature to the last 30 days, and keep full history while the cached plan is stale and cannot be refreshed.
+- Stats abilities: Limit sites without the stats-full-history feature to the last 30 days, and keep full history while the cached plan is stale and cannot be refreshed. [#56143]
 
 ### Deprecated
-- Deprecate the jetpack_stats_plan_window_start filter, which no longer has an effect.
+- Deprecate the jetpack_stats_plan_window_start filter, which no longer has an effect. [#56143]
 
 ## [0.27.2] - 2026-12-16
 ### Fixed
@@ -490,7 +487,7 @@ This is an alpha version! The changes listed here are not final.
 ### Fixed
 - Fixing static method which was called without self reference. [#26640]
 
-[0.28.0-alpha]: https://github.com/Automattic/jetpack-stats/compare/v0.27.2...v0.28.0-alpha
+[0.28.0]: https://github.com/Automattic/jetpack-stats/compare/v0.27.2...v0.28.0
 [0.27.2]: https://github.com/Automattic/jetpack-stats/compare/v0.27.1...v0.27.2
 [0.27.1]: https://github.com/Automattic/jetpack-stats/compare/v0.27.0...v0.27.1
 [0.27.0]: https://github.com/Automattic/jetpack-stats/compare/v0.26.0...v0.27.0
