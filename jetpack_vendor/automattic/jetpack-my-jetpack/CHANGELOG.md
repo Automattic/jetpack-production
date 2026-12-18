@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Features: List everything a feature includes under the site's plan, instead of free and paid tiers, when the site already pays for it.
+- Features: Open Learn more links on WordPress.com pages, where one exists, for sites hosted on WordPress.com.
 - Report the placement of connection registration failures.
 
 ### Fixed
