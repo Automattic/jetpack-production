@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Items sold widget: Read from the site's report source. The store's own data leaves out refunded items, while WordPress.com counts them.
 - New vs returning customer: Read the customer counts from the site's report source, the store's own database included, and show data that source can't serve as unavailable instead of 0.
+- Reports: Name why the store's own data cannot serve a report in the error, under `refusal`.
 
 ## [0.9.0] - 2026-12-18
 ### Changed
