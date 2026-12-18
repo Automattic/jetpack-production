@@ -16,6 +16,9 @@ This is an alpha version! The changes listed here are not final.
 - AI tab: Stop checking the stats-ai-tab-opt-out feature. WordPress.com now opts a site out by withholding the stats-ai-tab feature.
 - Unlock UTM, device, and region and city stats for free sites connected after the new Stats pricing launches.
 
+### Removed
+- Settings: Stop naming Arqam360 Cookie Consent Banner in the visitor consent card, now that it is closed on WordPress.org.
+
 ## [0.22.0] - 2026-12-16
 ### Added
 - AI tab: Hide the AI and bot traffic surfaces on sites that WordPress.com opts out with the stats-ai-tab-opt-out feature. [#56192]
