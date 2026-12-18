@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Podcast: Add a setting to redirect your podcast feed to a new host.
 - Premium Analytics: Stop naming Arqam360 Cookie Consent Banner in the visitor consent card, now that it is closed on WordPress.org.
 - Premium Analytics: Unlock UTM, device, and region and city stats for free sites connected after the new Stats pricing launches.
+- Protect: Add abilities that let AI agents check and change the firewall settings, including the IP allow and block lists.
 - Protect: Add abilities that let AI agents check scan results, list threats, start a scan, and ignore or unignore threats.
 - Search: Let a scoped Instant Search offer a wider scope when it finds nothing, for sites that configure one.
 - SEO: Add an optional Person identifier that several sites can share.
