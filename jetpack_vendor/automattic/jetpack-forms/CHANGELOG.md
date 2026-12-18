@@ -19,6 +19,7 @@ This is an alpha version! The changes listed here are not final.
 - Form block: Line up the "Submit a form." link with the rest of the content in newsletter emails.
 - Forms: Keep the default rating or slider value while retyping the rating maximum or slider range, unless the new range no longer includes it.
 - Load only a small activation placeholder for the Form block in the editor while the Forms feature is off, instead of the full Forms editor.
+- Responses: On multisite, return each site's own response when two sites have a response with the same ID.
 
 ## [8.6.1] - 2026-12-17
 ### Fixed
