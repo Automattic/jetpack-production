@@ -42,6 +42,7 @@ This is an alpha version! The changes listed here are not final.
 - Nextdoor block: allow post URLs with trailing slashes.
 - Paid Content block: Open in Subscriber View by default and visually distinguish Guest View with a header bar and border in the editor.
 - PayPal Payment Buttons: Fix the editor on WordPress.com Simple sites and show the previous editor while PayPal is unavailable.
+- Premium Analytics: Line the leaderboard column headings up with their figures.
 - Protect: Show a threat as fixed in the report opened from an alert email, instead of as no longer detected.
 - Shortcodes: Give the Google Maps embed an accessible title, and keep a title set on a pasted Google Maps iframe.
 - VideoPress: Only show the "finish your video upload" notice when someone tries to save or publish during an upload, and stop "Save draft" from saving the post before the video is uploaded.
