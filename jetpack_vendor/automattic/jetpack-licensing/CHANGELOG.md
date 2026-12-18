@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [4.1.3-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Fixed
+- Avoid a PHP warning, and a fatal error on PHP 8, when a checkout destination URL has no string redirect_to parameter.
+
 ## [4.1.2] - 2026-12-01
 ### Changed
 - Internal updates.
@@ -396,6 +403,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Licensing: Add support for Jetpack licenses
 
+[4.1.3-alpha]: https://github.com/Automattic/jetpack-licensing/compare/v4.1.2...v4.1.3-alpha
 [4.1.2]: https://github.com/Automattic/jetpack-licensing/compare/v4.1.1...v4.1.2
 [4.1.1]: https://github.com/Automattic/jetpack-licensing/compare/v4.1.0...v4.1.1
 [4.1.0]: https://github.com/Automattic/jetpack-licensing/compare/v4.0.0...v4.1.0
