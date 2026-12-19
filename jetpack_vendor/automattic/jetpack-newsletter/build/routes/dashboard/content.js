@@ -563,6 +563,7 @@ __( "View details", "jetpack-newsletter" );
 __( "No data available", "jetpack-newsletter" );
 __( "Invalid data", "jetpack-newsletter" );
 __( "Line chart", "jetpack-newsletter" );
+_x( "Tracking off", "email open and click tracking disabled for a post", "jetpack-newsletter" );
 __( "Loading recent posts…", "jetpack-newsletter" );
 __( "Recent posts could not be loaded.", "jetpack-newsletter" );
 __( "Retry", "jetpack-newsletter" );

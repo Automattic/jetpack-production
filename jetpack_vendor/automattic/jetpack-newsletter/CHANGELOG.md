@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Settings: Clarify how to clear category and tag rules for the subscription pop-up and floating button.
+- Show "Tracking off" instead of 0% for open and click rates on newsletter posts sent with email tracking disabled, and exclude untracked sends from aggregate rates.
 
 ## [0.21.0] - 2026-12-16
 ### Added
