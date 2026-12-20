@@ -24,7 +24,7 @@
 		"automattic/jetpack-blocks": "^4.0.2",
 		"automattic/jetpack-boost-speed-score": "^0.7.0",
 		"automattic/jetpack-classic-theme-helper": "^0.15.19-alpha",
-		"automattic/jetpack-comments": "^0.9.8",
+		"automattic/jetpack-comments": "^0.9.9-alpha",
 		"automattic/jetpack-compat": "^5.0.1",
 		"automattic/jetpack-composer-plugin": "^5.0.1",
 		"automattic/jetpack-config": "^4.0.1",
