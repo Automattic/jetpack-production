@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Update dependencies.
 
+### Fixed
+- Hide the transaction fee notice on WordPress.com staging sites.
+
 ## [0.5.2] - 2026-12-16
 ### Changed
 - Payments: Explain in the Add a newsletter tier dialog that saving makes the tier live to visitors right away. [#56224]
