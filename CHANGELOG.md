@@ -41,6 +41,7 @@ This is an alpha version! The changes listed here are not final.
 - Monetize: Hide the transaction fee notice on WordPress.com staging sites.
 - My Jetpack: Show an Upgrade link for Ads when a WordPress.com plan does not include it.
 - My Jetpack: Stop Features from contacting WordPress.com about Backup and the Monitor notification setting in offline mode.
+- Newsletter: Fix wide empty gap between the selection checkbox and Name column on the Subscribers screen.
 - Newsletter: Keep paragraph breaks in Classic Editor posts when the end-of-post Subscribe block is enabled on classic themes.
 - Newsletter: Keep the subscription pop-up and floating button off unrelated posts when the last included category or tag is deleted. Choose “All categories” or “All tags” to clear a restriction.
 - Newsletter: Respect the "Email new posts to subscribers by default" setting in the editor on WordPress.com.
