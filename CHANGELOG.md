@@ -26,7 +26,7 @@ This is an alpha version! The changes listed here are not final.
 - VideoPress: Add abilities that let AI agents read and update videos, set posters, and read and change the VideoPress settings.
 
 ### Improved compatibility
-- Admin menu: Draw a smaller Jetpack menu icon on WordPress 7.2 and later, so it sits better beside the new line icons, and center it vertically in the folded and mobile menus.
+- Admin menu: Draw the Jetpack menu icon as an outline on WordPress 7.2 and later, to match the new line icons, and center it vertically in the folded and mobile menus.
 
 ### Bug fixes
 - Carousel: Open galleries on a homepage built from a Front Page template when the site has no published posts.
