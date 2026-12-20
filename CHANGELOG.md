@@ -44,6 +44,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Fix wide empty gap between the selection checkbox and Name column on the Subscribers screen.
 - Newsletter: Keep paragraph breaks in Classic Editor posts when the end-of-post Subscribe block is enabled on classic themes.
 - Newsletter: Keep the subscription pop-up and floating button off unrelated posts when the last included category or tag is deleted. Choose “All categories” or “All tags” to clear a restriction.
+- Newsletter: Prevent subscriber avatars from shrinking on rows with long email addresses in the Subscribers list.
 - Newsletter: Respect the "Email new posts to subscribers by default" setting in the editor on WordPress.com.
 - Newsletter: Show "Tracking off" instead of 0% for open and click rates on posts sent with email tracking disabled.
 - Nextdoor block: allow post URLs with trailing slashes.
