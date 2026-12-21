@@ -666,7 +666,7 @@ abstract class Product {
 	/**
 	 * Whether a site feature, rather than a purchase, shows the site has the product's paid plan.
 	 *
-	 * @since 6.23.7-alpha
+	 * @since 6.23.7
 	 *
 	 * @return boolean
 	 */

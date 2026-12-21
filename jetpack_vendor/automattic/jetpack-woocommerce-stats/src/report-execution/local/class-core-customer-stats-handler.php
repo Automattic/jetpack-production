@@ -14,7 +14,7 @@ namespace Automattic\Jetpack\WooCommerceStats\Report_Execution;
  *
  * @internal
  *
- * @since 0.10.0-alpha
+ * @since 0.10.0
  */
 class Core_Customer_Stats_Handler extends Core_Report_Handler {
 

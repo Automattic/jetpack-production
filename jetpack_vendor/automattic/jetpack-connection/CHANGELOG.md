@@ -5,17 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [9.24.0-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [9.24.0] - 2026-12-21
 ### Added
-- Health tests: Report when the site cannot verify WordPress.com's SSL certificate, and only recommend reconnecting when it can fix the failure.
+- Health tests: Report when the site cannot verify WordPress.com's SSL certificate, and only recommend reconnecting when it can fix the failure. [#56301]
 
 ### Changed
-- Connectors card: Disconnect the site through the connection store.
-- Send connected users' role changes to WordPress.com signed with the blog token, so they reach it whoever makes the change, and hand the connection to another connected administrator when its owner is no longer one, where the site allows it.
-- Update package dependencies.
+- Connectors card: Disconnect the site through the connection store. [#55911]
+- Send connected users' role changes to WordPress.com signed with the blog token, so they reach it whoever makes the change, and hand the connection to another connected administrator when its owner is no longer one, where the site allows it. [#55840]
+- Update package dependencies. [#56457]
 
 ## [9.23.2] - 2026-12-17
 ### Changed
@@ -2362,7 +2359,7 @@ This is an alpha version! The changes listed here are not final.
 
 - Separate the connection library into its own package.
 
-[9.24.0-alpha]: https://github.com/Automattic/jetpack-connection/compare/v9.23.2...v9.24.0-alpha
+[9.24.0]: https://github.com/Automattic/jetpack-connection/compare/v9.23.2...v9.24.0
 [9.23.2]: https://github.com/Automattic/jetpack-connection/compare/v9.23.1...v9.23.2
 [9.23.1]: https://github.com/Automattic/jetpack-connection/compare/v9.23.0...v9.23.1
 [9.23.0]: https://github.com/Automattic/jetpack-connection/compare/v9.22.0...v9.23.0

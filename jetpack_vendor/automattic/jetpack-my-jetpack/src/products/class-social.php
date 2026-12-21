@@ -204,7 +204,7 @@ class Social extends Hybrid_Product {
 	 *
 	 * Every Jetpack site has `republicize`, so it counts only on WordPress.com on Atomic.
 	 *
-	 * @since 6.23.7-alpha
+	 * @since 6.23.7
 	 *
 	 * @return boolean
 	 */

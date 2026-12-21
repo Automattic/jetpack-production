@@ -196,7 +196,7 @@ class Logo {
 	/**
 	 * Return a base64 encoded SVG of the Jetpack mark as an outline ring with filled bolts, in the style of core's line icons.
 	 *
-	 * @since 4.0.4-alpha
+	 * @since 4.0.4
 	 *
 	 * @param string $color The color of the logo.
 	 *
