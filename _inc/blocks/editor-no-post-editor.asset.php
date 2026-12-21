@@ -37,5 +37,5 @@
 		'wp-url',
 		'wp-viewport'
 	),
-	'version' => '9a9b55a0219dc555cb71'
+	'version' => 'a684fa0c31aeefba8ef5'
 );
