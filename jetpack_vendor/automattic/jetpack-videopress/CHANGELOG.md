@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Onboarding modal: Remember the dismissal for each user, so it stays closed in every browser.
+- VideoPress: Show SRT subtitle files in the subtitle upload file picker on macOS.
 
 ## [0.69.0] - 2026-12-18
 ### Added

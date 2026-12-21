@@ -605,9 +605,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-videopress' => array(
-            'pretty_version' => '0.69.1-alpha.1797589171',
-            'version' => '0.69.1.0-alpha1797589171',
-            'reference' => '9daf447bf7003da3a3bb430af151399e1c9845a5',
+            'pretty_version' => '0.69.1-alpha.1797847509',
+            'version' => '0.69.1.0-alpha1797847509',
+            'reference' => '70c4d5c697af089303a009bf1bf5b5bf46218bb2',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-videopress',
             'aliases' => array(),
