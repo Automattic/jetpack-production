@@ -40,6 +40,8 @@ __( "Loading…", "jetpack-premium-analytics-pkg" );
 __( "We couldn’t find results for this time period.", "jetpack-premium-analytics-pkg" );
 __( "Current period", "jetpack-premium-analytics-pkg" );
 __( "Previous period", "jetpack-premium-analytics-pkg" );
+__( "Your plan doesn't include this data. Upgrade to access it.", "jetpack-premium-analytics-pkg" );
+__( "Your plan includes this data from %s. Upgrade to access your full history.", "jetpack-premium-analytics-pkg" );
 __( "This data is unavailable right now.", "jetpack-premium-analytics-pkg" );
 __( "This author has too many posts to count their stats here.", "jetpack-premium-analytics-pkg" );
 __( "You don't have access to this data.", "jetpack-premium-analytics-pkg" );

@@ -12,4 +12,3 @@ __( "You don’t have clicked links recorded yet.", "jetpack-premium-analytics-p
 __( "All clicks", "jetpack-premium-analytics-pkg" );
 __( "View all clicks", "jetpack-premium-analytics-pkg" );
 __( "We couldn't load clicks. Please try again in a moment.", "jetpack-premium-analytics-pkg" );
-__( "Retry", "jetpack-premium-analytics-pkg" );

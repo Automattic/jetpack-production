@@ -8,6 +8,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Bug fixes
 - Podcast Player: Load each podcast feed once per page, so pages with many players on one feed no longer run out of memory.
+- Premium Analytics: Stop offering a retry in Traffic widgets when a retry can't load the data.
 
 ## 16.6-a.1 - 2026-12-21
 ### Enhancements
