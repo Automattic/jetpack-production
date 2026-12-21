@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Keep the stored plan current on sites without the Jetpack plugin.
+- Prevent a fatal error when WordPress.com sends an empty or malformed list of site features.
 
 ## [6.23.7] - 2026-12-21
 ### Changed
