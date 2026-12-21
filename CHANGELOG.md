@@ -67,6 +67,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
 - Comments API: Include WordPress.com user ID and login for synced Jetpack comments when author_wpcom_data is requested on WordPress.com.
+- Update package dependencies.
 
 ## 16.5.1 - 2026-12-17
 ### Enhancements
