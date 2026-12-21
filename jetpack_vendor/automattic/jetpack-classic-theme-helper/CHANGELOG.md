@@ -5,12 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.15.19-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.15.19] - 2026-12-21
 ### Changed
-- Update package dependencies.
+- Update package dependencies. [#56457]
 
 ## [0.15.18] - 2026-12-17
 ### Fixed
@@ -660,7 +657,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Add wordpress folder on gitignore. [#37177]
 
-[0.15.19-alpha]: https://github.com/Automattic/jetpack-classic-theme-helper/compare/v0.15.18...v0.15.19-alpha
+[0.15.19]: https://github.com/Automattic/jetpack-classic-theme-helper/compare/v0.15.18...v0.15.19
 [0.15.18]: https://github.com/Automattic/jetpack-classic-theme-helper/compare/v0.15.17...v0.15.18
 [0.15.17]: https://github.com/Automattic/jetpack-classic-theme-helper/compare/v0.15.16...v0.15.17
 [0.15.16]: https://github.com/Automattic/jetpack-classic-theme-helper/compare/v0.15.15...v0.15.16

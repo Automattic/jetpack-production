@@ -660,7 +660,7 @@ class Jetpack_Subscriptions_Widget extends WP_Widget {
 	 *
 	 * Built from the queried object, not the request.
 	 *
-	 * @since 16.6-a.0
+	 * @since 16.6
 	 *
 	 * @return string
 	 */
