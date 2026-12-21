@@ -7,6 +7,7 @@
 This is an alpha version! The changes listed here are not final.
 
 ### Bug fixes
+- Backup: Stop asking WordPress.com for the site's plan each time abilities load, which sent repeated requests on sites using plugins like Elementor.
 - Podcast Player: Load each podcast feed once per page, so pages with many players on one feed no longer run out of memory.
 - Premium Analytics: Stop offering a retry in Traffic widgets when a retry can't load the data.
 

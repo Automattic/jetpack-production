@@ -110,9 +110,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-backup' => array(
-            'pretty_version' => '5.4.3',
-            'version' => '5.4.3.0',
-            'reference' => '8454b150b0cc1e21e7c325377348ca1a2d69b791',
+            'pretty_version' => '5.4.4-alpha.1797894427',
+            'version' => '5.4.4.0-alpha1797894427',
+            'reference' => '5f3deb7b4c0f0289324545f6f7d22db63a97ddf3',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-backup',
             'aliases' => array(),
@@ -398,9 +398,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-my-jetpack' => array(
-            'pretty_version' => '6.23.7',
-            'version' => '6.23.7.0',
-            'reference' => 'b582b5fa69e13e9c06caca2cc75cfaee916d33a7',
+            'pretty_version' => '6.24.0-alpha.1797894427',
+            'version' => '6.24.0.0-alpha1797894427',
+            'reference' => 'c66dce8e8bc5f39eb2738dade2340c0bb32e3966',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-my-jetpack',
             'aliases' => array(),
@@ -544,7 +544,7 @@
         'automattic/jetpack-search' => array(
             'pretty_version' => '8.6.1',
             'version' => '8.6.1.0',
-            'reference' => 'b6d827e62508c84e19fd1abf3a99af5545b834ec',
+            'reference' => '3b12c6b7c2d048105a7f0e9d4c09f6b2fdf4c3d7',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-search',
             'aliases' => array(),
@@ -607,7 +607,7 @@
         'automattic/jetpack-videopress' => array(
             'pretty_version' => '0.70.0',
             'version' => '0.70.0.0',
-            'reference' => '67d4433a3f24ed079d576d908edecaf7a1f55515',
+            'reference' => '5a99abca746067e2b273b1abe7cb962f5594be26',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-videopress',
             'aliases' => array(),
