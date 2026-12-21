@@ -7,8 +7,6 @@
 This is an alpha version! The changes listed here are not final.
 
 ### Bug fixes
-- Backup: Stop asking WordPress.com for the site's plan each time abilities load, which sent repeated requests on sites using plugins like Elementor.
-- My Jetpack: Prevent a fatal error when WordPress.com sends an empty or malformed list of site features.
 - Podcast Player: Load each podcast feed once per page, so pages with many players on one feed no longer run out of memory.
 - Premium Analytics: Stop offering a retry in Traffic widgets when a retry can't load the data.
 
@@ -76,6 +74,11 @@ This is an alpha version! The changes listed here are not final.
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
 - Comments API: Include WordPress.com user ID and login for synced Jetpack comments when author_wpcom_data is requested on WordPress.com. [#56275]
 - Update package dependencies. [#56457] [#56459]
+
+## 16.5.2 - 2026-12-21
+### Bug fixes
+- Backup: Stop asking WordPress.com for the site's plan each time abilities load, which sent repeated requests on sites using plugins like Elementor. [#56485]
+- My Jetpack: Prevent a fatal error when WordPress.com sends an empty or malformed list of site features. [#56491]
 
 ## 16.5.1 - 2026-12-17
 ### Enhancements
