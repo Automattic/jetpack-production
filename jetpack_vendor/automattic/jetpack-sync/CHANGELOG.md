@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Deprecated
 - Leave connected users' role changes to the Connection package, which now sends them itself.
 
+### Fixed
+- Plugin and theme editor: Stop emptying the edited file before core keeps its rollback copy.
+
 ## [5.9.2] - 2026-12-17
 ### Fixed
 - Full Sync and checksums: Select users by role instead of user level, and include users hidden from user queries. [#56212]

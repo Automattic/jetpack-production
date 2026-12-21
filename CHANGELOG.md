@@ -55,6 +55,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Line the leaderboard column headings up with their figures.
 - Protect: Show a threat as fixed in the report opened from an alert email, instead of as no longer detected.
 - Shortcodes: Give the Google Maps embed an accessible title, and keep a title set on a pasted Google Maps iframe.
+- Sync: Stop the plugin and theme file editors from emptying a file when WordPress reverts a rejected edit.
 - VideoPress: Only show the "finish your video upload" notice when someone tries to save or publish during an upload, and stop "Save draft" from saving the post before the video is uploaded.
 - VideoPress: Save a video's rating on the site when its details had no rating before.
 - VideoPress: Split `useBlockAttributes` into separate `useSelect` calls to avoid returning new object references in the site editor.
