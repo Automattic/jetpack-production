@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Add a feature flag for AI chapter suggestions in the chapters editor, off by default.
+
 ### Fixed
 - Onboarding modal: Remember the dismissal for each user, so it stays closed in every browser.
 - VideoPress: Show SRT subtitle files in the subtitle upload file picker on macOS.
