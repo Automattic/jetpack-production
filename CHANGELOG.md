@@ -2,6 +2,13 @@
 
 ### This is a list detailing changes for all Jetpack releases.
 
+## 16.6-a.2 - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Bug fixes
+- Podcast Player: Load each podcast feed once per page, so pages with many players on one feed no longer run out of memory.
+
 ## 16.6-a.1 - 2026-12-21
 ### Enhancements
 - Blaze: Load the Blaze Ads dashboard from Jetpack itself instead of WordPress.com. [#55566]
