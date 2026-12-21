@@ -29,8 +29,8 @@ _x( 'Top authors by views, with their most viewed posts.', 'widget description',
 _x( 'The authors whose content received the most views.', 'widget help content', 'jetpack-premium-analytics-pkg' );
 _x( 'Learn more', 'widget help link label', 'jetpack-premium-analytics-pkg' );
 _x( 'Bot activity', 'widget title', 'jetpack-premium-analytics-pkg' );
-_x( 'The bots that requested your site, in six groups from AI training to unidentified bots.', 'widget description', 'jetpack-premium-analytics-pkg' );
-_x( 'Bot requests by group: AI training, AI search, AI assistants and agents, search engines, other known bots, and unidentified bots. Open a group to see the bots in it.', 'widget help content', 'jetpack-premium-analytics-pkg' );
+_x( 'The bots that requested your site, with AI bots in a section of their own.', 'widget description', 'jetpack-premium-analytics-pkg' );
+_x( 'Bot requests in two sections. AI covers AI search, AI assistants and agents, and AI training; Other covers identified bots, search engines and unidentified bots. Open a group to see the bots in it. Requests the edge couldn\'t classify as people or bots aren\'t counted.', 'widget help content', 'jetpack-premium-analytics-pkg' );
 _x( 'Top links clicked', 'widget title', 'jetpack-premium-analytics-pkg' );
 _x( 'Most clicked external links on your site.', 'widget description', 'jetpack-premium-analytics-pkg' );
 _x( 'The external links your visitors clicked most often, sorted by clicks.', 'widget help content', 'jetpack-premium-analytics-pkg' );

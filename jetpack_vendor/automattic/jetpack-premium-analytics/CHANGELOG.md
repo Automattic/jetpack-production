@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- AI tab: Split Bot activity into AI and Other sections, each with its total and its groups sorted by requests, and rename Other known bots to Identified bots.
+
 ### Removed
 - Settings: Stop naming Arqam360 Cookie Consent Banner in the visitor consent card, now that it is closed on WordPress.org.
 
