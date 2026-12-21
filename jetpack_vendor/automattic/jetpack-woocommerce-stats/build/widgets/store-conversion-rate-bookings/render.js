@@ -9,6 +9,9 @@
 __( "The response is not a valid JSON response.", "jetpack-woocommerce-stats-pkg" );
 __( "Your plan doesn't include this data. Upgrade to access it.", "jetpack-woocommerce-stats-pkg" );
 __( "Your plan includes this data from %s. Upgrade to access your full history.", "jetpack-woocommerce-stats-pkg" );
+__( "Connect Jetpack to WordPress.com to see this data.", "jetpack-woocommerce-stats-pkg" );
+__( "This data isn’t available for your store.", "jetpack-woocommerce-stats-pkg" );
+__( "Connect", "jetpack-woocommerce-stats-pkg" );
 __( "Upgrade", "jetpack-woocommerce-stats-pkg" );
 __( "Sessions", "jetpack-woocommerce-stats-pkg" );
 __( "Cart", "jetpack-woocommerce-stats-pkg" );
