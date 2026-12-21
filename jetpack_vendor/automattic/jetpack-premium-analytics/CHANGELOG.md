@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Settings: Stop naming Arqam360 Cookie Consent Banner in the visitor consent card, now that it is closed on WordPress.org.
 
 ### Fixed
+- Error reporting: Stop logging the cancellation of a data request as an error.
 - Leaderboards: Line the column headings up with their figures.
 
 ## [0.23.0] - 2026-12-18
