@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Settings: Show "Edit rules" links by default for the subscription overlay, pop-up and floating button.
+- Update package dependencies.
 
 ### Fixed
 - Settings: Clarify how to clear category and tag rules for the subscription pop-up and floating button.

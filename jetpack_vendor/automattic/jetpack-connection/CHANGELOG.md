@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Connectors card: Disconnect the site through the connection store.
 - Send connected users' role changes to WordPress.com signed with the blog token, so they reach it whoever makes the change, and hand the connection to another connected administrator when its owner is no longer one, where the site allows it.
+- Update package dependencies.
 
 ## [9.23.2] - 2026-12-17
 ### Changed

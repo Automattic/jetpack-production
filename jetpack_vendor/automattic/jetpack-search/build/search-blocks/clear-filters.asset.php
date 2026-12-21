@@ -2,6 +2,6 @@
 	'dependencies' => array(
 		'jetpack-search/store'
 	),
-	'version' => 'b288ff429993b4cedc48',
+	'version' => '9eab0df3f7f8c6903e79',
 	'type' => 'module'
 );

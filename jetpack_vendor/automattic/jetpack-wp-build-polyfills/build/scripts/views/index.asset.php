@@ -6,5 +6,5 @@
 		'wp-preferences',
 		'wp-private-apis'
 	),
-	'version' => '04a84d9d6d9fe6c32b78'
+	'version' => '3d4292f278a538a92e0e'
 );

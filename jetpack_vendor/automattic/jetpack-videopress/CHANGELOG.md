@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Add a feature flag for AI chapter suggestions in the chapters editor, off by default.
 - Chapters: Preview suggested chapters on the timeline before you accept them.
 
+### Changed
+- Update package dependencies.
+
 ### Fixed
 - Onboarding modal: Remember the dismissal for each user, so it stays closed in every browser.
 - VideoPress: Show SRT subtitle files in the subtitle upload file picker on macOS.

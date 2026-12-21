@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Add a setting to redirect the podcast feed to a new host with an HTTP 301 redirect and an `<itunes:new-feed-url>` tag.
 
+### Changed
+- Update package dependencies.
+
 ## [2.3.3] - 2026-12-16
 ### Changed
 - Distribution: Explain on the Pocket Casts row when show changes reach Pocket Casts and that there is no listing to claim. [#56138]

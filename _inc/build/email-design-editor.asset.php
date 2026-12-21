@@ -35,5 +35,5 @@
 		'wp-style-engine',
 		'wp-url'
 	),
-	'version' => '8520b9a364c9526b2024'
+	'version' => 'a921684c2ce1c9bfe3f0'
 );

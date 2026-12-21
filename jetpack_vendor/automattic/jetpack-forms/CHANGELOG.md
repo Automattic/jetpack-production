@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Contact Form: record which check rejected a submission, so a blocked response can be told apart from a spam verdict.
 - Responses: Show notes on the single response page when notes are enabled.
 
+### Changed
+- Update package dependencies.
+
 ### Fixed
 - Add the standard gap above the form's link in newsletter emails.
 - Contact Form: record Tracks events for submissions from logged-out visitors, which were previously dropped.

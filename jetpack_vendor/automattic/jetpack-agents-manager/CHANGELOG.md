@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Update package dependencies.
+
 ## [0.13.0] - 2026-12-16
 ### Added
 - Pass on whether the user turned off the site tools for AI agents. A failed request for the state now returns an error instead of the defaults. [#56200]
