@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Removed
+- Remove the unused products table and unowned-products card.
+
 ## [6.24.0] - 2026-12-21
 ### Added
 - Backup: Let callers check the stored plan for a current Backup plan only. [#56485]
