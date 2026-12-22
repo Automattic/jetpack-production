@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Jetpack AI page: Show no call to action on unregistered sites, instead of a connect link that no one could use.
 - Remove the unused products table and unowned-products card.
 
+### Fixed
+- Record the page view before the product card loads, so each load counts towards the right view.
+
 ## [6.24.0] - 2026-12-21
 ### Added
 - Backup: Let callers check the stored plan for a current Backup plan only. [#56485]
