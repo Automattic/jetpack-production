@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Removed
+- Jetpack AI page: Show no call to action on unregistered sites, instead of a connect link that no one could use.
 - Remove the unused products table and unowned-products card.
 
 ## [6.24.0] - 2026-12-21
