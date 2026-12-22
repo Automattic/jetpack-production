@@ -6,6 +6,9 @@
 
 This is an alpha version! The changes listed here are not final.
 
+### Enhancements
+- Connection: Warn before the connection owner is demoted on the Users screens, with the option to transfer the connection first, and hand the connection to another connected administrator when the owner is deleted.
+
 ### Bug fixes
 - Podcast Player: Load each podcast feed once per page, so pages with many players on one feed no longer run out of memory.
 - Premium Analytics: Stop offering a retry in Traffic widgets when a retry can't load the data.
