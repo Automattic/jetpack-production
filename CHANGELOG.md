@@ -2,6 +2,14 @@
 
 ### This is a list detailing changes for all Jetpack releases.
 
+## 16.6-a.0 - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
+### Bug fixes
+- Plans: Prevent a fatal error when WordPress.com sends a plan without a list of active features.
+- Sync: Stop the plugin and theme file editors from emptying a file when WordPress reverts a rejected edit.
+
 ## 16.5.2 - 2026-12-21
 ### Bug fixes
 - Backup: Stop asking WordPress.com for the site's plan each time abilities load, which sent repeated requests on sites using plugins like Elementor.
