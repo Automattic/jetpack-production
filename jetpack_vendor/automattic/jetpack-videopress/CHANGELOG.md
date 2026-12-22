@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Chapters: Offer suggested chapters in the video dashboard's chapters editor too.
+
 ### Removed
 - Remove the unused myJetpackConnectUrl from the block editor state.
 
