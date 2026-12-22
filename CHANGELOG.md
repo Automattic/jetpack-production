@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Stop offering a retry in Traffic widgets when a retry can't load the data.
 - Sharing: Fix galleries disappearing from themes that use get_post_gallery() when Sharing is enabled.
 - Sharing: Fix the Settings › Sharing screen showing a blank page.
+- Tiled Gallery: Use the editor's theme color for the selected image outline.
 
 ## 16.6-a.1 - 2026-12-21
 ### Enhancements
