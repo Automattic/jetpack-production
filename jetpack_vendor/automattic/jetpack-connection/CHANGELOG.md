@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- Site Health: Explain when WordPress.com gets an unexpected response from the site, instead of offering a reconnect that cannot fix it.
 - Warn before the connection owner is demoted on the Users screens, with the option to transfer the connection first, and hand the connection to another connected administrator when the owner is deleted or removed from the site.
 
 ## [9.24.0] - 2026-12-21
