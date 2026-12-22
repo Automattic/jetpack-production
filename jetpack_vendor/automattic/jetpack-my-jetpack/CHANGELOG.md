@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [6.24.1-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
 ## [6.24.0] - 2026-12-21
 ### Added
 - Backup: Let callers check the stored plan for a current Backup plan only. [#56485]
@@ -3492,6 +3496,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Created package
 
+[6.24.1-alpha]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.24.0...6.24.1-alpha
 [6.24.0]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.7...6.24.0
 [6.23.7]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.6...6.23.7
 [6.23.6]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.5...6.23.6

@@ -5,6 +5,10 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [7.1.5-alpha] - unreleased
+
+This is an alpha version! The changes listed here are not final.
+
 ## [7.1.4] - 2026-12-16
 ### Changed
 - Internal updates.
@@ -615,6 +619,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Packages: Introduce a status package
 
+[7.1.5-alpha]: https://github.com/Automattic/jetpack-status/compare/v7.1.4...v7.1.5-alpha
 [7.1.4]: https://github.com/Automattic/jetpack-status/compare/v7.1.3...v7.1.4
 [7.1.3]: https://github.com/Automattic/jetpack-status/compare/v7.1.2...v7.1.3
 [7.1.2]: https://github.com/Automattic/jetpack-status/compare/v7.1.1...v7.1.2
