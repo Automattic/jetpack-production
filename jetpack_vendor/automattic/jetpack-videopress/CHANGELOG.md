@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Removed
+- Remove the unused myJetpackConnectUrl from the block editor state.
+
 ## [0.70.0] - 2026-12-21
 ### Added
 - Add a feature flag for AI chapter suggestions in the chapters editor, off by default. [#56345]
