@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Subscribers: Add a "Send a welcome email" option when adding or importing subscribers, off by default on private, Coming Soon, and staging sites.
 
+### Changed
+- Subscribers: Show the "Send a welcome email" option as a toggle, matching the categories toggle.
+
 ## [0.21.1] - 2026-12-21
 ### Changed
 - Settings: Show "Edit rules" links by default for the subscription overlay, pop-up and floating button. [#56217]
