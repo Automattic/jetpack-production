@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - Podcast Player: Load each podcast feed once per page, so pages with many players on one feed no longer run out of memory.
 - Premium Analytics: Stop offering a retry in Traffic widgets when a retry can't load the data.
 - Sharing: Fix galleries disappearing from themes that use get_post_gallery() when Sharing is enabled.
+- Sitemaps: Prevent redirect loops and missing sitemap files when the homepage URL has a different path.
 - Tiled Gallery: Use the editor's theme color for the selected image outline.
 
 ## 16.6-a.1 - 2026-12-21
