@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Fixed
+- Fix the gallery URL filter staying attached after looking up gallery images, which made get_post_gallery() return empty HTML.
+
 ## [0.3.9] - 2026-12-18
 ### Changed
 - Update dependencies.

@@ -470,9 +470,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-post-media' => array(
-            'pretty_version' => '0.3.10-alpha.1797906895',
-            'version' => '0.3.10.0-alpha1797906895',
-            'reference' => '058aa758e53cbbe520647dff53cda38adab3cc8f',
+            'pretty_version' => '0.3.10-alpha.1797953758',
+            'version' => '0.3.10.0-alpha1797953758',
+            'reference' => '7d1740930a1a5676c4de7c236f2d74c277bf95d8',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-post-media',
             'aliases' => array(),
