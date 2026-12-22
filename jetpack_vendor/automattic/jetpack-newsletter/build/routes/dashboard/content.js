@@ -111,6 +111,10 @@ __( "By clicking “Add subscribers,” you represent that you’ve obtained the
 __( "Add these subscribers to specific categories", "jetpack-newsletter" );
 __( "Categories", "jetpack-newsletter" );
 __( "Type to add categories", "jetpack-newsletter" );
+__( "Off by default while your site is in Coming Soon mode.", "jetpack-newsletter" );
+__( "Off by default while your site is private.", "jetpack-newsletter" );
+__( "Off by default on staging sites.", "jetpack-newsletter" );
+__( "Send a welcome email", "jetpack-newsletter" );
 __( "These entries don’t look like valid email addresses and will be skipped: %s", "jetpack-newsletter" );
 __( "Your subscribers are being imported. This may take a few minutes. You can close this window and we’ll notify you when the import is complete.", "jetpack-newsletter" );
 __( "Your recent import is taking longer than expected to complete. If this issue persists, please contact our support team for assistance.", "jetpack-newsletter" );

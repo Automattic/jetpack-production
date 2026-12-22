@@ -10,6 +10,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Explain in Site Health when WordPress.com gets an unexpected response from the site, instead of offering a reconnect that cannot fix it.
 - Connection: Warn before the connection owner is demoted on the Users screens, with the option to transfer the connection first, and hand the connection to another connected administrator when the owner is deleted.
 - External Media: Allow selecting up to 50 Google Photos, Pexels, or Openverse items at once, and show a notice when the limit is reached.
+- Newsletter: Add a "Send a welcome email" option when adding or importing subscribers, off by default on private, Coming Soon, and staging sites.
 
 ### Bug fixes
 - Media: Keep the original image when a restored image is edited again, so it can always be restored.
