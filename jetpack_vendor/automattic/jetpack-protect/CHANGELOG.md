@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Align the dashboard cards with the SEO overview.
+
 ## [0.9.0] - 2026-12-21
 ### Added
 - Add abilities that let AI agents check and change the firewall settings, including the IP allow and block lists. [#56258]
