@@ -434,9 +434,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-plans' => array(
-            'pretty_version' => '0.17.1-alpha.1797906895',
-            'version' => '0.17.1.0-alpha1797906895',
-            'reference' => '9e023c7ec7d327c58d746fb61eb1a18cb01172eb',
+            'pretty_version' => '0.17.1-alpha.1797953507',
+            'version' => '0.17.1.0-alpha1797953507',
+            'reference' => '051dcad573e61b06ee30767082a9c4b5235be3fa',
             'type' => 'library',
             'install_path' => __DIR__ . '/../automattic/jetpack-plans',
             'aliases' => array(),

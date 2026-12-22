@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Fixed
+- Prevent a fatal error when WordPress.com sends a plan without a list of active features.
+
 ## [0.17.0] - 2026-12-16
 ### Added
 - Add `Current_Plan::refresh_if_stale()`, which refreshes a cached plan last received from WordPress.com over a day ago. [#56144]

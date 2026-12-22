@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 ### Bug fixes
 - Media: Keep the original image when a restored image is edited again, so it can always be restored.
 - My Jetpack: Stop showing a link on the Jetpack AI page that can't work while the site isn't connected.
+- Plans: Prevent a fatal error when WordPress.com sends a plan without a list of active features.
 - Podcast Player: Load each podcast feed once per page, so pages with many players on one feed no longer run out of memory.
 - Premium Analytics: Stop offering a retry in Traffic widgets when a retry can't load the data.
 
