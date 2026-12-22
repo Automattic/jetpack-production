@@ -14,11 +14,9 @@ This is an alpha version! The changes listed here are not final.
 ### Bug fixes
 - Media: Keep the original image when a restored image is edited again, so it can always be restored.
 - My Jetpack: Stop showing a link on the Jetpack AI page that can't work while the site isn't connected.
-- Plans: Prevent a fatal error when WordPress.com sends a plan without a list of active features.
 - Podcast Player: Load each podcast feed once per page, so pages with many players on one feed no longer run out of memory.
 - Premium Analytics: Stop offering a retry in Traffic widgets when a retry can't load the data.
 - Sharing: Fix galleries disappearing from themes that use get_post_gallery() when Sharing is enabled.
-- Sharing: Fix the Settings › Sharing screen showing a blank page.
 - Tiled Gallery: Use the editor's theme color for the selected image outline.
 
 ## 16.6-a.1 - 2026-12-21
@@ -85,6 +83,12 @@ This is an alpha version! The changes listed here are not final.
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
 - Comments API: Include WordPress.com user ID and login for synced Jetpack comments when author_wpcom_data is requested on WordPress.com. [#56275]
 - Update package dependencies. [#56457] [#56459]
+
+## 16.5.3 - 2026-12-22
+### Bug fixes
+- Plans: Prevent a fatal error when WordPress.com sends a plan without a list of active features. [#56493]
+- Sharing: Fix the Sharing settings screen showing a blank page. [#56236]
+- Sync: Stop the plugin and theme file editors from emptying a file when WordPress reverts a rejected edit. [#56386]
 
 ## 16.5.2 - 2026-12-21
 ### Bug fixes
