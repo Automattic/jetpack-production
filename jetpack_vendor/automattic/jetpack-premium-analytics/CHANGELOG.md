@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Remove the widget footer height override now that the widget dashboard keeps one footer height itself.
 - Widgets: Say from which day the plan includes the data when WordPress.com refuses an earlier one, and stop offering a retry when it can't load the data.
 
+### Fixed
+- AI tab: Center the Requests by source totals when a short tile has no room for the chart, instead of leaving empty space under them.
+
 ## [0.23.1] - 2026-12-21
 ### Changed
 - AI tab: Split Bot activity into AI and Other sections, each with its total and its groups sorted by requests, and rename Other known bots to Identified bots. [#56291]
