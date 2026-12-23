@@ -479,9 +479,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-premium-analytics' => array(
-            'pretty_version' => '0.23.2-alpha.1798011780',
-            'version' => '0.23.2.0-alpha1798011780',
-            'reference' => '2dfb12ef0bc65839044b7a9da5b9d5bd7e1b6b81',
+            'pretty_version' => '0.23.2-alpha.1798065888',
+            'version' => '0.23.2.0-alpha1798065888',
+            'reference' => '843ec718d39fb36738a0c8bced38bbf5ed14ce34',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-premium-analytics',
             'aliases' => array(),
