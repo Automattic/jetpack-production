@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - External Media: Allow selecting up to 50 Google Photos, Pexels, or Openverse items at once, and show a notice when the limit is reached.
 - Newsletter: Add a "Send a welcome email" option when adding or importing subscribers, off by default on private, Coming Soon, and staging sites.
 - Newsletter: Add paywall rules for posts by category or tag.
+- Newsletter: Show which paywall rule applies to a post and let authors choose a different audience or return to the rule.
 - Sharing: Let AI agents add or remove the Sharing Buttons and Like blocks on block themes, even with the Sharing and Likes modules off.
 - VideoPress: Add an ability that lets AI agents delete a video, and let them find the posts that embed it first.
 
