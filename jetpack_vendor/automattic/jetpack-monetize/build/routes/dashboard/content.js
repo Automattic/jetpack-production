@@ -478,7 +478,7 @@ __( "Connected to %s.", "jetpack-monetize" );
 __( "Connected to Stripe.", "jetpack-monetize" );
 __( "Disconnect", "jetpack-monetize" );
 __( "Disconnect Stripe?", "jetpack-monetize" );
-__( "Once you disconnect payments from Stripe, new subscribers won’t be able to sign up and existing subscriptions will stop working.", "jetpack-monetize" );
+__( "Once you disconnect payments from Stripe, new subscribers won’t be able to sign up and existing subscriptions will stop working. Paid posts will stay locked. To unlock a post, edit it and remove the Paywall block, or set Audience to Everyone if it doesn’t have one.", "jetpack-monetize" );
 __( "Connect a Stripe account to start collecting payments.", "jetpack-monetize" );
 __( "Previously connected to %s.", "jetpack-monetize" );
 __( "Ask a site administrator to connect Stripe.", "jetpack-monetize" );

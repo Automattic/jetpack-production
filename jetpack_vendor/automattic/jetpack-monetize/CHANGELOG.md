@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Fixed
+- Payments: Warn in the Stripe disconnect dialog that paid posts stay locked and explain how to unlock them.
+
 ## [0.5.3] - 2026-12-21
 ### Changed
 - Update dependencies. [#56335]
