@@ -641,9 +641,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-wp-build-polyfills' => array(
-            'pretty_version' => '0.8.6-alpha.1797906895',
-            'version' => '0.8.6.0-alpha1797906895',
-            'reference' => '617a04f484e076a22495db135df6bf28ea642621',
+            'pretty_version' => '0.8.6-alpha.1798036392',
+            'version' => '0.8.6.0-alpha1798036392',
+            'reference' => 'a4b016855a6a99a6a141ce49ae4e824b405bbb7f',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-wp-build-polyfills',
             'aliases' => array(),

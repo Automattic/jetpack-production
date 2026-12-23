@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 - VideoPress: Add an ability that lets AI agents delete a video, and let them find the posts that embed it first.
 
 ### Bug fixes
+- Dashboards: Stop pages from flashing and zooming in when opened from another admin page.
 - Media: Keep the original image when a restored image is edited again, so it can always be restored.
 - Monetize: Warn in the Stripe disconnect dialog that paid posts stay locked and explain how to unlock them.
 - My Jetpack: Stop showing a link on the Jetpack AI page that can't work while the site isn't connected.
