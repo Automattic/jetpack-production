@@ -14,7 +14,7 @@ use Automattic\Jetpack\Status\Host;
  */
 class Main {
 
-	const PACKAGE_VERSION = '0.30.11-alpha';
+	const PACKAGE_VERSION = '0.31.0-alpha';
 
 	/**
 	 * Initializer.
