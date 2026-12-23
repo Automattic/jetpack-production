@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Remove the widget footer height override now that the widget dashboard keeps one footer height itself.
+- Settings: Describe the admin bar chart as daily views for the last 7 days.
 - Widgets: Say from which day the plan includes the data when WordPress.com refuses an earlier one, and stop offering a retry when it can't load the data.
 
 ### Fixed

@@ -573,7 +573,7 @@ __( "Displays information on your site activity, including visitors and popular 
 _x( "Jetpack Stats", "Settings header", "jetpack" );
 __( "Manage Stats settings", "jetpack" );
 __( "Expand to update settings for how visits are counted and manage who can view this information.", "jetpack" );
-__( "Include a small chart in your admin bar with a 48-hour traffic snapshot", "jetpack" );
+__( "Include a small chart in your admin bar with your daily views for the last 7 days", "jetpack" );
 __( "Count logged in page views from", "jetpack" );
 __( "Allow Jetpack Stats to be viewed by", "jetpack" );
 _x( "Copy", "verb", "jetpack" );

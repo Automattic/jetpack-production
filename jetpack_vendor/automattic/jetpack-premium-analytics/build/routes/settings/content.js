@@ -52,7 +52,7 @@ __( "Upgrade", "jetpack-premium-analytics-pkg" );
 __( "Your current plan", "jetpack-premium-analytics-pkg" );
 __( "%1$s (%2$s)", "jetpack-premium-analytics-pkg" );
 __( "Include a small chart in admin bar", "jetpack-premium-analytics-pkg" );
-__( "Displays a 48-hour traffic snapshot and information on your site activity, including visitors and popular posts or pages.", "jetpack-premium-analytics-pkg" );
+__( "Displays your daily views for the last 7 days, with total views and visitors on hover.", "jetpack-premium-analytics-pkg" );
 __( "Allow Jetpack Stats to be viewed by", "jetpack-premium-analytics-pkg" );
 __( "Administrators can always view stats.", "jetpack-premium-analytics-pkg" );
 __( "Count logged in page views from", "jetpack-premium-analytics-pkg" );

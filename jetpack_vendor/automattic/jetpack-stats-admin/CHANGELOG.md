@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Changed
+- REST API: Describe the admin bar setting as a chart of daily views for the last 7 days.
 - REST API: Pass on the details WordPress.com sends with an error, such as the earliest day the plan covers, and keep its HTTP status when it sends no JSON.
 
 ## 0.43.2 - 2026-12-21
