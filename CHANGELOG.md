@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Warn before the connection owner is demoted on the Users screens, with the option to transfer the connection first, and hand the connection to another connected administrator when the owner is deleted.
 - External Media: Allow selecting up to 50 Google Photos, Pexels, or Openverse items at once, and show a notice when the limit is reached.
 - Newsletter: Add a "Send a welcome email" option when adding or importing subscribers, off by default on private, Coming Soon, and staging sites.
+- Newsletter: Add paywall rules for posts by category or tag.
 - Sharing: Let AI agents add or remove the Sharing Buttons and Like blocks on block themes, even with the Sharing and Likes modules off.
 - VideoPress: Add an ability that lets AI agents delete a video, and let them find the posts that embed it first.
 
