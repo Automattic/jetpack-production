@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Add an ability that lets AI agents delete a video, and let them find the posts that embed it first.
 - Chapters: Offer suggested chapters in the video dashboard's chapters editor too.
 
+### Changed
+- Caption Manager: Use the shared notice component for the playback and validation messages.
+
 ### Removed
 - Remove the unused myJetpackConnectUrl from the block editor state.
 
