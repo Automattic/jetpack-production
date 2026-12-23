@@ -13,6 +13,9 @@ This is an alpha version! The changes listed here are not final.
 - Site Health: Explain when WordPress.com gets an unexpected response from the site, instead of offering a reconnect that cannot fix it.
 - Warn before the connection owner is demoted on the Users screens, with the option to transfer the connection first, and hand the connection to another connected administrator when the owner is deleted or removed from the site.
 
+### Fixed
+- Terms of Service: Avoid a fatal error when another plugin has already loaded an older version of the connection package.
+
 ## [9.24.0] - 2026-12-21
 ### Added
 - Health tests: Report when the site cannot verify WordPress.com's SSL certificate, and only recommend reconnecting when it can fix the failure. [#56301]
