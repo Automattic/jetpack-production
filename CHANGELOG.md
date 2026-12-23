@@ -29,6 +29,7 @@ This is an alpha version! The changes listed here are not final.
 - Sitemaps: Prevent redirect loops and missing sitemap files when the homepage URL has a different path.
 - Slideshow: Show slideshows in posts loaded by infinite scroll or the Load More button.
 - Tiled Gallery: Use the editor's theme color for the selected image outline.
+- VideoPress: Upload subtitle files dropped anywhere on the caption manager, instead of opening them in the browser.
 - WordAds: Show ad settings instead of an upgrade offer when the site already has access through Jetpack Creator or a bundle.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
