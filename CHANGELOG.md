@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 ### Bug fixes
 - Dashboards: Stop pages from flashing and zooming in when opened from another admin page.
 - Goodreads: Accept user IDs and bookshelf links, improve lookup errors, and show a fallback link when books cannot load.
+- Instagram widget: Cache the token status check so front-end page renders no longer make a request to WordPress.com each time.
 - Media: Keep the original image when a restored image is edited again, so it can always be restored.
 - Monetize: Warn in the Stripe disconnect dialog that paid posts stay locked and explain how to unlock them.
 - My Jetpack: Link the Protect card to the Protect page on sites without a Scan plan.
