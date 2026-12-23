@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Changed
+- Social: On WordPress.com sites, show Social as included only on plans with its paid features, Business and up.
+
 ### Removed
 - Jetpack AI page: Show no call to action on unregistered sites, instead of a connect link that no one could use.
 - Remove the unused products table and unowned-products card.
