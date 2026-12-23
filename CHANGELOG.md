@@ -31,6 +31,7 @@ This is an alpha version! The changes listed here are not final.
 - WordAds: Show ad settings instead of an upgrade offer when the site already has access through Jetpack Creator or a bundle.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
+- Site Chat: Mark logged-in Automattician traffic in Tracks events so internal testing can be filtered out of product reporting.
 - Stats: Describe the admin bar chart setting as daily views for the last 7 days.
 
 ## 16.6-a.1 - 2026-12-21
