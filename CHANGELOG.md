@@ -25,6 +25,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Show a funnel-shaped loading state in the store conversion rate widgets, so they no longer change shape when the data arrives.
 - Premium Analytics: Stop offering a retry in Traffic widgets when a retry can't load the data.
 - Related Posts: Fix the block failing to display when Related Posts is enabled by default.
+- REST API: Prevent a fatal error when a request passes an array for a parameter that expects one of a fixed set of values.
 - Sharing: Fix galleries disappearing from themes that use get_post_gallery() when Sharing is enabled.
 - Sitemaps: Prevent redirect loops and missing sitemap files when the homepage URL has a different path.
 - Slideshow: Show slideshows in posts loaded by infinite scroll or the Load More button.
