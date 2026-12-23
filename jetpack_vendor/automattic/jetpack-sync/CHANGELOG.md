@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Added
+- Sync the confirmed custom newsletter reply-to address.
+
 ## [5.9.3] - 2026-12-21
 ### Deprecated
 - Leave connected users' role changes to the Connection package, which now sends them itself. [#55840]

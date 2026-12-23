@@ -11,6 +11,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Added
 - Add a Paywall rules card to manage subscriber access by category or tag.
+- Add REST endpoints for confirming a custom reply-to address with WordPress.com.
 - Subscribers: Add a "Send a welcome email" option when adding or importing subscribers, off by default on private, Coming Soon, and staging sites.
 
 ### Changed

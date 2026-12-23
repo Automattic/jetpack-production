@@ -348,6 +348,7 @@ class ComposerStaticInitf11009ded9fc4592b6a05b61ce272b3c_jetpackⓥ16_6_a_2
         'Automattic\\Jetpack\\Newsletter\\Action_Bar' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-action-bar.php',
         'Automattic\\Jetpack\\Newsletter\\Freshly_Pressed' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-freshly-pressed.php',
         'Automattic\\Jetpack\\Newsletter\\Reader_Link' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-reader-link.php',
+        'Automattic\\Jetpack\\Newsletter\\Reply_To_Controller' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-reply-to-controller.php',
         'Automattic\\Jetpack\\Newsletter\\Settings' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-settings.php',
         'Automattic\\Jetpack\\Newsletter\\Subscriber_Stats_Controller' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-subscriber-stats-controller.php',
         'Automattic\\Jetpack\\Newsletter\\Urls' => __DIR__ . '/../..' . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-urls.php',

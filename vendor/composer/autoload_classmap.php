@@ -316,6 +316,7 @@ return array(
     'Automattic\\Jetpack\\Newsletter\\Action_Bar' => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-action-bar.php',
     'Automattic\\Jetpack\\Newsletter\\Freshly_Pressed' => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-freshly-pressed.php',
     'Automattic\\Jetpack\\Newsletter\\Reader_Link' => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-reader-link.php',
+    'Automattic\\Jetpack\\Newsletter\\Reply_To_Controller' => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-reply-to-controller.php',
     'Automattic\\Jetpack\\Newsletter\\Settings' => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-settings.php',
     'Automattic\\Jetpack\\Newsletter\\Subscriber_Stats_Controller' => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-subscriber-stats-controller.php',
     'Automattic\\Jetpack\\Newsletter\\Urls' => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-urls.php',
