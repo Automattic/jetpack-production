@@ -15,6 +15,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Add paywall rules for posts by category or tag.
 - Newsletter: Show which paywall rule applies to a post and let authors choose a different audience or return to the rule.
 - Sharing: Let AI agents add or remove the Sharing Buttons and Like blocks on block themes, even with the Sharing and Likes modules off.
+- Social: On WordPress.com Atomic sites, send upgrade prompts to the WordPress.com plans that include Social's paid features.
 - VideoPress: Add an ability that lets AI agents delete a video, and let them find the posts that embed it first.
 
 ### Bug fixes
