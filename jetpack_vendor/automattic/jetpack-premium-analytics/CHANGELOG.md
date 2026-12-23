@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - AI tab: Center the Requests by source totals when a short tile has no room for the chart, instead of leaving empty space under them.
+- Widgets toolkit: Give funnel widgets a loading skeleton shaped like the funnel, so the body keeps its shape when the data arrives.
 
 ## [0.23.1] - 2026-12-21
 ### Changed
