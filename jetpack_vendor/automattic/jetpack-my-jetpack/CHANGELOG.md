@@ -14,6 +14,7 @@ This is an alpha version! The changes listed here are not final.
 - Remove the unused products table and unowned-products card.
 
 ### Fixed
+- Protect card: Link to the Protect page on sites without a Scan plan.
 - Record the page view before the product card loads, so each load counts towards the right view.
 
 ## [6.24.0] - 2026-12-21
