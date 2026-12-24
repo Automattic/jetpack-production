@@ -107,7 +107,7 @@ _n( "Remove %s matching subscriber", "Remove %s matching subscribers", 1, "jetpa
 __( "Remove all subscribers", "jetpack-newsletter" );
 _n( "Importing %d subscriber. This may take a few minutes.", "Importing %d subscribers. This may take a few minutes.", 1, "jetpack-newsletter" );
 __( "Import cancelled.", "jetpack-newsletter" );
-__( "Imports of more than 10,000 subscribers will go through a manual review before being added to your site.", "jetpack-newsletter" );
+__( "Large subscriber imports may need a manual review. During the review, new imports and newsletter emails are paused.", "jetpack-newsletter" );
 __( "By clicking “Add subscribers,” you represent that you’ve obtained the appropriate consent to email each person. Spam complaints or high bounce rate from your subscribers may lead to action against your account.", "jetpack-newsletter" );
 __( "Add these subscribers to specific categories", "jetpack-newsletter" );
 __( "Categories", "jetpack-newsletter" );

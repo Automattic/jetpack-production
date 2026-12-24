@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 - Scroll to the matching paywall rule when an author follows the View rule link from the editor.
 - Settings: Keep other edits when a setting fails to save, and save quick changes in order.
 - Show the "Newsletter is off" screen instead of a blank page when Newsletter is turned off.
+- Subscribers: Clarify the manual-review message in the Add Subscribers window.
 
 ## [0.21.1] - 2026-12-21
 ### Changed

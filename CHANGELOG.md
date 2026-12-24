@@ -28,6 +28,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Link the Protect card to the Protect page on sites without a Scan plan.
 - My Jetpack: On WordPress.com sites, show Social as included only on plans with its paid features, Business and up.
 - My Jetpack: Stop showing a link on the Jetpack AI page that can't work while the site isn't connected.
+- Newsletter: Clarify the manual-review message in the Add Subscribers window.
 - Newsletter: Fix the newsletter categories description, which said posts outside the selected categories are not emailed.
 - Newsletter: Keep other edits when a setting fails to save, and save quick changes in order.
 - Newsletter: Show the "Newsletter is off" screen instead of a blank page when Newsletter is turned off.
