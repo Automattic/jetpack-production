@@ -19,6 +19,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Scroll to the matching paywall rule when an author follows the View rule link from the editor.
+- Show the "Newsletter is off" screen instead of a blank page when Newsletter is turned off.
 
 ## [0.21.1] - 2026-12-21
 ### Changed
