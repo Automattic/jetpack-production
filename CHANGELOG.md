@@ -47,6 +47,7 @@ This is an alpha version! The changes listed here are not final.
 - Sharing: Fix galleries disappearing from themes that use get_post_gallery() when Sharing is enabled.
 - Sitemaps: Prevent redirect loops and missing sitemap files when the homepage URL has a different path.
 - Slideshow: Show slideshows in posts loaded by infinite scroll or the Load More button.
+- Social: Keep paragraph breaks from a manual post excerpt in social previews.
 - Tiled Gallery: Use the editor's theme color for the selected image outline.
 - VideoPress: Upload subtitle files dropped anywhere on the caption manager, instead of opening them in the browser.
 - WordAds: Show ad settings instead of an upgrade offer when the site already has access through Jetpack Creator or a bundle.

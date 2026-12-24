@@ -12,6 +12,9 @@ This is an alpha version! The changes listed here are not final.
 ### Changed
 - Social: On WordPress.com Atomic sites, send upgrade prompts to the WordPress.com plans that include Social's paid features.
 
+### Fixed
+- Keep paragraph breaks from a manual post excerpt in social previews.
+
 ## [0.91.6] - 2026-12-21
 ### Changed
 - Update package dependencies. [#56457]
