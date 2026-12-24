@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Fixed
 - Features: Offer Connect instead of a broken Open link when a feature's page needs the current admin's WordPress.com account.
+- Offer the Backup upgrade on WordPress.com Personal and Premium sites instead of showing Backup as included and active.
 - Protect card: Link to the Protect page on sites without a Scan plan.
 - Record the page view before the product card loads, so each load counts towards the right view.
 
