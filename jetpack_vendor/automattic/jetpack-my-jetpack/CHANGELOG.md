@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Added
+- Features: Offer Start for free on Search where the host sells its upgrade and the plan can't run it.
 - Header controls: Show Jetpack AI request usage in the connection menu.
 
 ### Changed

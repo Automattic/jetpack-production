@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - External Media: Allow selecting up to 50 Google Photos, Pexels, or Openverse items at once, and show a notice when the limit is reached.
 - Jetpack AI: Add the Jetpack connection menu, with the site's AI request usage, to the page header.
 - Jetpack AI: Show paid plans their request usage and reset date on the Overview.
+- My Jetpack: Offer free Jetpack Search next to the upgrade on WordPress.com plans without Search.
 - Newsletter: Add a "Send a welcome email" option when adding or importing subscribers, off by default on private, Coming Soon, and staging sites.
 - Newsletter: Add an Email tracking setting to send newsletter emails without open and click tracking.
 - Newsletter: Add paywall rules for posts by category or tag.
