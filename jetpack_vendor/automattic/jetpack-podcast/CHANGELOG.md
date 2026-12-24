@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Fixed
+- Podcast Episode block: Stop lazy loading square cover art that shows near the top of the page.
+
 ## [2.4.0] - 2026-12-21
 ### Added
 - Add a setting to redirect the podcast feed to a new host with an HTTP 301 redirect and an `<itunes:new-feed-url>` tag. [#56129]
