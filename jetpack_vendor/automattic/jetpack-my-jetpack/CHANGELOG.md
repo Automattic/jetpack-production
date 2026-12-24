@@ -5,9 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [6.24.1-alpha] - unreleased
+## [6.25.0-alpha] - unreleased
 
 This is an alpha version! The changes listed here are not final.
+
+### Added
+- Header controls: Show Jetpack AI request usage in the connection menu.
 
 ### Changed
 - Social: On WordPress.com sites, show Social as included only on plans with its paid features, Business and up.
@@ -3507,7 +3510,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Created package
 
-[6.24.1-alpha]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.24.0...6.24.1-alpha
+[6.25.0-alpha]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.24.0...6.25.0-alpha
 [6.24.0]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.7...6.24.0
 [6.23.7]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.6...6.23.7
 [6.23.6]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.5...6.23.6

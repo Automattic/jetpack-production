@@ -50,7 +50,7 @@ class Initializer {
 	 *
 	 * @var string
 	 */
-	const PACKAGE_VERSION = '6.24.1-alpha';
+	const PACKAGE_VERSION = '6.25.0-alpha';
 
 	/**
 	 * Feature flag that swaps the single-screen onboarding takeover for the setup wizard.
@@ -2042,6 +2042,8 @@ class Initializer {
 			// caches its report and wants a `force_refresh` hint the dashboard does not.
 			'premiumAnalyticsEnabled'  => Products\Stats::is_premium_analytics_enabled(),
 			'showAiModuleToggle'       => Products\Jetpack_Ai::is_feature_ui_enabled(),
+			// Core's verdict on WP_AI_SUPPORT; WordPress versions without it have no way to turn AI off.
+			'hostAllowsAi'             => ! function_exists( 'wp_supports_ai' ) || wp_supports_ai(),
 			'headerControls'           => self::is_header_controls_enabled(),
 			'accountConnect'           => Feature_Flags::is_enabled( self::ACCOUNT_CONNECT_FLAG ),
 			'overviewV1'               => self::is_overview_v1_enabled(),

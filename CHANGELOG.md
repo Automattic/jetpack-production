@@ -11,6 +11,8 @@ This is an alpha version! The changes listed here are not final.
 - Connection: Explain in Site Health when WordPress.com gets an unexpected response from the site, instead of offering a reconnect that cannot fix it.
 - Connection: Warn before the connection owner is demoted on the Users screens, with the option to transfer the connection first, and hand the connection to another connected administrator when the owner is deleted.
 - External Media: Allow selecting up to 50 Google Photos, Pexels, or Openverse items at once, and show a notice when the limit is reached.
+- Jetpack AI: Add the Jetpack connection menu, with the site's AI request usage, to the page header.
+- Jetpack AI: Show paid plans their request usage and reset date on the Overview.
 - Newsletter: Add a "Send a welcome email" option when adding or importing subscribers, off by default on private, Coming Soon, and staging sites.
 - Newsletter: Add paywall rules for posts by category or tag.
 - Newsletter: Show which paywall rule applies to a post and let authors choose a different audience or return to the rule.
@@ -23,6 +25,7 @@ This is an alpha version! The changes listed here are not final.
 - Dashboards: Stop pages from flashing and zooming in when opened from another admin page.
 - Goodreads: Accept user IDs and bookshelf links, improve lookup errors, and show a fallback link when books cannot load.
 - Instagram widget: Cache the token status check so front-end page renders no longer make a request to WordPress.com each time.
+- Jetpack AI: Stop showing the free plan upgrade prompt in the editor's "Improve with AI" panel when a paid plan reaches its fair usage limit.
 - Media: Keep the original image when a restored image is edited again, so it can always be restored.
 - Monetize: Warn in the Stripe disconnect dialog that paid posts stay locked and explain how to unlock them.
 - My Jetpack: Link the Protect card to the Protect page on sites without a Scan plan.
