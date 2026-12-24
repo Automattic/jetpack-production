@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - Subscribers: Show the "Send a welcome email" option as a toggle, matching the categories toggle.
 
 ### Fixed
+- Fix the newsletter categories description, which said posts outside the selected categories are not emailed.
 - Scroll to the matching paywall rule when an author follows the View rule link from the editor.
 - Show the "Newsletter is off" screen instead of a blank page when Newsletter is turned off.
 
