@@ -36,6 +36,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Fix the newsletter categories description, which said posts outside the selected categories are not emailed.
 - Newsletter: Keep other edits when a setting fails to save, and save quick changes in order.
 - Newsletter: Show the "Newsletter is off" screen instead of a blank page when Newsletter is turned off.
+- Newsletter: Show the site's categories as soon as you click the Categories field in Add subscribers.
 - Podcast Episode block: Stop lazy loading square cover art that shows near the top of the page.
 - Podcast Player: Load each podcast feed once per page, so pages with many players on one feed no longer run out of memory.
 - Premium Analytics: Show a funnel-shaped loading state in the store conversion rate widgets, so they no longer change shape when the data arrives.

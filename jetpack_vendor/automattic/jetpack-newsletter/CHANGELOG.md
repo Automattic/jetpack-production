@@ -24,6 +24,7 @@ This is an alpha version! The changes listed here are not final.
 - Settings: Keep other edits when a setting fails to save, and save quick changes in order.
 - Show the "Newsletter is off" screen instead of a blank page when Newsletter is turned off.
 - Subscribers: Clarify the manual-review message in the Add Subscribers window.
+- Subscribers: Show the site's categories as soon as you click the Categories field in Add subscribers.
 
 ## [0.21.1] - 2026-12-21
 ### Changed
