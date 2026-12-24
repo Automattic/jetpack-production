@@ -32,6 +32,7 @@ This is an alpha version! The changes listed here are not final.
 - Media: Keep the original image when a restored image is edited again, so it can always be restored.
 - Monetize: Warn in the Stripe disconnect dialog that paid posts stay locked and explain how to unlock them.
 - My Jetpack: Link the Protect card to the Protect page on sites without a Scan plan.
+- My Jetpack: Offer Connect instead of a broken Open link when a feature's page needs the current admin's WordPress.com account.
 - My Jetpack: On WordPress.com sites, show Social as included only on plans with its paid features, Business and up.
 - My Jetpack: Stop showing a link on the Jetpack AI page that can't work while the site isn't connected.
 - Newsletter: Clarify the manual-review message in the Add Subscribers window.

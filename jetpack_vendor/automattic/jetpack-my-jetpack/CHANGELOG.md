@@ -21,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 - Remove the unused products table and unowned-products card.
 
 ### Fixed
+- Features: Offer Connect instead of a broken Open link when a feature's page needs the current admin's WordPress.com account.
 - Protect card: Link to the Protect page on sites without a Scan plan.
 - Record the page view before the product card loads, so each load counts towards the right view.
 
