@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 This is an alpha version! The changes listed here are not final.
 
+### Fixed
+- Hide "Restore backup" on WordPress.com plans without self-serve backups.
+
 ## [0.7.17] - 2026-12-21
 ### Changed
 - Update dependencies.

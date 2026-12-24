@@ -23,6 +23,7 @@ This is an alpha version! The changes listed here are not final.
 - VideoPress: Add an ability that lets AI agents delete a video, and let them find the posts that embed it first.
 
 ### Bug fixes
+- Activity Log: Hide "Restore backup" on WordPress.com plans without self-serve backups.
 - Dashboards: Stop pages from flashing and zooming in when opened from another admin page.
 - Goodreads: Accept user IDs and bookshelf links, improve lookup errors, and show a fallback link when books cannot load.
 - Instagram widget: Cache the token status check so front-end page renders no longer make a request to WordPress.com each time.
