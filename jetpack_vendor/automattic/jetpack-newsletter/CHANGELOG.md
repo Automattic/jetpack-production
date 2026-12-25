@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Add a Paywall rules card to manage subscriber access by category or tag.
 - Add REST endpoints for confirming a custom reply-to address with WordPress.com.
 - Settings: Add an Email tracking toggle to send newsletter emails without open and click tracking.
+- Settings: Suggest a domain or mailbox under a confirmed custom reply-to address on WordPress.com sites.
 - Subscribers: Add a "Send a welcome email" option when adding or importing subscribers, off by default on private, Coming Soon, and staging sites.
 
 ### Changed

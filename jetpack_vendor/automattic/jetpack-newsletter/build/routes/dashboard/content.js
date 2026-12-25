@@ -427,6 +427,8 @@ __( "Until then, replies stay turned off.", "jetpack-newsletter" );
 __( "Until then, replies go to %s.", "jetpack-newsletter" );
 __( "Until then, replies aren’t delivered.", "jetpack-newsletter" );
 __( "Until then, replies are posted as public comments.", "jetpack-newsletter" );
+__( "Want replies at your own address, like hello@yoursite.com? <link>Get a domain</link>", "jetpack-newsletter" );
+__( "Prefer them at %s? <link>Add a mailbox</link>", "jetpack-newsletter" );
 __( "Couldn’t cancel the pending confirmation. Try again.", "jetpack-newsletter" );
 __( "Enter a valid email address.", "jetpack-newsletter" );
 __( "We can’t deliver email to this address. Check it or try a different one.", "jetpack-newsletter" );
