@@ -17,6 +17,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Add a "Send a welcome email" option when adding or importing subscribers, off by default on private, Coming Soon, and staging sites.
 - Newsletter: Add an Email tracking setting to send newsletter emails without open and click tracking.
 - Newsletter: Add paywall rules for posts by category or tag.
+- Newsletter: Clarify the Reply-to settings and link to the support guide.
 - Newsletter: Show which paywall rule applies to a post and let authors choose a different audience or return to the rule.
 - Newsletter: Warn before deleting a category or tag used by a paywall rule.
 - Sharing: Let AI agents add or remove the Sharing Buttons and Like blocks on block themes, even with the Sharing and Likes modules off.

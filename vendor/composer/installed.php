@@ -407,9 +407,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-newsletter' => array(
-            'pretty_version' => '0.22.0-alpha.1798123115',
-            'version' => '0.22.0.0-alpha1798123115',
-            'reference' => '054ed1347e8dc0e799aee99e0f449914fe26a280',
+            'pretty_version' => '0.22.0-alpha.1798196389',
+            'version' => '0.22.0.0-alpha1798196389',
+            'reference' => '4ae7ac9f00dc00adb6e6338eb5506c716134f3c7',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-newsletter',
             'aliases' => array(),

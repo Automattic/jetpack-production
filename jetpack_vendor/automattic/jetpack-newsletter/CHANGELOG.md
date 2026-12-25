@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - Subscribers: Add a "Send a welcome email" option when adding or importing subscribers, off by default on private, Coming Soon, and staging sites.
 
 ### Changed
+- Settings: Clarify the Reply-to options, link to the support guide, and add a feature flag for a custom reply-to address.
 - Subscribers: Show the "Send a welcome email" option as a toggle, matching the categories toggle.
 
 ### Fixed
