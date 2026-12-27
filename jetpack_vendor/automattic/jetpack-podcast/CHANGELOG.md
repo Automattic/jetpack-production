@@ -10,6 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 This is an alpha version! The changes listed here are not final.
 
 ### Fixed
+- Podcast dashboard: Recognize existing shows configured with the older category setting.
 - Podcast Episode block: Stop lazy loading square cover art that shows near the top of the page.
 
 ## [2.4.0] - 2026-12-21
