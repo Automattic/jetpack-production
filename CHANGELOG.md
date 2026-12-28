@@ -10,6 +10,9 @@ This is an alpha version! The changes listed here are not final.
 - Login protection: Catch PHP error when the recovery form is sent with a malformed email field.
 - Newsletter: Respect "Email new posts to subscribers by default" when the Blocks feature is off, so sites with that setting off stop emailing new posts.
 
+### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
+- Remove obsolete guards and fallbacks.
+
 ## 16.6-a.3 - 2026-12-28
 ### Enhancements
 - Admin: Give the SEO and Protect overview cards the same width on wide screens. [#56490]

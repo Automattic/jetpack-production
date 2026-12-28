@@ -16,5 +16,5 @@
 		'wp-plugins',
 		'wp-url'
 	),
-	'version' => 'b6e2fc96e71b27d3ad4b'
+	'version' => '49e2e0221daf8313d8b4'
 );
