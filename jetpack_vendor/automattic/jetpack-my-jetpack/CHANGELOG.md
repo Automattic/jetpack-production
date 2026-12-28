@@ -24,6 +24,7 @@ This is an alpha version! The changes listed here are not final.
 - Features: Leave out the Open link on Blaze Ads where the site cannot use Blaze, such as before launch.
 - Features: Offer Connect instead of a broken Open link when a feature's page needs the current admin's WordPress.com account.
 - Features: Show a feature as on right after its product is activated on the Overview, without a reload.
+- Jetpack AI: Stop listing spelling and grammar correction, which is off by default, and list translation instead.
 - Offer the Backup upgrade on WordPress.com Personal and Premium sites instead of showing Backup as included and active.
 - Protect card: Link to the Protect page on sites without a Scan plan.
 - Record the page view before the product card loads, so each load counts towards the right view.

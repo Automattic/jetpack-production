@@ -41,6 +41,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Offer Connect instead of a broken Open link when a feature's page needs the current admin's WordPress.com account.
 - My Jetpack: Offer the Backup upgrade on WordPress.com Personal and Premium sites instead of showing Backup as included and active.
 - My Jetpack: On WordPress.com sites, show Social as included only on plans with its paid features, Business and up.
+- My Jetpack: Stop listing spelling and grammar correction as a Jetpack AI feature, since it is off by default.
 - My Jetpack: Stop showing a link on the Jetpack AI page that can't work while the site isn't connected.
 - My Jetpack: Update the Features tab right after a product is activated on the Overview, without a reload.
 - Newsletter: Clarify the manual-review message in the Add Subscribers window.

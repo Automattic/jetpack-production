@@ -1174,7 +1174,7 @@ __( "All AI Assistant features", "jetpack-my-jetpack" );
 __( "Prompt based content generation", "jetpack-my-jetpack" );
 __( "Generate text, images, tables, and lists", "jetpack-my-jetpack" );
 __( "Adaptive tone adjustment", "jetpack-my-jetpack" );
-__( "Superior spelling and grammar correction", "jetpack-my-jetpack" );
+__( "Translation into many languages", "jetpack-my-jetpack" );
 __( "Title & summary generation", "jetpack-my-jetpack" );
 __( "Get AI Assistant", "jetpack-my-jetpack" );
 __( "Jetpack Protect Logo", "jetpack-my-jetpack" );
