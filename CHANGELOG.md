@@ -30,6 +30,7 @@ This is an alpha version! The changes listed here are not final.
 - Dashboards: Stop pages from flashing and zooming in when opened from another admin page.
 - Goodreads: Accept user IDs and bookshelf links, improve lookup errors, and show a fallback link when books cannot load.
 - Instagram widget: Cache the token status check so front-end page renders no longer make a request to WordPress.com each time.
+- Jetpack AI: Hide the request usage on the Overview while Jetpack AI is turned off.
 - Jetpack AI: Stop showing the free plan upgrade prompt in the editor's "Improve with AI" panel when a paid plan reaches its fair usage limit.
 - Media: Keep the original image when a restored image is edited again, so it can always be restored.
 - Monetize: Warn in the Stripe disconnect dialog that paid posts stay locked and explain how to unlock them.
@@ -38,6 +39,7 @@ This is an alpha version! The changes listed here are not final.
 - My Jetpack: Offer the Backup upgrade on WordPress.com Personal and Premium sites instead of showing Backup as included and active.
 - My Jetpack: On WordPress.com sites, show Social as included only on plans with its paid features, Business and up.
 - My Jetpack: Stop showing a link on the Jetpack AI page that can't work while the site isn't connected.
+- My Jetpack: Update the Features tab right after a product is activated on the Overview, without a reload.
 - Newsletter: Clarify the manual-review message in the Add Subscribers window.
 - Newsletter: Fix the newsletter categories description, which said posts outside the selected categories are not emailed.
 - Newsletter: Keep other edits when a setting fails to save, and save quick changes in order.

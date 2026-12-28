@@ -2,6 +2,7 @@
 	'dependencies' => array(
 		'jetpack-connection',
 		'jetpack-script-data',
+		'jetpack-shared-stores',
 		'react',
 		'react-dom',
 		'react-jsx-runtime',
@@ -15,5 +16,5 @@
 		'wp-i18n',
 		'wp-primitives'
 	),
-	'version' => '79e9d7490d3dd4289764'
+	'version' => 'cfe0262dc35bcd67094c'
 );
