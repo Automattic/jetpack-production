@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Changed
 - Settings: Clarify the Reply-to options, link to the support guide, and add a feature flag for a custom reply-to address.
+- Settings: Show the reply-to domain and mailbox suggestion on its own line, without custom styles.
 - Subscribers: Show the "Send a welcome email" option as a toggle, matching the categories toggle.
 
 ### Fixed

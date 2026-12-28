@@ -19,6 +19,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Add an Email tracking setting to send newsletter emails without open and click tracking.
 - Newsletter: Add paywall rules for posts by category or tag.
 - Newsletter: Clarify the Reply-to settings and link to the support guide.
+- Newsletter: Show the suggestion to add a domain or mailbox on its own line under a confirmed reply-to address.
 - Newsletter: Show which paywall rule applies to a post and let authors choose a different audience or return to the rule.
 - Newsletter: Warn before deleting a category or tag used by a paywall rule.
 - Premium Analytics: Show the Payment status widget as unavailable on a store that reports only from its own data, since only WordPress.com reports paid and unpaid sales, and show the connect message instead of an error on a store not connected to WordPress.com.
