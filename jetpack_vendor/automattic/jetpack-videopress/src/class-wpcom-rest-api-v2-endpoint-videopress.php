@@ -762,7 +762,7 @@ class WPCOM_REST_API_V2_Endpoint_VideoPress extends WP_REST_Controller {
 	 * Without the GUID the site treats its own video as someone else's: the editor locks its
 	 * settings and videopress_block_update_meta() refuses to save them.
 	 *
-	 * @since 0.71.1-alpha
+	 * @since 0.72.0-alpha
 	 *
 	 * @param int    $post_id    The attachment ID.
 	 * @param string $video_guid The VideoPress GUID.
