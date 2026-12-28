@@ -490,7 +490,7 @@
         'automattic/jetpack-protect' => array(
             'pretty_version' => '0.9.1',
             'version' => '0.9.1.0',
-            'reference' => '4885a9d54487cf579ecaf8f69c83258e65243280',
+            'reference' => 'c6c9158e562a1061320f53f4899e37ac840d7977',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-protect',
             'aliases' => array(),
@@ -614,9 +614,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-waf' => array(
-            'pretty_version' => '0.33.4',
-            'version' => '0.33.4.0',
-            'reference' => '5cefd4f781a8c6e357c514d524e0e73e34c5e898',
+            'pretty_version' => '0.33.5-alpha.1798473416',
+            'version' => '0.33.5.0-alpha1798473416',
+            'reference' => '7670c83a2d2e0bc207d6a21a6dcf18b0b72fdc08',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-waf',
             'aliases' => array(),
