@@ -21,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Clarify the Reply-to settings and link to the support guide.
 - Newsletter: Show which paywall rule applies to a post and let authors choose a different audience or return to the rule.
 - Newsletter: Warn before deleting a category or tag used by a paywall rule.
+- Premium Analytics: Show the Payment status widget as unavailable on a store that reports only from its own data, since only WordPress.com reports paid and unpaid sales, and show the connect message instead of an error on a store not connected to WordPress.com.
 - Sharing: Let AI agents add or remove the Sharing Buttons and Like blocks on block themes, even with the Sharing and Likes modules off.
 - Social: On WordPress.com Atomic sites, send upgrade prompts to the WordPress.com plans that include Social's paid features.
 - VideoPress: Add an ability that lets AI agents delete a video, and let them find the posts that embed it first.
