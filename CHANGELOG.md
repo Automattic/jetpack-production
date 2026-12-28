@@ -63,6 +63,7 @@ This is an alpha version! The changes listed here are not final.
 - Slideshow: Show slideshows in posts loaded by infinite scroll or the Load More button.
 - Social: Keep paragraph breaks from a manual post excerpt in social previews.
 - Subscribe block: Left-align the "Subscribed" button by default and keep it centered in the automatic end-of-post placement.
+- Subscriptions: Fix a fatal error when saving posts, or viewing subscriber-only ones, on sites that remove the Paywall block.
 - Tiled Gallery: Use the editor's theme color for the selected image outline.
 - VideoPress: Upload subtitle files dropped anywhere on the caption manager, instead of opening them in the browser.
 - WordAds: Show ad settings instead of an upgrade offer when the site already has access through Jetpack Creator or a bundle.
