@@ -17,7 +17,7 @@
 		"automattic/jetpack-activity-log": "^0.7.18-alpha",
 		"automattic/jetpack-admin-ui": "^0.18.4-alpha",
 		"automattic/jetpack-ads": "^0.1.15-alpha",
-		"automattic/jetpack-agents-manager": "^0.13.2-alpha",
+		"automattic/jetpack-agents-manager": "^0.14.0-alpha",
 		"automattic/jetpack-assets": "^5.0.28-alpha",
 		"automattic/jetpack-autoloader": "^6.0.5-alpha",
 		"automattic/jetpack-backup": "^5.4.5-alpha",
