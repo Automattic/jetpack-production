@@ -12,7 +12,6 @@ __( "Keyboard shortcut: %s", "jetpack-my-jetpack" );
 __( "(opens in a new tab)", "jetpack-my-jetpack" );
 __( "Close", "jetpack-my-jetpack" );
 __( "Dismiss", "jetpack-my-jetpack" );
-__( "In progress", "jetpack-my-jetpack" );
 __( "Required", "jetpack-my-jetpack" );
 __( "Optional", "jetpack-my-jetpack" );
 __( "More details follow the field.", "jetpack-my-jetpack" );

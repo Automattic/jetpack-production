@@ -10,7 +10,6 @@ __( "Jetpack Logo", "jetpack" );
 __( "Loading", "jetpack" );
 __( "Keyboard shortcut: %s", "jetpack" );
 __( "(opens in a new tab)", "jetpack" );
-__( "In progress", "jetpack" );
 __( "%1$s, %2$s", "jetpack" );
 __( "Date calendar", "jetpack" );
 __( "Date range calendar", "jetpack" );
