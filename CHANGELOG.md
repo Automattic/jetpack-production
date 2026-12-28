@@ -47,6 +47,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Clarify the manual-review message in the Add Subscribers window.
 - Newsletter: Fix the newsletter categories description, which said posts outside the selected categories are not emailed.
 - Newsletter: Keep other edits when a setting fails to save, and save quick changes in order.
+- Newsletter: Respect "Email new posts to subscribers by default" when the Blocks feature is off, so sites with that setting off stop emailing new posts.
 - Newsletter: Show the "Newsletter is off" screen instead of a blank page when Newsletter is turned off.
 - Newsletter: Show the site's categories as soon as you click the Categories field in Add subscribers.
 - Newsletter: Support jumping directly to the Welcome email message section in Newsletter settings.
