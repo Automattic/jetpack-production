@@ -5,9 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [4.0.5-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
+## [4.0.5] - 2026-12-28
+### Changed
+- Internal updates.
 
 ## [4.0.4] - 2026-12-21
 ### Changed
@@ -250,7 +250,7 @@ This is an alpha version! The changes listed here are not final.
 
 - Packages: Add a basic Jetpack Logo package
 
-[4.0.5-alpha]: https://github.com/Automattic/jetpack-logo/compare/v4.0.4...v4.0.5-alpha
+[4.0.5]: https://github.com/Automattic/jetpack-logo/compare/v4.0.4...v4.0.5
 [4.0.4]: https://github.com/Automattic/jetpack-logo/compare/v4.0.3...v4.0.4
 [4.0.3]: https://github.com/Automattic/jetpack-logo/compare/v4.0.2...v4.0.3
 [4.0.2]: https://github.com/Automattic/jetpack-logo/compare/v4.0.1...v4.0.2

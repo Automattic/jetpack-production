@@ -467,7 +467,7 @@ class Jetpack_Podcast_Helper {
 	/**
 	 * Fetches and parses an RSS feed using `fetch_feed`.
 	 *
-	 * @since 16.6-a.2
+	 * @since 16.6
 	 *
 	 * @param boolean $force_refresh Clear the feed cache.
 	 * @return SimplePie\SimplePie|WP_Error The RSS object or error.

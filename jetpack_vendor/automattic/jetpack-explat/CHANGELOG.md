@@ -5,9 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.6.12-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
+## [0.6.12] - 2026-12-28
+### Changed
+- Internal updates.
 
 ## [0.6.11] - 2026-12-21
 ### Changed
@@ -453,7 +453,7 @@ This is an alpha version! The changes listed here are not final.
 - ExPlat: add condition to prevent fetching the experiment assignment if there's not anon id (meaning that Tracks is likely disabled) [#38327]
 - Updated package dependencies. [#38132]
 
-[0.6.12-alpha]: https://github.com/Automattic/jetpack-explat/compare/v0.6.11...v0.6.12-alpha
+[0.6.12]: https://github.com/Automattic/jetpack-explat/compare/v0.6.11...v0.6.12
 [0.6.11]: https://github.com/Automattic/jetpack-explat/compare/v0.6.10...v0.6.11
 [0.6.10]: https://github.com/Automattic/jetpack-explat/compare/v0.6.9...v0.6.10
 [0.6.9]: https://github.com/Automattic/jetpack-explat/compare/v0.6.8...v0.6.9
