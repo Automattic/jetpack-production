@@ -5,22 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.71.0-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.71.0] - 2026-12-28
 ### Added
-- Add an ability that lets AI agents delete a video, and let them find the posts that embed it first.
-- Chapters: Offer suggested chapters in the video dashboard's chapters editor too.
+- Add an ability that lets AI agents delete a video, and let them find the posts that embed it first. [#56442]
+- Chapters: Offer suggested chapters in the video dashboard's chapters editor too. [#56522]
 
 ### Changed
-- Caption Manager: Use the shared notice component for the playback and validation messages.
+- Caption Manager: Use the shared notice component for the playback and validation messages. [#56557]
 
 ### Removed
-- Remove the unused myJetpackConnectUrl from the block editor state.
+- Remove the unused myJetpackConnectUrl from the block editor state. [#56372]
 
 ### Fixed
-- VideoPress: Upload subtitle files dropped anywhere on the caption manager, instead of opening them in the browser.
+- VideoPress: Upload subtitle files dropped anywhere on the caption manager, instead of opening them in the browser. [#56506]
 
 ## [0.70.0] - 2026-12-21
 ### Added
@@ -2562,7 +2559,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Created empty package [#24952]
 
-[0.71.0-alpha]: https://github.com/Automattic/jetpack-videopress/compare/v0.70.0...v0.71.0-alpha
+[0.71.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.70.0...v0.71.0
 [0.70.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.69.0...v0.70.0
 [0.69.0]: https://github.com/Automattic/jetpack-videopress/compare/v0.68.1...v0.69.0
 [0.68.1]: https://github.com/Automattic/jetpack-videopress/compare/v0.68.0...v0.68.1

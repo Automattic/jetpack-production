@@ -5,9 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [5.4.5-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
+## [5.4.5] - 2026-12-28
+### Changed
+- Internal updates.
 
 ## [5.4.4] - 2026-12-21
 ### Fixed
@@ -1377,7 +1377,7 @@ This is an alpha version! The changes listed here are not final.
 
 - Add API endpoints and Jetpack Backup package for managing Help…
 
-[5.4.5-alpha]: https://github.com/Automattic/jetpack-backup/compare/v5.4.4...v5.4.5-alpha
+[5.4.5]: https://github.com/Automattic/jetpack-backup/compare/v5.4.4...v5.4.5
 [5.4.4]: https://github.com/Automattic/jetpack-backup/compare/v5.4.3...v5.4.4
 [5.4.3]: https://github.com/Automattic/jetpack-backup/compare/v5.4.2...v5.4.3
 [5.4.2]: https://github.com/Automattic/jetpack-backup/compare/v5.4.1...v5.4.2

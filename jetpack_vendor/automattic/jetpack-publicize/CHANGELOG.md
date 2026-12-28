@@ -5,15 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.91.7-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.91.7] - 2026-12-28
 ### Changed
-- Social: On WordPress.com Atomic sites, send upgrade prompts to the WordPress.com plans that include Social's paid features.
+- Social: On WordPress.com Atomic sites, send upgrade prompts to the WordPress.com plans that include Social's paid features. [#56052]
 
 ### Fixed
-- Keep paragraph breaks from a manual post excerpt in social previews.
+- Keep paragraph breaks from a manual post excerpt in social previews. [#56334]
 
 ## [0.91.6] - 2026-12-21
 ### Changed
@@ -1829,7 +1826,7 @@ This is an alpha version! The changes listed here are not final.
 - Updated package dependencies.
 - Update package.json metadata.
 
-[0.91.7-alpha]: https://github.com/Automattic/jetpack-publicize/compare/v0.91.6...v0.91.7-alpha
+[0.91.7]: https://github.com/Automattic/jetpack-publicize/compare/v0.91.6...v0.91.7
 [0.91.6]: https://github.com/Automattic/jetpack-publicize/compare/v0.91.5...v0.91.6
 [0.91.5]: https://github.com/Automattic/jetpack-publicize/compare/v0.91.4...v0.91.5
 [0.91.4]: https://github.com/Automattic/jetpack-publicize/compare/v0.91.3...v0.91.4

@@ -129,7 +129,7 @@ class Backup extends Hybrid_Product {
 	 *
 	 * Personal and Premium have `backups`, but only Business and Commerce can restore and download on their own.
 	 *
-	 * @since 6.25.0-alpha
+	 * @since 6.25.0
 	 *
 	 * @return string
 	 */
@@ -140,7 +140,7 @@ class Backup extends Hybrid_Product {
 	/**
 	 * On WordPress.com, a plan with daily backups also owns Backup, so the Overview keeps its upgrade card.
 	 *
-	 * @since 6.25.0-alpha
+	 * @since 6.25.0
 	 *
 	 * @return bool
 	 */

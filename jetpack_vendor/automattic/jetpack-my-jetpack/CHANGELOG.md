@@ -5,29 +5,26 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [6.25.0-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [6.25.0] - 2026-12-28
 ### Added
-- Features: Offer Start for free on Search where the host sells its upgrade and the plan can't run it.
-- Header controls: Show Jetpack AI request usage in the connection menu.
+- Features: Offer Start for free on Search where the host sells its upgrade and the plan can't run it. [#56483]
+- Header controls: Show Jetpack AI request usage in the connection menu. [#56399]
 
 ### Changed
-- Social: On WordPress.com sites, show Social as included only on plans with its paid features, Business and up.
+- Social: On WordPress.com sites, show Social as included only on plans with its paid features, Business and up. [#55998]
 
 ### Removed
-- Jetpack AI page: Show no call to action on unregistered sites, instead of a connect link that no one could use.
-- Remove the unused products table and unowned-products card.
+- Jetpack AI page: Show no call to action on unregistered sites, instead of a connect link that no one could use. [#56376]
+- Remove the unused products table and unowned-products card. [#56325]
 
 ### Fixed
-- Features: Leave out the Open link on Blaze Ads where the site cannot use Blaze, such as before launch.
-- Features: Offer Connect instead of a broken Open link when a feature's page needs the current admin's WordPress.com account.
-- Features: Show a feature as on right after its product is activated on the Overview, without a reload.
-- Jetpack AI: Stop listing spelling and grammar correction, which is off by default, and list translation instead.
-- Offer the Backup upgrade on WordPress.com Personal and Premium sites instead of showing Backup as included and active.
-- Protect card: Link to the Protect page on sites without a Scan plan.
-- Record the page view before the product card loads, so each load counts towards the right view.
+- Features: Leave out the Open link on Blaze Ads where the site cannot use Blaze, such as before launch. [#56581]
+- Features: Offer Connect instead of a broken Open link when a feature's page needs the current admin's WordPress.com account. [#56576]
+- Features: Show a feature as on right after its product is activated on the Overview, without a reload. [#56589]
+- Jetpack AI: Stop listing spelling and grammar correction, which is off by default, and list translation instead. [#56585]
+- Offer the Backup upgrade on WordPress.com Personal and Premium sites instead of showing Backup as included and active. [#56536]
+- Protect card: Link to the Protect page on sites without a Scan plan. [#56534]
+- Record the page view before the product card loads, so each load counts towards the right view. [#56470]
 
 ## [6.24.0] - 2026-12-21
 ### Added
@@ -3516,7 +3513,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Created package
 
-[6.25.0-alpha]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.24.0...6.25.0-alpha
+[6.25.0]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.24.0...6.25.0
 [6.24.0]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.7...6.24.0
 [6.23.7]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.6...6.23.7
 [6.23.6]: https://github.com/Automattic/jetpack-my-jetpack/compare/6.23.5...6.23.6

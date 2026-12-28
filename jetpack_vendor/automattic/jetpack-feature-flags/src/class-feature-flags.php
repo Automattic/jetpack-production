@@ -12,7 +12,7 @@ namespace Automattic\Jetpack\Feature_Flags;
  */
 class Feature_Flags {
 
-	const PACKAGE_VERSION = '0.2.2-alpha';
+	const PACKAGE_VERSION = '0.2.2';
 
 	/**
 	 * Registered feature flags.

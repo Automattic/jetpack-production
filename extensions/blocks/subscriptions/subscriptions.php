@@ -240,7 +240,7 @@ add_action( 'wp_after_insert_post', __NAMESPACE__ . '\update_gated_content_post_
 /**
  * Defaults the "don't email" flag of a post from the newsletter settings of the site the post is read on.
  *
- * @deprecated 16.6-a.2 Use Jetpack_Newsletter_Send_Default::filter_default().
+ * @deprecated 16.6-a.4 Use Jetpack_Newsletter_Send_Default::filter_default().
  *
  * @param mixed  $value     Default value so far.
  * @param int    $object_id Post ID.
@@ -249,7 +249,7 @@ add_action( 'wp_after_insert_post', __NAMESPACE__ . '\update_gated_content_post_
  * @return mixed
  */
 function get_dont_email_post_to_subs_default( $value, $object_id, $meta_key, $single ) {
-	_deprecated_function( __FUNCTION__, 'jetpack-16.6-a.2', 'Jetpack_Newsletter_Send_Default::filter_default' );
+	_deprecated_function( __FUNCTION__, 'jetpack-16.6-a.4', 'Jetpack_Newsletter_Send_Default::filter_default' );
 	return \Jetpack_Newsletter_Send_Default::filter_default( $value, $object_id, $meta_key, $single );
 }
 

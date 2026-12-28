@@ -5,12 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.7.18-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.7.18] - 2026-12-28
 ### Fixed
-- Hide "Restore backup" on WordPress.com plans without self-serve backups.
+- Hide "Restore backup" on WordPress.com plans without self-serve backups. [#56574]
 
 ## [0.7.17] - 2026-12-21
 ### Changed
@@ -294,7 +291,7 @@ This is an alpha version! The changes listed here are not final.
 
 Initial release.
 
-[0.7.18-alpha]: https://github.com/Automattic/jetpack-activity-log/compare/v0.7.17...v0.7.18-alpha
+[0.7.18]: https://github.com/Automattic/jetpack-activity-log/compare/v0.7.17...v0.7.18
 [0.7.17]: https://github.com/Automattic/jetpack-activity-log/compare/v0.7.16...v0.7.17
 [0.7.16]: https://github.com/Automattic/jetpack-activity-log/compare/v0.7.15...v0.7.16
 [0.7.15]: https://github.com/Automattic/jetpack-activity-log/compare/v0.7.14...v0.7.15

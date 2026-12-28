@@ -5,12 +5,9 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/)
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [0.5.4-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
-
+## [0.5.4] - 2026-12-28
 ### Fixed
-- Payments: Warn in the Stripe disconnect dialog that paid posts stay locked and explain how to unlock them.
+- Payments: Warn in the Stripe disconnect dialog that paid posts stay locked and explain how to unlock them. [#56510]
 
 ## [0.5.3] - 2026-12-21
 ### Changed
@@ -83,7 +80,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Initial version. [#54433]
 
-[0.5.4-alpha]: https://github.com/Automattic/jetpack-monetize/compare/v0.5.3...v0.5.4-alpha
+[0.5.4]: https://github.com/Automattic/jetpack-monetize/compare/v0.5.3...v0.5.4
 [0.5.3]: https://github.com/Automattic/jetpack-monetize/compare/v0.5.2...v0.5.3
 [0.5.2]: https://github.com/Automattic/jetpack-monetize/compare/v0.5.1...v0.5.2
 [0.5.1]: https://github.com/Automattic/jetpack-monetize/compare/v0.5.0...v0.5.1
