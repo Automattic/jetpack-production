@@ -9,6 +9,7 @@ This is an alpha version! The changes listed here are not final.
 ### Bug fixes
 - Login protection: Catch PHP error when the recovery form is sent with a malformed email field.
 - Newsletter: Respect "Email new posts to subscribers by default" when the Blocks feature is off, so sites with that setting off stop emailing new posts.
+- VideoPress: Fix images failing to upload when they follow a video in the same Media Library batch.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
 - Remove obsolete guards and fallbacks.
