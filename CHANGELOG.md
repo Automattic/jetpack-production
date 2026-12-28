@@ -36,6 +36,7 @@ This is an alpha version! The changes listed here are not final.
 - Jetpack AI: Stop showing the free plan upgrade prompt in the editor's "Improve with AI" panel when a paid plan reaches its fair usage limit.
 - Media: Keep the original image when a restored image is edited again, so it can always be restored.
 - Monetize: Warn in the Stripe disconnect dialog that paid posts stay locked and explain how to unlock them.
+- My Jetpack: Leave out the Open link on Blaze Ads where the site cannot use Blaze, such as before launch.
 - My Jetpack: Link the Protect card to the Protect page on sites without a Scan plan.
 - My Jetpack: Offer Connect instead of a broken Open link when a feature's page needs the current admin's WordPress.com account.
 - My Jetpack: Offer the Backup upgrade on WordPress.com Personal and Premium sites instead of showing Backup as included and active.

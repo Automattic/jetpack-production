@@ -21,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 - Remove the unused products table and unowned-products card.
 
 ### Fixed
+- Features: Leave out the Open link on Blaze Ads where the site cannot use Blaze, such as before launch.
 - Features: Offer Connect instead of a broken Open link when a feature's page needs the current admin's WordPress.com account.
 - Features: Show a feature as on right after its product is activated on the Overview, without a reload.
 - Offer the Backup upgrade on WordPress.com Personal and Premium sites instead of showing Backup as included and active.
