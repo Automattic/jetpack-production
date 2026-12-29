@@ -118,7 +118,7 @@ __( "The search engine notification setting could not be saved. Please try again
 __( "Loading search engine notification settings…", "jetpack-seo" );
 __( "Notify search engines when content changes", "jetpack-seo" );
 __( "Automatically notify participating search engines when your public content changes. Uses <a>IndexNow</a>; notifications don't guarantee indexing.", "jetpack-seo" );
-_n( "%d notification waiting for delivery.", "%d notifications waiting for delivery.", 1, "jetpack-seo" );
+_n( "%s notification waiting for delivery.", "%s notifications waiting for delivery.", 1, "jetpack-seo" );
 __( "Last received: %s. Site ownership verification is pending.", "jetpack-seo" );
 __( "Last accepted: %s. Acceptance does not confirm indexing.", "jetpack-seo" );
 __( "Some changes could not be queued or delivered within the delivery limits. Missed notifications are not automatically replayed.", "jetpack-seo" );

@@ -28,7 +28,7 @@ __( "This video is too short for chapters.", "jetpack-videopress-pkg" );
 __( "There isn’t enough speech in this video to suggest chapters.", "jetpack-videopress-pkg" );
 __( "This video is too long for suggested chapters.", "jetpack-videopress-pkg" );
 __( "Chapters couldn’t be suggested for this video.", "jetpack-videopress-pkg" );
-_n( "%d chapter suggested", "%d chapters suggested", 1, "jetpack-videopress-pkg" );
+_n( "%s chapter suggested", "%s chapters suggested", 1, "jetpack-videopress-pkg" );
 __( "The suggested chapters match the ones you already have.", "jetpack-videopress-pkg" );
 __( "Suggesting chapters is taking longer than usual.", "jetpack-videopress-pkg" );
 __( "Suggesting chapters from the video’s subtitles…", "jetpack-videopress-pkg" );

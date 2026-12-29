@@ -10,6 +10,7 @@ This is an alpha version! The changes listed here are not final.
 - WooCommerce Analytics: Show the module as unavailable on WooCommerce versions older than 7.5, which it no longer tracks.
 
 ### Bug fixes
+- Format large counts with locale-aware number separators across the Jetpack AI, Backup, Blaze, Forms, Monetize, Newsletter, Protect, SEO, and VideoPress screens.
 - Login protection: Catch PHP error when the recovery form is sent with a malformed email field.
 - Newsletter: Respect "Email new posts to subscribers by default" when the Blocks feature is off, so sites with that setting off stop emailing new posts.
 - VideoPress: Fix images failing to upload when they follow a video in the same Media Library batch.

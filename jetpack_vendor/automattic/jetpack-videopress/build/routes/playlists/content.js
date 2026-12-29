@@ -288,7 +288,7 @@ __( "The playlist is saved as a draft. Add videos, then publish it when it’s r
 __( "Create playlist", "jetpack-videopress-pkg" );
 __( "Private video", "jetpack-videopress-pkg" );
 __( "Untitled playlist", "jetpack-videopress-pkg" );
-_n( "%d video", "%d videos", 1, "jetpack-videopress-pkg" );
+_n( "%s video", "%s videos", 1, "jetpack-videopress-pkg" );
 __( "Published", "jetpack-videopress-pkg" );
 __( "Scheduled", "jetpack-videopress-pkg" );
 __( "Draft", "jetpack-videopress-pkg" );

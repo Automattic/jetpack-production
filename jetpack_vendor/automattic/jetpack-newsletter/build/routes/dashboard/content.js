@@ -122,7 +122,7 @@ __( "Your recent import is taking longer than expected to complete. If this issu
 __( "Learn more", "jetpack-newsletter" );
 __( "Your recent import is taking longer than expected to complete. Please cancel your import and try again.", "jetpack-newsletter" );
 __( "Cancel import", "jetpack-newsletter" );
-_n( "Add %d subscriber", "Add %d subscribers", 1, "jetpack-newsletter" );
+_n( "Add %s subscriber", "Add %s subscribers", 1, "jetpack-newsletter" );
 __( "Email addresses", "jetpack-newsletter" );
 __( "Enter one email per line. We’ll automatically clean duplicate, incomplete, outdated, or spammy emails.", "jetpack-newsletter" );
 __( "Drag a file here, or click to upload a file", "jetpack-newsletter" );

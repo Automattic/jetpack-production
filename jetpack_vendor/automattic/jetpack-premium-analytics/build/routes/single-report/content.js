@@ -257,7 +257,7 @@ __( "Performance from %1$s to %2$s", "jetpack-premium-analytics-pkg" );
 __( "The chart covers %s; the totals are all-time.", "jetpack-premium-analytics-pkg" );
 __( "The chart covers %1$s to %2$s; the totals are all-time.", "jetpack-premium-analytics-pkg" );
 __( "Loading…", "jetpack-premium-analytics-pkg" );
-_n( "%d bot.", "%d bots.", 1, "jetpack-premium-analytics-pkg" );
+_n( "%s bot.", "%s bots.", 1, "jetpack-premium-analytics-pkg" );
 _n( "%s post", "%s posts", 1, "jetpack-premium-analytics-pkg" );
 __( "writing since %s", "jetpack-premium-analytics-pkg" );
 __( "Author not found", "jetpack-premium-analytics-pkg" );

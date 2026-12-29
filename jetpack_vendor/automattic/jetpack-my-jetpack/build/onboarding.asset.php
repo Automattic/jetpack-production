@@ -10,10 +10,11 @@
 		'wp-components',
 		'wp-compose',
 		'wp-data',
+		'wp-date',
 		'wp-element',
 		'wp-i18n',
 		'wp-jp-i18n-loader',
 		'wp-primitives'
 	),
-	'version' => 'e3507bef8170663ccb8b'
+	'version' => '650bd2ddfd1826d3d7b8'
 );

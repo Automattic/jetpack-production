@@ -12,6 +12,7 @@
 		'wp-components',
 		'wp-compose',
 		'wp-data',
+		'wp-date',
 		'wp-dom-ready',
 		'wp-editor',
 		'wp-element',
@@ -24,5 +25,5 @@
 		'wp-theme',
 		'wp-url'
 	),
-	'version' => 'f48c4e6e0cee8d3ce98d'
+	'version' => '1defd0280380d4ea2c33'
 );
