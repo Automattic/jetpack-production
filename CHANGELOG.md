@@ -6,6 +6,9 @@
 
 This is an alpha version! The changes listed here are not final.
 
+### Improved compatibility
+- WooCommerce Analytics: Show the module as unavailable on WooCommerce versions older than 7.5, which it no longer tracks.
+
 ### Bug fixes
 - Login protection: Catch PHP error when the recovery form is sent with a malformed email field.
 - Newsletter: Respect "Email new posts to subscribers by default" when the Blocks feature is off, so sites with that setting off stop emailing new posts.
@@ -13,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
 - Remove obsolete guards and fallbacks.
+- Update package dependencies.
 
 ## 16.6-a.3 - 2026-12-28
 ### Enhancements

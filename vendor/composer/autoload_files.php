@@ -11,6 +11,7 @@ return array(
     '483ab369492aebf2550e8341e3d031c8' => $baseDir . '/jetpack_vendor/automattic/jetpack-licensing/actions.php',
     '8dadc7d1fad607338155477657d4d3eb' => $baseDir . '/jetpack_vendor/automattic/jetpack-announcements/actions.php',
     'ca361fc6e355bd746da7c3488077d38a' => $vendorDir . '/automattic/tracks-shared-utils/php/src/functions.php',
+    '22a64d4d104753c8c46bdef1a1ec4c4a' => $baseDir . '/jetpack_vendor/automattic/woocommerce-analytics/src/actions.php',
     'd4eb94df91a729802d18373ee8cdc79f' => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/actions.php',
     'd9927a8ddcd8b3a40fb28c24213827ff' => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/actions.php',
     'e6f7f640a6586216432b53e5c9d1b472' => $baseDir . '/jetpack_vendor/automattic/jetpack-publicize/src/social-image-generator/utilities.php',

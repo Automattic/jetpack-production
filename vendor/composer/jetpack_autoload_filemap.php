@@ -26,6 +26,10 @@ return array(
 		'version' => '1.1.0.0',
 		'path'    => $vendorDir . '/automattic/tracks-shared-utils/php/src/functions.php'
 	),
+	'22a64d4d104753c8c46bdef1a1ec4c4a' => array(
+		'version' => '0.20.0.0',
+		'path'    => $baseDir . '/jetpack_vendor/automattic/woocommerce-analytics/src/actions.php'
+	),
 	'd4eb94df91a729802d18373ee8cdc79f' => array(
 		'version' => '5.4.6.0-alpha1798473457',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-backup/actions.php'
