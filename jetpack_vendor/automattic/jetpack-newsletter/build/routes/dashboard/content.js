@@ -130,7 +130,7 @@ __( "Drop your CSV file to upload", "jetpack-newsletter" );
 __( "That file type isn’t supported. Please upload a CSV file (.csv, .txt, or .tsv).", "jetpack-newsletter" );
 __( "Could not read the file. Try again.", "jetpack-newsletter" );
 __( "Upload a CSV file with your existing subscribers list from platforms like <beehiiv>Beehiiv</beehiiv>, <ghost>Ghost</ghost>, <kit>Kit</kit>, <mailchimp>Mailchimp</mailchimp>, <medium>Medium</medium>, <patreon>Patreon</patreon>, and many others.", "jetpack-newsletter" );
-_n( "Found %2$d email address in %1$s.", "Found %2$d email addresses in %1$s.", 1, "jetpack-newsletter" );
+_n( "Found %2$s email address in %1$s.", "Found %2$s email addresses in %1$s.", 1, "jetpack-newsletter" );
 __( "Bring your Substack publication over: posts, paid plans (when applicable) and subscribers. The Substack importer runs as a guided wizard on WordPress.com.", "jetpack-newsletter" );
 __( "Open Substack importer", "jetpack-newsletter" );
 __( "Manual", "jetpack-newsletter" );

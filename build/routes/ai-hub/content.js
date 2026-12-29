@@ -178,7 +178,7 @@ _n( "Skips %s locked tool. Turn it on or off individually.", "Skips %s locked to
 __( "Keeps the saved choice for the Stats subscriber list.", "jetpack" );
 __( "All enabled", "jetpack" );
 __( "Disabled", "jetpack" );
-__( "%1$d of %2$d enabled", "jetpack" );
+__( "%1$s of %2$s enabled", "jetpack" );
 __( "External AI agent access", "jetpack" );
 __( "Allow external AI agents to access this site via MCP.", "jetpack" );
 __( "Enable MCP access", "jetpack" );
@@ -253,7 +253,7 @@ __( "AI credits", "jetpack" );
 __( "How monthly AI credits and top-ups work.", "jetpack" );
 __( "Available MCP capabilities", "jetpack" );
 __( "What a connected agent can read and change.", "jetpack" );
-__( "%1$d of %2$d requests available", "jetpack" );
+__( "%1$s of %2$s requests available", "jetpack" );
 __( "Available requests", "jetpack" );
 __( "Limit reached", "jetpack" );
 __( "Limit reached · resets %s", "jetpack" );
