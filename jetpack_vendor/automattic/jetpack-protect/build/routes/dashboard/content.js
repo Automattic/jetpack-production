@@ -607,6 +607,10 @@ __( "Daily malware and vulnerability checks for your files, WordPress, plugins a
 __( "Daily vulnerability checks for WordPress, plugins and themes.", "jetpack-protect-pkg" );
 __( "View scan history", "jetpack-protect-pkg" );
 _n( "View %d ignored threat", "View %d ignored threats", 1, "jetpack-protect-pkg" );
+__( "WordPress.com scans your site every day.", "jetpack-protect-pkg" );
+__( "Business adds on-demand scans, detailed results, and scan history.", "jetpack-protect-pkg" );
+__( "Ask the site owner to upgrade.", "jetpack-protect-pkg" );
+__( "Upgrade to Business", "jetpack-protect-pkg" );
 __( "Jetpack checks WordPress, your plugins and themes against a database of known vulnerabilities.", "jetpack-protect-pkg" );
 __( "Get Scan for daily malware scanning and one-click fixes", "jetpack-protect-pkg" );
 __( "Scan checks your site for malware every day.", "jetpack-protect-pkg" );
