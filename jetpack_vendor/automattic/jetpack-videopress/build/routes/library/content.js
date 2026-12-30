@@ -314,6 +314,8 @@ __( "Couldn’t load the latest track list for this video. It may be incomplete.
 __( "Couldn’t load saved subtitle drafts. Any existing drafts may not appear.", "jetpack-videopress-pkg" );
 __( "Discard unsaved subtitle changes?", "jetpack-videopress-pkg" );
 __( "Discard", "jetpack-videopress-pkg" );
+__( "Replace the auto-generated subtitles (%s)? This cannot be undone.", "jetpack-videopress-pkg" );
+__( "Replace", "jetpack-videopress-pkg" );
 __( "Unable to load subtitle content. You can try again from the track list or start from an empty subtitle track.", "jetpack-videopress-pkg" );
 __( "Accepted formats: %s.", "jetpack-videopress-pkg" );
 __( "Subtitle track uploaded.", "jetpack-videopress-pkg" );
