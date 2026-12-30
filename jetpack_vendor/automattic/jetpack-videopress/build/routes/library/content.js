@@ -485,6 +485,8 @@ __( "Upload failed", "jetpack-videopress-pkg" );
 __( "Jetpack connection issue", "jetpack-videopress-pkg" );
 __( "Conversion failed", "jetpack-videopress-pkg" );
 __( "Delete this video and upload it again.", "jetpack-videopress-pkg" );
+__( "Video unavailable", "jetpack-videopress-pkg" );
+__( "WordPress.com doesn’t have this video for your site.", "jetpack-videopress-pkg" );
 __( "Processing %d%%", "jetpack-videopress-pkg" );
 __( "Edit details for %s", "jetpack-videopress-pkg" );
 __( "Local video", "jetpack-videopress-pkg" );
