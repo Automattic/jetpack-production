@@ -67,7 +67,7 @@
         'automattic/jetpack-ads' => array(
             'pretty_version' => '0.1.15',
             'version' => '0.1.15.0',
-            'reference' => '0ce03e0a7520ff154127b07edad7516059bbeef3',
+            'reference' => 'd294c98539d2113b95ff0cf5823ed79c178f02d8',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-ads',
             'aliases' => array(),
@@ -112,7 +112,7 @@
         'automattic/jetpack-backup' => array(
             'pretty_version' => '5.4.6-alpha.1798547040',
             'version' => '5.4.6.0-alpha1798547040',
-            'reference' => 'f42967c09645c3a7782cfb41dd62dd82865d629d',
+            'reference' => '17f46166d1817671550ae2f6bb7261c1414ee519',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-backup',
             'aliases' => array(),
@@ -130,7 +130,7 @@
         'automattic/jetpack-blaze' => array(
             'pretty_version' => '0.31.3-alpha.1798547040',
             'version' => '0.31.3.0-alpha1798547040',
-            'reference' => '091d1d912b43d69bb9c8572192237106273100fd',
+            'reference' => '523c893ff949f6bec66762750801df291eeb83ed',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-blaze',
             'aliases' => array(),
@@ -283,7 +283,7 @@
         'automattic/jetpack-forms' => array(
             'pretty_version' => '8.6.4-alpha.1798554303',
             'version' => '8.6.4.0-alpha1798554303',
-            'reference' => '61aaa08677d9f5182b17a2ac466e8de700e52403',
+            'reference' => 'e0225da290b0e8af8154ddfedcf323f8e990f5f3',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-forms',
             'aliases' => array(),
@@ -301,7 +301,7 @@
         'automattic/jetpack-import' => array(
             'pretty_version' => '0.10.5',
             'version' => '0.10.5.0',
-            'reference' => '0bd46a49862d58caa239504b1a94c28795319388',
+            'reference' => '88615e050cdab63f17c10421ab2cd2b711141249',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-import',
             'aliases' => array(),
@@ -400,7 +400,7 @@
         'automattic/jetpack-my-jetpack' => array(
             'pretty_version' => '6.25.1-alpha.1798629407',
             'version' => '6.25.1.0-alpha1798629407',
-            'reference' => 'c153d66b7e61cda5ae86f151f7e4a656ac612146',
+            'reference' => '96e0d900fba1066c4f9915942bd561bcf9e0dba5',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-my-jetpack',
             'aliases' => array(),
@@ -479,9 +479,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-premium-analytics' => array(
-            'pretty_version' => '0.23.3-alpha.1798622749',
-            'version' => '0.23.3.0-alpha1798622749',
-            'reference' => '44e5d199d43e3f48a944a50e9cad0546511934f2',
+            'pretty_version' => '0.24.0-alpha.1798640285',
+            'version' => '0.24.0.0-alpha1798640285',
+            'reference' => '1a854baede7ca6a463df9a1c3cb2f5299e3ac84d',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-premium-analytics',
             'aliases' => array(),
@@ -508,7 +508,7 @@
         'automattic/jetpack-protect-status' => array(
             'pretty_version' => '0.11.5',
             'version' => '0.11.5.0',
-            'reference' => '993b659f334f242ffabf49efb538241eff3f8768',
+            'reference' => '7b3e493b0d5fdffebd8ae143c4abfc9b518a2bed',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-protect-status',
             'aliases' => array(),
@@ -544,7 +544,7 @@
         'automattic/jetpack-search' => array(
             'pretty_version' => '8.6.3-alpha.1798540321',
             'version' => '8.6.3.0-alpha1798540321',
-            'reference' => 'bc555684d74d58e8e1d34d03ec40dbc125bc32e9',
+            'reference' => '8bef28315d9b50bc8e0774040b78f061e324fcd2',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-search',
             'aliases' => array(),
@@ -596,9 +596,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-sync' => array(
-            'pretty_version' => '5.9.4',
-            'version' => '5.9.4.0',
-            'reference' => 'e9c16570fe55680ec80683bb5ab9427a81b73064',
+            'pretty_version' => '5.9.5-alpha.1798640285',
+            'version' => '5.9.5.0-alpha1798640285',
+            'reference' => '27b0aa1b0cfb5a3d85785e172ac4750e47e5fe8f',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-sync',
             'aliases' => array(),
@@ -625,7 +625,7 @@
         'automattic/jetpack-woocommerce-stats' => array(
             'pretty_version' => '0.11.0-alpha.1798636772',
             'version' => '0.11.0.0-alpha1798636772',
-            'reference' => 'c8946da3f5c152c6a2f2a25d7d5f591941ea7f5a',
+            'reference' => 'a1812d1f8af9aaeea8380b15cf12d9b127284450',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-woocommerce-stats',
             'aliases' => array(),

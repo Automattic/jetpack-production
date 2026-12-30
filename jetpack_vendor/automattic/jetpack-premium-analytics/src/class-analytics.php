@@ -24,7 +24,7 @@ use Automattic\Jetpack\WP_Build_Polyfills\WP_Build_Polyfills;
  */
 class Analytics {
 
-	const PACKAGE_VERSION = '0.23.3-alpha';
+	const PACKAGE_VERSION = '0.24.0-alpha';
 
 	/**
 	 * Whether the class has been initialized.
