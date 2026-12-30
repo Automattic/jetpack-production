@@ -69,7 +69,7 @@
 		"automattic/jetpack-sync": "^5.9.4",
 		"automattic/jetpack-videopress": "^0.72.0-alpha",
 		"automattic/jetpack-waf": "^0.33.5-alpha",
-		"automattic/jetpack-woocommerce-stats": "^0.10.2-alpha",
+		"automattic/jetpack-woocommerce-stats": "^0.11.0-alpha",
 		"automattic/jetpack-wp-abilities": "^0.3.3",
 		"automattic/jetpack-wp-build-polyfills": "^0.8.6",
 		"automattic/woocommerce-analytics": "^0.20",

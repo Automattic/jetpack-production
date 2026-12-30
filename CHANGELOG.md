@@ -6,6 +6,9 @@
 
 This is an alpha version! The changes listed here are not final.
 
+### Enhancements
+- Premium Analytics: Let the Top performing products widget on the WooCommerce tab list products from the store's own data.
+
 ### Improved compatibility
 - WooCommerce Analytics: Show the module as unavailable on WooCommerce versions older than 7.5, which it no longer tracks.
 
