@@ -16,6 +16,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Fix slow comment feeds on large sites.
 - Newsletter: Respect "Email new posts to subscribers by default" when the Blocks feature is off, so sites with that setting off stop emailing new posts.
 - Newsletter: Warn before publishing when a post has no title, since its email would have no title and use the site name as its subject.
+- Stats: Translate the Stats menu label the same way as the classic Stats menu, so French shows "Statistiques" again.
 - VideoPress: Fix images failing to upload when they follow a video in the same Media Library batch.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
