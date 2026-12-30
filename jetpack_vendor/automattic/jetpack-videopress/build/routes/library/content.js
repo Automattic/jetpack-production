@@ -308,6 +308,7 @@ __( "Unable to upload track.", "jetpack-videopress-pkg" );
 __( "Unable to publish subtitles.", "jetpack-videopress-pkg" );
 __( "Subtitles were published to the video, but saving the editable copy failed. Reopen the track to keep editing.", "jetpack-videopress-pkg" );
 __( "Unable to delete track.", "jetpack-videopress-pkg" );
+__( "Unable to move track.", "jetpack-videopress-pkg" );
 __( "Unable to delete the subtitle draft.", "jetpack-videopress-pkg" );
 __( "Unable to download track content.", "jetpack-videopress-pkg" );
 __( "Couldn’t load the latest track list for this video. It may be incomplete.", "jetpack-videopress-pkg" );
