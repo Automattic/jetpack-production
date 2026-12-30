@@ -7,6 +7,7 @@
 This is an alpha version! The changes listed here are not final.
 
 ### Enhancements
+- Newsletter: Add a hint and placeholder to the custom reply-to address field, and show the confirmation notice under it.
 - Premium Analytics: Let the Top performing products widget on the WooCommerce tab list products from the store's own data.
 
 ### Improved compatibility
