@@ -18,6 +18,7 @@ This is an alpha version! The changes listed here are not final.
 - Format more counts with locale-aware number separators in Newsletter, Forms, Jetpack AI, and the media picker.
 - Jetpack AI: Hide the request usage on the Jetpack AI page in My Jetpack while Jetpack AI is turned off.
 - Login protection: Catch PHP error when the recovery form is sent with a malformed email field.
+- Mailchimp Block: Return a 403 error instead of a 500 when the site is not connected to WordPress.com or Mailchimp.
 - Newsletter: Fix slow comment feeds on large sites.
 - Newsletter: Respect "Email new posts to subscribers by default" when the Blocks feature is off, so sites with that setting off stop emailing new posts.
 - Newsletter: Stop asking before leaving the settings page when the custom reply-to field only holds a prefilled address.
