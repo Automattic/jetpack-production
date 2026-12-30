@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 ### Bug fixes
 - Format large counts with locale-aware number separators across the Jetpack AI, Backup, Blaze, Forms, Monetize, Newsletter, Protect, SEO, and VideoPress screens.
 - Format more counts with locale-aware number separators in Newsletter, Forms, Jetpack AI, and the media picker.
+- Jetpack AI: Hide the request usage on the Jetpack AI page in My Jetpack while Jetpack AI is turned off.
 - Login protection: Catch PHP error when the recovery form is sent with a malformed email field.
 - Newsletter: Fix slow comment feeds on large sites.
 - Newsletter: Respect "Email new posts to subscribers by default" when the Blocks feature is off, so sites with that setting off stop emailing new posts.
