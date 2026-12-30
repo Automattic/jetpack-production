@@ -29,7 +29,7 @@
 		"automattic/jetpack-compat": "^5.0.2",
 		"automattic/jetpack-composer-plugin": "^5.0.2",
 		"automattic/jetpack-config": "^4.0.2",
-		"automattic/jetpack-connection": "^9.25.0",
+		"automattic/jetpack-connection": "^9.25.1-alpha",
 		"automattic/jetpack-constants": "^4.0.2",
 		"automattic/jetpack-device-detection": "^4.0.2",
 		"automattic/jetpack-error": "^4.0.2",
