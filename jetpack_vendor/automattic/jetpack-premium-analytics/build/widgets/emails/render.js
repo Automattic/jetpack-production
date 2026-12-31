@@ -11,6 +11,7 @@ _n( "%s open, open rate unknown", "%s opens, open rate unknown", 1, "jetpack-pre
 _n( "%1$s open, %2$s open rate", "%1$s opens, %2$s open rate", 1, "jetpack-premium-analytics-pkg" );
 _n( "%s click, click rate unknown", "%s clicks, click rate unknown", 1, "jetpack-premium-analytics-pkg" );
 _n( "%1$s click, %2$s click rate", "%1$s clicks, %2$s click rate", 1, "jetpack-premium-analytics-pkg" );
+__( "Open and click tracking was off when this email was sent.", "jetpack-premium-analytics-pkg" );
 __( "Emails", "jetpack-premium-analytics-pkg" );
 __( "Click rate", "jetpack-premium-analytics-pkg" );
 __( "Open rate", "jetpack-premium-analytics-pkg" );

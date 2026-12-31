@@ -12,6 +12,8 @@ __( "Total opens", "jetpack-premium-analytics-pkg" );
 __( "Open rate", "jetpack-premium-analytics-pkg" );
 __( "Total clicks", "jetpack-premium-analytics-pkg" );
 __( "Click rate", "jetpack-premium-analytics-pkg" );
+_x( "Tracking off", "Email tracking disabled status in stats", "jetpack-premium-analytics-pkg" );
+__( "Open and click tracking was off when this email was sent.", "jetpack-premium-analytics-pkg" );
 __( "We couldn't load this email's stats. Please try again in a moment.", "jetpack-premium-analytics-pkg" );
 __( "Retry", "jetpack-premium-analytics-pkg" );
 __( "No stats are available for this email yet.", "jetpack-premium-analytics-pkg" );

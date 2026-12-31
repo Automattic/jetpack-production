@@ -69,6 +69,7 @@ __( "View post", "jetpack-premium-analytics-pkg" );
 __( "Post traffic", "jetpack-premium-analytics-pkg" );
 __( "Post highlights", "jetpack-premium-analytics-pkg" );
 __( "Post views", "jetpack-premium-analytics-pkg" );
+_x( "Tracking off", "Email tracking disabled status in stats", "jetpack-premium-analytics-pkg" );
 __( "Clicks", "jetpack-premium-analytics-pkg" );
 __( "Downloads", "jetpack-premium-analytics-pkg" );
 __( "Shares", "jetpack-premium-analytics-pkg" );
