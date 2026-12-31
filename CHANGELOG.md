@@ -22,6 +22,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Bug fixes
 - Agents Manager: Hide the "Knowledge and memory" link on sites that have no Guidelines page.
+- Comments: Put the caret in the comment editor on the first click in Safari.
 - Connection: Return a 403 error instead of a 500 from REST API endpoints when the site has no WordPress.com site ID.
 - Format large counts with locale-aware number separators across the Jetpack AI, Backup, Blaze, Forms, Monetize, Newsletter, Protect, SEO, and VideoPress screens.
 - Format more counts with locale-aware number separators in Newsletter, Forms, Jetpack AI, and the media picker.
