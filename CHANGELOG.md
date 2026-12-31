@@ -13,6 +13,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Show "Tracking off" instead of 0% for newsletter emails sent with open and click tracking disabled.
 - Protect: Show an upgrade for Scan results and settings on WordPress.com Personal and Premium plans. Daily scans continue on both plans.
 - Subscriptions: Let the comment prompt subscribe a signed-in reader in one click.
+- Subscriptions: Offer a newsletter subscription to people commenting on posts.
 
 ### Improved compatibility
 - WooCommerce Analytics: Show the module as unavailable on WooCommerce versions older than 7.5, which it no longer tracks.
