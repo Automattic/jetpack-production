@@ -528,6 +528,7 @@ __( "No issues were found after checking %1$s and %2$s for known vulnerabilities
 __( "Vulnerabilities are checked automatically every day.", "jetpack-protect-pkg" );
 __( "Last scanned %s.", "jetpack-protect-pkg" );
 __( "Last checked %s.", "jetpack-protect-pkg" );
+__( "Vulnerabilities are checked once a day.", "jetpack-protect-pkg" );
 __( "Vulnerabilities are checked once a day. Upgrade to Scan to check anytime.", "jetpack-protect-pkg" );
 __( "Get the rest of your site’s protection", "jetpack-protect-pkg" );
 __( "Find malware", "jetpack-protect-pkg" );
