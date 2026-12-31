@@ -30,6 +30,7 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Warn before publishing when a post has no title, since its email would have no title and use the site name as its subject.
 - Shortcodes: Keep recipe images within the content column without stretching them.
 - Stats: Translate the Stats menu label the same way as the classic Stats menu, so French shows "Statistiques" again.
+- VideoPress: Fix animated GIF uploads failing in the block editor on WordPress 7.1.
 - VideoPress: Fix images failing to upload when they follow a video in the same Media Library batch.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
