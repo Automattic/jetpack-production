@@ -666,6 +666,8 @@ __( "Jetpack’s firewall is off because your hosting provider already includes 
 __( "Firewall: Off", "jetpack-my-jetpack" );
 __( "The firewall isn’t blocking any requests. Turn it on in your <a>firewall settings</a>.", "jetpack-my-jetpack" );
 __( "The firewall isn’t blocking any requests.", "jetpack-my-jetpack" );
+__( "Scan", "jetpack-my-jetpack" );
+__( "WordPress.com scans your site every day. Business adds on-demand scans, detailed results, and scan history.", "jetpack-my-jetpack" );
 __( "Improve site safety: secure plugins & themes", "jetpack-my-jetpack" );
 __( "Your site has %1$s and %2$s lacking security measures. Improve your site’s safety by adding protection at no cost.", "jetpack-my-jetpack" );
 _n( "%s plugin", "%s plugins", 1, "jetpack-my-jetpack" );
@@ -688,7 +690,6 @@ __( "Shield icon - Login protection status: Inactive", "jetpack-my-jetpack" );
 __( "Shield icon - Login protection status: Off", "jetpack-my-jetpack" );
 __( "Threats", "jetpack-my-jetpack" );
 _n( "%d critical threat. More about threats", "%d critical threats. More about threats", 1, "jetpack-my-jetpack" );
-__( "Scan", "jetpack-my-jetpack" );
 __( "Shield icon - Scan Status: Secure", "jetpack-my-jetpack" );
 __( "Secure", "jetpack-my-jetpack" );
 __( "Shield icon - Scan Status: Incomplete", "jetpack-my-jetpack" );

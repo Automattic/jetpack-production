@@ -28,6 +28,7 @@ This is an alpha version! The changes listed here are not final.
 - Jetpack AI: Hide the request usage on the Overview in offline mode.
 - Login protection: Catch PHP error when the recovery form is sent with a malformed email field.
 - Mailchimp Block: Return a 403 error instead of a 500 when the site is not connected to WordPress.com or Mailchimp.
+- My Jetpack: Hide Scan results on the Protect card on WordPress.com Personal and Premium plans.
 - Newsletter: Fix slow comment feeds on large sites.
 - Newsletter: Respect "Email new posts to subscribers by default" when the Blocks feature is off, so sites with that setting off stop emailing new posts.
 - Newsletter: Stop asking before leaving the settings page when the custom reply-to field only holds a prefilled address.
