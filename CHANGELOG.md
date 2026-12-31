@@ -35,6 +35,7 @@ This is an alpha version! The changes listed here are not final.
 - Podcast Episode block: Update the episode duration when replacing the audio or video file.
 - Shortcodes: Keep recipe images within the content column without stretching them.
 - Stats: Translate the Stats menu label the same way as the classic Stats menu, so French shows "Statistiques" again.
+- Subscriptions: Keep the subscribe pop-up and confirmation toast shut when the comment subscribe prompt opens.
 - Subscriptions: Stop offering the new posts subscribe option in the comment form to readers who are already subscribed.
 - VideoPress: Fix animated GIF uploads failing in the block editor on WordPress 7.1.
 - VideoPress: Fix images failing to upload when they follow a video in the same Media Library batch.
