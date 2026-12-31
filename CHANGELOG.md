@@ -21,6 +21,7 @@ This is an alpha version! The changes listed here are not final.
 - Format more counts with locale-aware number separators in Newsletter, Forms, Jetpack AI, and the media picker.
 - Jetpack AI: Fix the page shifting sideways when a menu opens in a browser with a permanent scrollbar.
 - Jetpack AI: Hide the request usage on the Jetpack AI page in My Jetpack while Jetpack AI is turned off.
+- Jetpack AI: Hide the request usage on the Overview in offline mode.
 - Login protection: Catch PHP error when the recovery form is sent with a malformed email field.
 - Mailchimp Block: Return a 403 error instead of a 500 when the site is not connected to WordPress.com or Mailchimp.
 - Newsletter: Fix slow comment feeds on large sites.
