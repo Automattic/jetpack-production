@@ -21,5 +21,5 @@
 		'wp-url',
 		'wp-warning'
 	),
-	'version' => 'c7efab4a1db57ac097e6'
+	'version' => '6531aa6adb2e2a90e70a'
 );
