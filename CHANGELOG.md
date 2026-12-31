@@ -8,6 +8,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Enhancements
 - Newsletter: Add a hint and placeholder to the custom reply-to address field, and show the confirmation notice under it.
+- Newsletter: Offer the subscription pop-up for commenters on self-hosted sites, off by default.
 - Premium Analytics: Let the Top performing products widget on the WooCommerce tab list products from the store's own data.
 - Premium Analytics: Show "Tracking off" instead of 0% for newsletter emails sent with open and click tracking disabled.
 - Protect: Show an upgrade for Scan results and settings on WordPress.com Personal and Premium plans. Daily scans continue on both plans.
