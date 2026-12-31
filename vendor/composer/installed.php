@@ -173,9 +173,9 @@
             'dev_requirement' => false,
         ),
         'automattic/jetpack-comments' => array(
-            'pretty_version' => '0.10.0-alpha.1798723827',
-            'version' => '0.10.0.0-alpha1798723827',
-            'reference' => '195c325738e07dc63fd25639b78c3a96a8d872f3',
+            'pretty_version' => '0.10.0-alpha.1798727208',
+            'version' => '0.10.0.0-alpha1798727208',
+            'reference' => 'cc280d9552eb720c5749e59cd18d97a6f9745905',
             'type' => 'jetpack-library',
             'install_path' => __DIR__ . '/../../jetpack_vendor/automattic/jetpack-comments',
             'aliases' => array(),
