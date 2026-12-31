@@ -12,6 +12,7 @@ This is an alpha version! The changes listed here are not final.
 - Premium Analytics: Let the Top performing products widget on the WooCommerce tab list products from the store's own data.
 - Premium Analytics: Show "Tracking off" instead of 0% for newsletter emails sent with open and click tracking disabled.
 - Protect: Show an upgrade for Scan results and settings on WordPress.com Personal and Premium plans. Daily scans continue on both plans.
+- Stats: Let site admins turn the AI tab off from Stats settings or from the AI tab's options menu.
 - Subscriptions: Let the comment prompt subscribe a signed-in reader in one click.
 - Subscriptions: Offer a newsletter subscription to people commenting on posts.
 
