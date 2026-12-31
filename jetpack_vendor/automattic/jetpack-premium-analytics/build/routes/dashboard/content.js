@@ -264,3 +264,5 @@ __( "Something went wrong while syncing your store data, so the numbers below ar
 __( "Your store data hasn't finished syncing, so the numbers below are incomplete. It finishes once a site administrator opens this page.", "jetpack-premium-analytics-pkg" );
 __( "Your store data is still syncing (%d%%). The numbers below are incomplete until it finishes.", "jetpack-premium-analytics-pkg" );
 __( "Try again", "jetpack-premium-analytics-pkg" );
+__( "Free plans include the last 30 days of traffic. Upgrade to Jetpack Stats for full history.", "jetpack-premium-analytics-pkg" );
+__( "View last 30 days", "jetpack-premium-analytics-pkg" );
