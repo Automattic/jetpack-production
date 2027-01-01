@@ -51,6 +51,7 @@ This is an alpha version! The changes listed here are not final.
 - Remove obsolete guards and fallbacks.
 - Replace external glob package with native Node globbing.
 - Update package dependencies.
+- Verification services: Prevent PHP error when passed malformed data.
 
 ## 16.6-a.3 - 2026-12-28
 ### Enhancements
