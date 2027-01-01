@@ -50,6 +50,7 @@ This is an alpha version! The changes listed here are not final.
 - Handle site creation detection when there are no posts or admins.
 - Remove obsolete guards and fallbacks.
 - Replace external glob package with native Node globbing.
+- Shortcodes: Address various PHP warnings.
 - Update package dependencies.
 - Verification services: Prevent PHP error when passed malformed data.
 
