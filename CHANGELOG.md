@@ -47,6 +47,7 @@ This is an alpha version! The changes listed here are not final.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
 - Admin Bar: Prevent infinite loop when node parents form a circle.
+- API: Fix v1 post lookup when the requested fields omit the type.
 - Handle site creation detection when there are no posts or admins.
 - Remove obsolete guards and fallbacks.
 - Replace external glob package with native Node globbing.
