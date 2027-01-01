@@ -46,6 +46,7 @@ This is an alpha version! The changes listed here are not final.
 - VideoPress: Fix images failing to upload when they follow a video in the same Media Library batch.
 
 ### Other changes <!-- Non-user-facing changes go here. This section will not be copied to readme.txt. -->
+- Admin Bar: Prevent infinite loop when node parents form a circle.
 - Remove obsolete guards and fallbacks.
 - Replace external glob package with native Node globbing.
 - Update package dependencies.
