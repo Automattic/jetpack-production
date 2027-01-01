@@ -42,5 +42,5 @@
 		'wp-viewport',
 		'wp-wordcount'
 	),
-	'version' => '48556abae58832f3ecd2'
+	'version' => 'e1b8a0527fb0f40e9ebb'
 );

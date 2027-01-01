@@ -35,7 +35,6 @@ This is an alpha version! The changes listed here are not final.
 - Newsletter: Fix slow comment feeds on large sites.
 - Newsletter: Respect "Email new posts to subscribers by default" when the Blocks feature is off, so sites with that setting off stop emailing new posts.
 - Newsletter: Stop asking before leaving the settings page when the custom reply-to field only holds a prefilled address.
-- Newsletter: Warn before publishing when a post has no title, since its email would have no title and use the site name as its subject.
 - Podcast Episode block: Update the episode duration when replacing the audio or video file.
 - Protect: Hide the Scan upgrade on WordPress.com sites that cannot buy a plan, such as staging sites.
 - Shortcodes: Keep recipe images within the content column without stretching them.
