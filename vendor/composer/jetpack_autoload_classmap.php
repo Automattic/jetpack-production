@@ -363,51 +363,51 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-classic-theme-helper/src/class-social-links.php'
 	),
 	'Automattic\\Jetpack\\Comments\\Avatars' => array(
-		'version' => '0.10.0.0-alpha1798751873',
+		'version' => '0.10.0.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-comments/src/class-avatars.php'
 	),
 	'Automattic\\Jetpack\\Comments\\Block_Editor' => array(
-		'version' => '0.10.0.0-alpha1798751873',
+		'version' => '0.10.0.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-comments/src/editor/class-block-editor.php'
 	),
 	'Automattic\\Jetpack\\Comments\\Checkpoint' => array(
-		'version' => '0.10.0.0-alpha1798751873',
+		'version' => '0.10.0.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-comments/src/identity/checkpoint/class-checkpoint.php'
 	),
 	'Automattic\\Jetpack\\Comments\\Checkpoint_Endpoint' => array(
-		'version' => '0.10.0.0-alpha1798751873',
+		'version' => '0.10.0.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-comments/src/identity/checkpoint/class-checkpoint-endpoint.php'
 	),
 	'Automattic\\Jetpack\\Comments\\Comment_Form' => array(
-		'version' => '0.10.0.0-alpha1798751873',
+		'version' => '0.10.0.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-comments/src/form/class-comment-form.php'
 	),
 	'Automattic\\Jetpack\\Comments\\Comments' => array(
-		'version' => '0.10.0.0-alpha1798751873',
+		'version' => '0.10.0.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-comments/src/class-comments.php'
 	),
 	'Automattic\\Jetpack\\Comments\\Embeds' => array(
-		'version' => '0.10.0.0-alpha1798751873',
+		'version' => '0.10.0.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-comments/src/editor/class-embeds.php'
 	),
 	'Automattic\\Jetpack\\Comments\\Identity' => array(
-		'version' => '0.10.0.0-alpha1798751873',
+		'version' => '0.10.0.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-comments/src/identity/class-identity.php'
 	),
 	'Automattic\\Jetpack\\Comments\\Images' => array(
-		'version' => '0.10.0.0-alpha1798751873',
+		'version' => '0.10.0.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-comments/src/editor/class-images.php'
 	),
 	'Automattic\\Jetpack\\Comments\\Passport' => array(
-		'version' => '0.10.0.0-alpha1798751873',
+		'version' => '0.10.0.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-comments/src/identity/checkpoint/class-passport.php'
 	),
 	'Automattic\\Jetpack\\Comments\\Subscribe_Prompt' => array(
-		'version' => '0.10.0.0-alpha1798751873',
+		'version' => '0.10.0.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-comments/src/class-subscribe-prompt.php'
 	),
 	'Automattic\\Jetpack\\Comments\\Tracks' => array(
-		'version' => '0.10.0.0-alpha1798751873',
+		'version' => '0.10.0.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-comments/src/class-tracks.php'
 	),
 	'Automattic\\Jetpack\\Composer\\Manager' => array(
@@ -1251,35 +1251,35 @@ return array(
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-my-jetpack/src/class-wpcom-products.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Action_Bar' => array(
-		'version' => '0.22.1.0-alpha1798744011',
+		'version' => '0.22.1.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-action-bar.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Freshly_Pressed' => array(
-		'version' => '0.22.1.0-alpha1798744011',
+		'version' => '0.22.1.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-freshly-pressed.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Reader_Link' => array(
-		'version' => '0.22.1.0-alpha1798744011',
+		'version' => '0.22.1.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-reader-link.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Reply_To_Controller' => array(
-		'version' => '0.22.1.0-alpha1798744011',
+		'version' => '0.22.1.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-reply-to-controller.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Settings' => array(
-		'version' => '0.22.1.0-alpha1798744011',
+		'version' => '0.22.1.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-settings.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Subscriber_Stats_Controller' => array(
-		'version' => '0.22.1.0-alpha1798744011',
+		'version' => '0.22.1.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-subscriber-stats-controller.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Urls' => array(
-		'version' => '0.22.1.0-alpha1798744011',
+		'version' => '0.22.1.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-urls.php'
 	),
 	'Automattic\\Jetpack\\Newsletter\\Writing_Prompt_Widget' => array(
-		'version' => '0.22.1.0-alpha1798744011',
+		'version' => '0.22.1.0-alpha1798763456',
 		'path'    => $baseDir . '/jetpack_vendor/automattic/jetpack-newsletter/src/class-writing-prompt-widget.php'
 	),
 	'Automattic\\Jetpack\\Partner' => array(
