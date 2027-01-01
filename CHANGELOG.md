@@ -49,6 +49,7 @@ This is an alpha version! The changes listed here are not final.
 - Admin Bar: Prevent infinite loop when node parents form a circle.
 - API: Fix v1 post lookup when the requested fields omit the type.
 - Handle site creation detection when there are no posts or admins.
+- Prevent PHP errors by limiting direct access to files.
 - Remove obsolete guards and fallbacks.
 - Replace external glob package with native Node globbing.
 - Shortcodes: Address various PHP warnings.
